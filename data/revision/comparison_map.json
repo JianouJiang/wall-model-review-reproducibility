@@ -1,0 +1,319 @@
+{
+  "purpose": "A selective map of comparison designs discussed in the review, not a census, causal attribution or performance ranking.",
+  "blank_meaning": "Not represented in this selected comparison; not evidence that the paper lacks the test or quantity.",
+  "figure_panels": [
+    {
+      "title": "Plane channel",
+      "studies": [
+        "BaeKoumoutsakos2022",
+        "Mukha2025"
+      ]
+    },
+    {
+      "title": "Flat-plate boundary layers",
+      "studies": [
+        "Hayat2024preprint",
+        "LozanoDuranBae2023"
+      ]
+    },
+    {
+      "title": "Gaussian speed bump",
+      "studies": [
+        "ZhouBae2024",
+        "Agrawal2024"
+      ]
+    },
+    {
+      "title": "Step and diffuser",
+      "studies": [
+        "Dupuy2023graph",
+        "Jones2015"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "reference_key": "Hayat2024preprint",
+      "label": "Hayat & Park (2024*)",
+      "source_location": "Table I; Sec. IV.A and Table II; preprint p.16, Fig. 11(a) inset, Fig. 11(b) at x/Y=0; p.17, Fig. 12; p.18, Fig. 13(a) inset, 13(b); Fig. 16 decomposes chordwise friction.",
+      "figure_source_location": "Table I; Sec. IV.A and Table II; preprint p.16, Fig. 11(a) inset, Fig. 11(b) at x/Y=0; p.17, Fig. 12; p.18, Fig. 13(a) inset, 13(b); Fig. 16 decomposes chordwise friction.",
+      "journal_doi": "10.1103/gfr7-6l2m",
+      "figure_example": {
+        "sweep_degrees": [
+          0,
+          35
+        ],
+        "measure": "Sign of mean chordwise skin friction in the separated region",
+        "measurements": [
+          {
+            "model": "Equilibrium",
+            "signs": [
+              null,
+              -1
+            ]
+          },
+          {
+            "model": "Non-equilibrium, integral",
+            "signs": [
+              1,
+              -1
+            ]
+          },
+          {
+            "model": "Non-equilibrium, PDE",
+            "signs": [
+              -1,
+              -1
+            ]
+          }
+        ],
+        "note": "Null denotes within the graphical resolution of zero for the unswept equilibrium trace. Negative denotes a resolved negative interval. The displayed observations concern means."
+      }
+    },
+    {
+      "reference_key": "BaeKoumoutsakos2022",
+      "label": "Bae & Koumoutsakos (2022)",
+      "source_location": "p.4, Fig. 3(a,b) and testing paragraph; pp.6–7 Methods, Eq. (9), p.7 Table 1.",
+      "figure_source_location": "p.4, Fig. 3(a,b) and testing paragraph; pp.6–7 Methods, Eq. (9), p.7 Table 1.",
+      "journal_doi": "10.1038/s41467-022-28957-7",
+      "figure_example": {
+        "friction_reynolds_number": 50000,
+        "training_height_wall_units": [
+          150,
+          1200
+        ],
+        "measurements": [
+          {
+            "grid": "Refined",
+            "dy_over_delta": 0.01,
+            "height_wall_units": 1000
+          },
+          {
+            "grid": "Coarse",
+            "dy_over_delta": 0.05,
+            "height_wall_units": 5000
+          }
+        ],
+        "note": "Training bounds are open. The two runs share the friction Reynolds number and differ in wall-normal grid spacing and sampling height.",
+        "forcing": {
+          "kind": "constant pressure gradient",
+          "source_text": "The channel is driven by a constant pressure gradient for the testing cases. For training, the channel is driven by a constant mass flow rate computed from the mean velocity profile of channel flow.",
+          "location": "Methods, p. 15 of arXiv:2106.11144v2; p. 7 of the published article",
+          "note": "Under this forcing the mean wall stress of a stationary channel follows from the momentum balance. The source plots an error in friction velocity (Fig. 3a) and does not say how a mean error arises."
+        }
+      }
+    },
+    {
+      "reference_key": "LozanoDuranBae2023",
+      "label": "Lozano-Durán & Bae (2023)",
+      "source_location": "§§2.5, 4.1, 4.3; pp.A35-17–19, Fig. 9c,d; compare with the downstream textual summary on A35-18.",
+      "figure_source_location": "§§2.5, 4.1, 4.3; pp.A35-17–19, Fig. 9c,d; compare with the downstream textual summary on A35-18.",
+      "journal_doi": "10.1017/jfm.2023.331",
+      "figure_example": {
+        "models": [
+          "equilibrium",
+          "building-block"
+        ],
+        "pressure_gradient": "zero",
+        "measurements": [
+          {
+            "outer_closure": "Exact for the mean",
+            "stress_error": "Internal"
+          },
+          {
+            "outer_closure": "Dynamic Smagorinsky",
+            "stress_error": "Total"
+          },
+          {
+            "outer_closure": "Vreman",
+            "stress_error": "Total"
+          }
+        ],
+        "note": "Each outer closure is paired with both wall models. The exact-for-mean closure supplies the intended mean input in a coupled calculation. Different closures define different error experiments."
+      }
+    },
+    {
+      "reference_key": "Mukha2025",
+      "label": "Mukha et al. (2025)",
+      "source_location": "Published section III.A Tables I–II (mesh/setup); III.B.2 Table III (mean stress and pressure-gradient estimate); VI.A Table VII and Figs. 16–17 (fixed-input filtering and coupled filtering, respectively).",
+      "figure_source_location": "Published section III.A Tables I–II (mesh/setup); III.B.2 Table III (mean stress and pressure-gradient estimate); VI.A Table VII and Figs. 16–17 (fixed-input filtering and coupled filtering, respectively).",
+      "journal_doi": "10.1063/5.0283984",
+      "figure_example": {
+        "measure": "Signed relative mean wall-stress error (%)",
+        "measurements": [
+          {
+            "mesh": "M1",
+            "coupled": 0.71,
+            "offline_mean": 0.06
+          },
+          {
+            "mesh": "M2",
+            "coupled": 0.76,
+            "offline_mean": 0.2
+          },
+          {
+            "mesh": "M3",
+            "coupled": -0.54,
+            "offline_mean": -1.07
+          }
+        ],
+        "note": "The plotted columns are from published Table VII. Table III gives different online means. Both choices yield the same directions of change in absolute stress error.",
+        "published_table_III_online_percent": [
+          0.64,
+          1.32,
+          -0.31
+        ],
+        "forcing": {
+          "kind": "fixed flow rate",
+          "source_text": "The flow is forced to a fixed volumetric flow rate",
+          "location": "Section III.A, p. 6 of arXiv:2404.05378v1"
+        }
+      }
+    },
+    {
+      "reference_key": "ZhouBae2024",
+      "label": "Zhou & Bae (2024)",
+      "source_location": "Table 1 p.5, Table 2 p.6, Figs. 7–8 p.9 (Group 1), Fig. 13 p.12, Fig. 14 p.13 and Fig. 15 p.14 (Group 2, with Group 1 Neumann comparison in Fig. 15).",
+      "figure_source_location": "Table 1 p.5, Table 2 p.6, Figs. 7–8 p.9 (Group 1), Fig. 13 p.12, Fig. 14 p.13 and Fig. 15 p.14 (Group 2, with Group 1 Neumann comparison in Fig. 15).",
+      "journal_doi": "10.1016/j.jcp.2024.112948",
+      "figure_example": {
+        "quantity": "Mean streamwise velocity at the first off-wall cell",
+        "wall_condition": "Prescribed DNS mean wall stress",
+        "grid": "Baseline",
+        "closure": "Vreman",
+        "measurements": [
+          {
+            "coefficient": 0.025,
+            "reversal": true
+          },
+          {
+            "coefficient": 0.07,
+            "reversal": false
+          }
+        ],
+        "length_reynolds_number": 2000000,
+        "first_cell_height_over_L": 0.000238
+      }
+    },
+    {
+      "reference_key": "Agrawal2024",
+      "label": "Agrawal et al. (2024)",
+      "source_location": "Published §V, Eq. (17) pp.124603-11–13; Table I p.12, Fig. 6(a,b) p.13, Fig. 7 p.14 (Boeing). Published §VI, Table II p.19, Fig. 13(a–d) and Fig. 14 p.20, Fig. 15 p.21 (Bachalo–Johnson). The arXiv v1 plots are Figs. 4 and 10, respectively.",
+      "figure_source_location": "Published §V, Eq. (17) pp.124603-11–13; Table I p.12, Fig. 6(a,b) p.13, Fig. 7 p.14 (Boeing). Published §VI, Table II p.19, Fig. 13(a–d) and Fig. 14 p.20, Fig. 15 p.21 (Bachalo–Johnson). The arXiv v1 plots are Figs. 4 and 10, respectively.",
+      "journal_doi": "10.1103/PhysRevFluids.9.124603",
+      "figure_example": {
+        "quantity": "Predicted mean skin friction",
+        "length_reynolds_number": 2000000,
+        "grid": "Medium",
+        "measurements": [
+          {
+            "model": "Equilibrium",
+            "reversal": false
+          },
+          {
+            "model": "Sensor-based",
+            "reversal": true
+          }
+        ]
+      }
+    },
+    {
+      "reference_key": "Dupuy2023graph",
+      "label": "Dupuy et al. (2023)",
+      "source_location": "§4.2.3 pp.e7-18–21, Fig. 16 and Table 5 p.e7-22.",
+      "figure_source_location": "§4.2.3 pp.e7-18–21, Fig. 16 and Table 5 p.e7-22.",
+      "journal_doi": "10.1017/dce.2023.2",
+      "figure_example": {
+        "geometry": "Backward-facing step",
+        "measure": "Streamwise reattachment distance divided by step height",
+        "crossings": [
+          {
+            "treatment": "Log law",
+            "source_trace": "Law-of-the-wall model, solid grey",
+            "bracketing_centres_px": [
+              [
+                286,
+                188
+              ],
+              [
+                292,
+                183
+              ]
+            ],
+            "x_over_hs_approx": 4.7
+          },
+          {
+            "treatment": "Graph, N = 4",
+            "source_trace": "GNN model N=4, dashed magenta",
+            "bracketing_centres_px": [
+              [
+                311,
+                190
+              ],
+              [
+                318,
+                181
+              ]
+            ],
+            "x_over_hs_approx": 5.2
+          },
+          {
+            "treatment": "Reference",
+            "source_trace": "Wall-resolved reference, solid black",
+            "bracketing_centres_px": [
+              [
+                349,
+                189
+              ],
+              [
+                353,
+                183
+              ]
+            ],
+            "x_over_hs_approx": 6.0,
+            "display_label": "Wall-resolved"
+          }
+        ],
+        "digitisation": {
+          "doi": "10.1017/dce.2023.2",
+          "source_pdf_sha256": "426f0b1e9c14c87aea9b28d1635efceb4eb743a133f64b1c0df86f435e2c7410",
+          "figure": "16",
+          "native_image_size_px": [
+            740,
+            437
+          ],
+          "origin": "top left, pixel centres at integer indices",
+          "x_at_zero_px": 73.0,
+          "x_at_fourteen_px": 721.5,
+          "zero_stress_y_px": 185.3,
+          "method": "Read two trace centreline points straddling the downstream zero of streamwise wall stress. Interpolate x at zero stress, map the horizontal frame to [0,14] step heights and round to the nearest 0.1. These are approximate figure read-offs. The black reference curve is distinct from the dash-dot Le et al. comparison."
+        },
+        "note": "N is the number of graph message-passing steps. The reference is the wall-resolved simulation. The three traces are a selected comparison. The study reports upstream reattachment for all its LES runs."
+      }
+    },
+    {
+      "reference_key": "Jones2015",
+      "label": "Jones & Utyuzhnikov (2016)",
+      "source_location": "Published pp.337–338, §7 mesh; p.338 Fig. 5(a,b), p.340 Fig. 7(a,b) and p.341 §7.2, Eqs. (12) and (29); source experiment by Buice and Eaton.",
+      "figure_source_location": "Published pp.337–338, §7 mesh; p.338 Fig. 5(a,b), p.340 Fig. 7(a,b) and p.341 §7.2, Eqs. (12) and (29); source experiment by Buice and Eaton.",
+      "journal_doi": "10.1016/j.apm.2015.05.011",
+      "figure_example": {
+        "geometry": "Asymmetric diffuser",
+        "quantity": "Recirculation on the inclined wall",
+        "measurements": [
+          {
+            "model": "Log law",
+            "cells_y": 30,
+            "recirculation": false
+          },
+          {
+            "model": "Interface",
+            "cells_y": 50,
+            "recirculation": true
+          }
+        ],
+        "note": "Mesh size and treatment vary together. The interface offset is 5% of local diffuser height, and the recirculation region has an incorrect extent."
+      }
+    }
+  ]
+}

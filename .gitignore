@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+results/figures/
+manuscript/*.aux
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.fdb_latexmk
+manuscript/*.fls
+manuscript/*.log
+manuscript/*.out
+manuscript/*.synctex.gz
+manuscript/class/*.cls
+manuscript/class/*.bst

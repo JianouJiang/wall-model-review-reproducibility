@@ -1,0 +1,28 @@
+{
+  "samples": {
+    "all": {
+      "outcome": {
+        "n": 60,
+        "matches": 57,
+        "kappa": 0.8681318681318682,
+        "interval": [
+          0.5320248437119429,
+          1.0
+        ]
+      }
+    }
+  },
+  "observation_agreement": {
+    "populations": {
+      "either_labelled": {
+        "n": 742,
+        "matches": 670,
+        "kappa": 0.8716241382376193,
+        "interval": [
+          0.7599317153084091,
+          0.9376317668904807
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,697 @@
+{
+  "all": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 33,
+      "depends": 97,
+      "not_ranked": 0,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        27,
+        34
+      ],
+      "depends": [
+        97,
+        103
+      ],
+      "not_ranked": [
+        0,
+        0
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "documented": {
+    "comparisons": 12,
+    "outcomes": {
+      "indistinguishable": 1,
+      "one_closer": 2,
+      "depends": 8,
+      "not_ranked": 0,
+      "reference_dependent": 0,
+      "no_outcome": 1
+    },
+    "bounds": {
+      "indistinguishable": [
+        1,
+        1
+      ],
+      "one_closer": [
+        2,
+        2
+      ],
+      "depends": [
+        8,
+        8
+      ],
+      "not_ranked": [
+        0,
+        0
+      ],
+      "reference_dependent": [
+        0,
+        0
+      ],
+      "no_outcome": [
+        1,
+        1
+      ]
+    }
+  },
+  "stricter": {
+    "comparisons": 132,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 29,
+      "depends": 85,
+      "not_ranked": 0,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        23,
+        30
+      ],
+      "depends": [
+        85,
+        91
+      ],
+      "not_ranked": [
+        0,
+        0
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "published_controls": {
+    "comparisons": 147,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 33,
+      "depends": 96,
+      "not_ranked": 0,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        27,
+        34
+      ],
+      "depends": [
+        96,
+        102
+      ],
+      "not_ranked": [
+        0,
+        0
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "primary_scope": {
+    "comparisons": 126,
+    "outcomes": {
+      "indistinguishable": 5,
+      "one_closer": 29,
+      "depends": 83,
+      "not_ranked": 0,
+      "reference_dependent": 0,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        5,
+        5
+      ],
+      "one_closer": [
+        24,
+        29
+      ],
+      "depends": [
+        83,
+        88
+      ],
+      "not_ranked": [
+        0,
+        0
+      ],
+      "reference_dependent": [
+        0,
+        0
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "compressible": {
+    "comparisons": 7,
+    "outcomes": {
+      "indistinguishable": 2,
+      "one_closer": 2,
+      "depends": 3,
+      "not_ranked": 0,
+      "reference_dependent": 0,
+      "no_outcome": 0
+    },
+    "bounds": {
+      "indistinguishable": [
+        2,
+        2
+      ],
+      "one_closer": [
+        2,
+        2
+      ],
+      "depends": [
+        3,
+        3
+      ],
+      "not_ranked": [
+        0,
+        0
+      ],
+      "reference_dependent": [
+        0,
+        0
+      ],
+      "no_outcome": [
+        0,
+        0
+      ]
+    }
+  },
+  "smaller_symbol": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 7,
+      "one_closer": 33,
+      "depends": 98,
+      "not_ranked": 0,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        7,
+        7
+      ],
+      "one_closer": [
+        27,
+        34
+      ],
+      "depends": [
+        98,
+        104
+      ],
+      "not_ranked": [
+        0,
+        0
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "fitted_named": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 7,
+      "one_closer": 34,
+      "depends": 97,
+      "not_ranked": 0,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        7,
+        7
+      ],
+      "one_closer": [
+        28,
+        35
+      ],
+      "depends": [
+        97,
+        103
+      ],
+      "not_ranked": [
+        0,
+        0
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "coordinate_and_sweep": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 7,
+      "one_closer": 34,
+      "depends": 97,
+      "not_ranked": 0,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        7,
+        7
+      ],
+      "one_closer": [
+        27,
+        35
+      ],
+      "depends": [
+        97,
+        104
+      ],
+      "not_ranked": [
+        0,
+        0
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "published_significance": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 33,
+      "depends": 89,
+      "not_ranked": 8,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        19,
+        42
+      ],
+      "depends": [
+        89,
+        106
+      ],
+      "not_ranked": [
+        0,
+        8
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "all_significance": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 33,
+      "depends": 89,
+      "not_ranked": 8,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        19,
+        42
+      ],
+      "depends": [
+        89,
+        106
+      ],
+      "not_ranked": [
+        0,
+        8
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "length_0.05_certain": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 38,
+      "depends": 90,
+      "not_ranked": 2,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        28,
+        41
+      ],
+      "depends": [
+        90,
+        101
+      ],
+      "not_ranked": [
+        0,
+        2
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "length_unranked_0.05_certain": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 39,
+      "depends": 83,
+      "not_ranked": 8,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    }
+  },
+  "length_0.05_possible": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 38,
+      "depends": 90,
+      "not_ranked": 2,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        28,
+        41
+      ],
+      "depends": [
+        90,
+        101
+      ],
+      "not_ranked": [
+        0,
+        2
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "length_unranked_0.05_possible": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 39,
+      "depends": 83,
+      "not_ranked": 8,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    }
+  },
+  "length_0.10_certain": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 51,
+      "depends": 76,
+      "not_ranked": 3,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        33,
+        55
+      ],
+      "depends": [
+        76,
+        95
+      ],
+      "not_ranked": [
+        0,
+        3
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "length_unranked_0.10_certain": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 52,
+      "depends": 68,
+      "not_ranked": 10,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    }
+  },
+  "length_0.10_possible": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 51,
+      "depends": 76,
+      "not_ranked": 3,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        33,
+        55
+      ],
+      "depends": [
+        76,
+        95
+      ],
+      "not_ranked": [
+        0,
+        3
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "length_unranked_0.10_possible": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 52,
+      "depends": 68,
+      "not_ranked": 10,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    }
+  },
+  "length_0.20_certain": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 61,
+      "depends": 61,
+      "not_ranked": 8,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        30,
+        70
+      ],
+      "depends": [
+        61,
+        95
+      ],
+      "not_ranked": [
+        0,
+        8
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "length_unranked_0.20_certain": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 63,
+      "depends": 50,
+      "not_ranked": 17,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    }
+  },
+  "length_0.20_possible": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 61,
+      "depends": 61,
+      "not_ranked": 8,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    },
+    "bounds": {
+      "indistinguishable": [
+        8,
+        8
+      ],
+      "one_closer": [
+        30,
+        70
+      ],
+      "depends": [
+        61,
+        95
+      ],
+      "not_ranked": [
+        0,
+        8
+      ],
+      "reference_dependent": [
+        0,
+        1
+      ],
+      "no_outcome": [
+        9,
+        9
+      ]
+    }
+  },
+  "length_unranked_0.20_possible": {
+    "comparisons": 148,
+    "outcomes": {
+      "indistinguishable": 8,
+      "one_closer": 63,
+      "depends": 50,
+      "not_ranked": 17,
+      "reference_dependent": 1,
+      "no_outcome": 9
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "population": {
+    "scope_boundary_works": [
+      "N011",
+      "N080",
+      "N147",
+      "N166",
+      "N318",
+      "N372",
+      "N419",
+      "N445",
+      "N446",
+      "N635",
+      "N719",
+      "P08"
+    ],
+    "primary_scope": {
+      "eligible_works_inside": 104
+    }
+  },
+  "constitutive_constraint": {
+    "works": 17
+  },
+  "transfer": {
+    "all_counted_works": {
+      "total_works": 33,
+      "total_tests": 110
+    }
+  }
+}

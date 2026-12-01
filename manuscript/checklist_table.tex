@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\caption{Five questions for deciding whether a published test supports an intended prediction. Steps 1 and 2 specify the use and the model. Steps 3 and 4 evaluate the test against a measurement or a numerical benchmark, with numerical uncertainty from verification. Step 5 addresses prediction. The application sets the tolerance.}\label{tab:checklist}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.11\textwidth}p{0.27\textwidth}p{0.55\textwidth}@{}}
+\toprule
+Step & Question & Evidence to record and consequence \\
+\midrule
+1. Quantity & What must the calculation predict? & Specify the quantity, location, averaging interval, error measure and tolerance. Check that it responds to the wall treatment and that neither the forcing nor the outer flow fixes it (Table~\ref{tab:tests}). \\
+2. Model & Which assumptions could affect that quantity? & Record the stresses the model can return, retained momentum terms, inputs and their filtering, calibration and coupling to the LES. Identify a flow condition under which a suspected limitation could be observed. \\
+3. Test design & Where did the model inputs come from? & Distinguish prescribed reference inputs from inputs supplied by a running solver. Identify which flows informed tuning and which were held out: is agreement a fit, or a transfer to another quantity or flow? \\
+4. Comparison & How much did the model improve, and how close was it to the reference? & Match conditions and reference filtering. Carry shared uncertainty through the gain in absolute error. For measured bump friction the interval estimates modelling error. For step reattachment against wall-resolved LES it estimates a difference between models. Include the benchmark's sampling and discretisation uncertainty. Compare the whole interval at its stated coverage with the application tolerance. \\
+5. Planned use & What changes between the test and the application? & List differences in model version, flow, forcing, grid, subgrid-scale model and length scale, sampling height and quantity. Support an extension by a physical argument and sensitivity evidence at the required accuracy. \\
+\midrule
+Next test & \multicolumn{2}{p{0.85\textwidth}}{Specify the intended quantity and one change that could separate competing explanations. Fix the sampling height in physical units, refine to convergence and say whether the subgrid length is tied to the grid; then change the height. Report other changes. Without a reference, a model difference measures sensitivity, not accuracy.} \\
+\botrule
+\end{tabular*}
+\end{table*}

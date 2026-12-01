@@ -1,0 +1,713 @@
+{
+  "bases": {
+    "all": {
+      "comparisons": 148,
+      "reports": 59,
+      "outcomes": {
+        "indistinguishable": 8,
+        "one_closer": 33,
+        "depends": 97,
+        "not_ranked": 0,
+        "reference_dependent": 1,
+        "no_outcome": 9
+      },
+      "extent": {
+        "more_than_half": 17,
+        "part": 10,
+        "whole_on_ranked_cells_only": 4,
+        "throughout": 2
+      },
+      "changes_beyond_one_profile": 39,
+      "changes_only_along_one_profile": 58,
+      "pairs_by_theme": {
+        "on_off": {
+          "depends": 15,
+          "no_outcome": 2,
+          "one_closer": 3
+        },
+        "balance": {
+          "depends": 22,
+          "indistinguishable": 3,
+          "one_closer": 10
+        },
+        "law": {
+          "depends": 34,
+          "one_closer": 9,
+          "not_ranked": 1,
+          "no_outcome": 4
+        },
+        "learned": {
+          "one_closer": 11,
+          "depends": 45,
+          "no_outcome": 6
+        },
+        "imposition": {
+          "one_closer": 4,
+          "depends": 12,
+          "no_outcome": 4
+        },
+        "location": {
+          "depends": 5,
+          "one_closer": 7,
+          "indistinguishable": 4
+        },
+        "inputs": {
+          "depends": 6,
+          "indistinguishable": 4,
+          "one_closer": 2
+        },
+        "parameter": {
+          "indistinguishable": 6,
+          "one_closer": 22,
+          "no_outcome": 4,
+          "depends": 7,
+          "not_ranked": 4
+        },
+        "other": {
+          "one_closer": 4,
+          "depends": 2,
+          "reference_dependent": 1
+        },
+        "resolution": {
+          "depends": 1,
+          "one_closer": 3,
+          "no_outcome": 1
+        }
+      }
+    }
+  },
+  "pair_and_reversal_agreement": {
+    "figure_pair_segments": {
+      "all": {
+        "indistinguishable": {
+          "projected": {
+            "first": 18,
+            "second": 18,
+            "adjudicated": 17
+          },
+          "mode": "range",
+          "reasons": [
+            "report-bootstrap lower limit below 0.40"
+          ],
+          "sampled_report_count": 20,
+          "pair_entries": 268
+        },
+        "one_closer": {
+          "projected": {
+            "first": 75,
+            "second": 76,
+            "adjudicated": 75
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 20,
+          "pair_entries": 268
+        },
+        "depends": {
+          "projected": {
+            "first": 151,
+            "second": 147,
+            "adjudicated": 149
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 20,
+          "pair_entries": 268
+        },
+        "other": {
+          "projected": {
+            "first": 24,
+            "second": 27,
+            "adjudicated": 27
+          },
+          "mode": "range",
+          "reasons": [
+            "sample count movement exceeds criterion"
+          ],
+          "sampled_report_count": 20,
+          "pair_entries": 268
+        }
+      },
+      "balance": {
+        "indistinguishable": {
+          "projected": {
+            "first": 3,
+            "second": 3,
+            "adjudicated": 3
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 8,
+          "pair_entries": 35
+        },
+        "one_closer": {
+          "projected": {
+            "first": 10,
+            "second": 11,
+            "adjudicated": 10
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 8,
+          "pair_entries": 35
+        },
+        "depends": {
+          "projected": {
+            "first": 22,
+            "second": 21,
+            "adjudicated": 22
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 8,
+          "pair_entries": 35
+        },
+        "other": {
+          "projected": {
+            "first": 0,
+            "second": 0,
+            "adjudicated": 0
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 8,
+          "pair_entries": 35
+        }
+      },
+      "imposition": {
+        "indistinguishable": {
+          "projected": {
+            "first": 0,
+            "second": 0,
+            "adjudicated": 0
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 5,
+          "pair_entries": 20
+        },
+        "one_closer": {
+          "projected": {
+            "first": 4,
+            "second": 4,
+            "adjudicated": 4
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 5,
+          "pair_entries": 20
+        },
+        "depends": {
+          "projected": {
+            "first": 12,
+            "second": 12,
+            "adjudicated": 12
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 5,
+          "pair_entries": 20
+        },
+        "other": {
+          "projected": {
+            "first": 4,
+            "second": 4,
+            "adjudicated": 4
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 5,
+          "pair_entries": 20
+        }
+      },
+      "inputs": {
+        "indistinguishable": {
+          "projected": {
+            "first": 4,
+            "second": 4,
+            "adjudicated": 4
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 2,
+          "pair_entries": 12
+        },
+        "one_closer": {
+          "projected": {
+            "first": 2,
+            "second": 2,
+            "adjudicated": 2
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 2,
+          "pair_entries": 12
+        },
+        "depends": {
+          "projected": {
+            "first": 6,
+            "second": 6,
+            "adjudicated": 6
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 2,
+          "pair_entries": 12
+        },
+        "other": {
+          "projected": {
+            "first": 0,
+            "second": 0,
+            "adjudicated": 0
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 2,
+          "pair_entries": 12
+        }
+      },
+      "law": {
+        "indistinguishable": {
+          "projected": {
+            "first": 1,
+            "second": 1,
+            "adjudicated": 0
+          },
+          "mode": "range",
+          "reasons": [
+            "kappa below 0.60",
+            "report-bootstrap lower limit below 0.40"
+          ],
+          "sampled_report_count": 6,
+          "pair_entries": 48
+        },
+        "one_closer": {
+          "projected": {
+            "first": 10,
+            "second": 10,
+            "adjudicated": 9
+          },
+          "mode": "range",
+          "reasons": [
+            "report-bootstrap lower limit below 0.40"
+          ],
+          "sampled_report_count": 6,
+          "pair_entries": 48
+        },
+        "depends": {
+          "projected": {
+            "first": 32,
+            "second": 32,
+            "adjudicated": 34
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 6,
+          "pair_entries": 48
+        },
+        "other": {
+          "projected": {
+            "first": 5,
+            "second": 5,
+            "adjudicated": 5
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 6,
+          "pair_entries": 48
+        }
+      },
+      "learned": {
+        "indistinguishable": {
+          "projected": {
+            "first": 0,
+            "second": 0,
+            "adjudicated": 0
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 3,
+          "pair_entries": 62
+        },
+        "one_closer": {
+          "projected": {
+            "first": 11,
+            "second": 11,
+            "adjudicated": 11
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 3,
+          "pair_entries": 62
+        },
+        "depends": {
+          "projected": {
+            "first": 49,
+            "second": 45,
+            "adjudicated": 45
+          },
+          "mode": "range",
+          "reasons": [
+            "kappa below 0.60",
+            "report-bootstrap lower limit below 0.40",
+            "sample count movement exceeds criterion"
+          ],
+          "sampled_report_count": 3,
+          "pair_entries": 62
+        },
+        "other": {
+          "projected": {
+            "first": 2,
+            "second": 6,
+            "adjudicated": 6
+          },
+          "mode": "range",
+          "reasons": [
+            "kappa below 0.60",
+            "report-bootstrap lower limit below 0.40",
+            "sample count movement exceeds criterion",
+            "projection count movement exceeds criterion"
+          ],
+          "sampled_report_count": 3,
+          "pair_entries": 62
+        }
+      },
+      "location": {
+        "indistinguishable": {
+          "projected": {
+            "first": 4,
+            "second": 4,
+            "adjudicated": 4
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 1,
+          "pair_entries": 16
+        },
+        "one_closer": {
+          "projected": {
+            "first": 7,
+            "second": 7,
+            "adjudicated": 7
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 1,
+          "pair_entries": 16
+        },
+        "depends": {
+          "projected": {
+            "first": 5,
+            "second": 5,
+            "adjudicated": 5
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 1,
+          "pair_entries": 16
+        },
+        "other": {
+          "projected": {
+            "first": 0,
+            "second": 0,
+            "adjudicated": 0
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 1,
+          "pair_entries": 16
+        }
+      },
+      "on_off": {
+        "indistinguishable": {
+          "projected": {
+            "first": 0,
+            "second": 0,
+            "adjudicated": 0
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 4,
+          "pair_entries": 20
+        },
+        "one_closer": {
+          "projected": {
+            "first": 3,
+            "second": 3,
+            "adjudicated": 3
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 4,
+          "pair_entries": 20
+        },
+        "depends": {
+          "projected": {
+            "first": 15,
+            "second": 15,
+            "adjudicated": 15
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 4,
+          "pair_entries": 20
+        },
+        "other": {
+          "projected": {
+            "first": 2,
+            "second": 2,
+            "adjudicated": 2
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 4,
+          "pair_entries": 20
+        }
+      },
+      "other": {
+        "indistinguishable": {
+          "projected": {
+            "first": 0,
+            "second": 0,
+            "adjudicated": 0
+          },
+          "mode": "range",
+          "reasons": [
+            "no sampled entries"
+          ],
+          "sampled_report_count": 0,
+          "pair_entries": 7
+        },
+        "one_closer": {
+          "projected": {
+            "first": 4,
+            "second": 4,
+            "adjudicated": 4
+          },
+          "mode": "range",
+          "reasons": [
+            "no sampled entries"
+          ],
+          "sampled_report_count": 0,
+          "pair_entries": 7
+        },
+        "depends": {
+          "projected": {
+            "first": 2,
+            "second": 2,
+            "adjudicated": 2
+          },
+          "mode": "range",
+          "reasons": [
+            "no sampled entries"
+          ],
+          "sampled_report_count": 0,
+          "pair_entries": 7
+        },
+        "other": {
+          "projected": {
+            "first": 1,
+            "second": 1,
+            "adjudicated": 1
+          },
+          "mode": "range",
+          "reasons": [
+            "no sampled entries"
+          ],
+          "sampled_report_count": 0,
+          "pair_entries": 7
+        }
+      },
+      "parameter": {
+        "indistinguishable": {
+          "projected": {
+            "first": 6,
+            "second": 6,
+            "adjudicated": 6
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 3,
+          "pair_entries": 43
+        },
+        "one_closer": {
+          "projected": {
+            "first": 21,
+            "second": 21,
+            "adjudicated": 22
+          },
+          "mode": "range",
+          "reasons": [
+            "report-bootstrap lower limit below 0.40"
+          ],
+          "sampled_report_count": 3,
+          "pair_entries": 43
+        },
+        "depends": {
+          "projected": {
+            "first": 7,
+            "second": 8,
+            "adjudicated": 7
+          },
+          "mode": "range",
+          "reasons": [
+            "report-bootstrap lower limit below 0.40"
+          ],
+          "sampled_report_count": 3,
+          "pair_entries": 43
+        },
+        "other": {
+          "projected": {
+            "first": 9,
+            "second": 8,
+            "adjudicated": 8
+          },
+          "mode": "number",
+          "reasons": [],
+          "sampled_report_count": 3,
+          "pair_entries": 43
+        }
+      },
+      "resolution": {
+        "indistinguishable": {
+          "projected": {
+            "first": 0,
+            "second": 0,
+            "adjudicated": 0
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 1,
+          "pair_entries": 5
+        },
+        "one_closer": {
+          "projected": {
+            "first": 3,
+            "second": 3,
+            "adjudicated": 3
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 1,
+          "pair_entries": 5
+        },
+        "depends": {
+          "projected": {
+            "first": 1,
+            "second": 1,
+            "adjudicated": 1
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 1,
+          "pair_entries": 5
+        },
+        "other": {
+          "projected": {
+            "first": 1,
+            "second": 1,
+            "adjudicated": 1
+          },
+          "mode": "range",
+          "reasons": [
+            "constant sampled membership"
+          ],
+          "sampled_report_count": 1,
+          "pair_entries": 5
+        }
+      }
+    }
+  },
+  "audit_projection": {
+    "all": {
+      "indistinguishable": {
+        "mode": "number",
+        "first": 8,
+        "second": 8
+      },
+      "one_closer": {
+        "mode": "number",
+        "first": 34,
+        "second": 33
+      },
+      "depends": {
+        "mode": "number",
+        "first": 98,
+        "second": 97
+      },
+      "not_ranked": {
+        "mode": "range",
+        "first": 0,
+        "second": 0
+      },
+      "reference_dependent": {
+        "mode": "range",
+        "first": 1,
+        "second": 1
+      },
+      "no_outcome": {
+        "mode": "range",
+        "first": 7,
+        "second": 9
+      }
+    }
+  },
+  "extent_agreement": {
+    "throughout": {
+      "mode": "range",
+      "projected": {
+        "first": 2,
+        "second": 2,
+        "adjudicated": 2
+      }
+    },
+    "more_than_half": {
+      "mode": "range",
+      "projected": {
+        "first": 17,
+        "second": 16,
+        "adjudicated": 17
+      }
+    },
+    "part": {
+      "mode": "number",
+      "projected": {
+        "first": 11,
+        "second": 11,
+        "adjudicated": 10
+      }
+    },
+    "whole_on_ranked_cells_only": {
+      "mode": "number",
+      "projected": {
+        "first": 4,
+        "second": 4,
+        "adjudicated": 4
+      }
+    }
+  }
+}

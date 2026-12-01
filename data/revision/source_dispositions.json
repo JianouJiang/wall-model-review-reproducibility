@@ -1,0 +1,924 @@
+{
+  "records": [
+    {
+      "study_id": "P01",
+      "doi": "10.1016/j.anucene.2024.110807",
+      "title": "Assessment of wall models for coarse-mesh RANS simulations",
+      "edition": "Annals of Nuclear Energy 209, 110807 (2024), version of record.",
+      "source_url": "https://doi.org/10.1016/j.anucene.2024.110807",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P02",
+      "doi": "10.3303/cet2188207",
+      "title": "Validation of CFD Models for Double-Pipe Heat Exchangers with Empirical Correlations",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Chemical engineering transactions (2021).",
+      "source_url": "https://www.cetjournal.it/cet/21/88/207.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P03",
+      "doi": "10.3126/hn.v21i0.17835",
+      "title": "Numerical Study of Wall Shear and Velocities Using a Commercial CFD Code: Some Crucial Aspects to Consider",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Hydro Nepal Journal of Water Energy and Environment (2017).",
+      "source_url": "https://www.nepjol.info/index.php/HN/article/download/17835/14477",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P04",
+      "doi": "10.1299/jfst.2021jfst0007",
+      "title": "An immersed boundary method for practical simulations of high-Reynolds number flows by k-ε RANS models",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Fluid Science and Technology (2020).",
+      "source_url": "https://www.jstage.jst.go.jp/article/jfst/16/1/16_2021jfst0007/_pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P05",
+      "doi": "10.31590/ejosat.1005846",
+      "title": "Numerical Investigation of Aerodynamic Properties of Ahmed Body for Different Rear Slanted Surface Configurations",
+      "edition": "Journal layout and article identity verified in the retrieved full text, European Journal of Science and Technology (2021).",
+      "source_url": "https://dergipark.org.tr/en/download/article-file/2014051",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P06",
+      "doi": "10.1063/5.0283930",
+      "title": "Wall boundary conditions for lattice Boltzmann simulations of turbulent flows with wall functions",
+      "edition": "Deposited author manuscript by Ponsin and Lozano, identified by archive URL and checksum.",
+      "source_url": "https://arxiv.org/abs/2506.03905",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P07",
+      "doi": "10.1002/fld.4395",
+      "title": "Surface‐sampled simulations of turbulent flow at high Reynolds number",
+      "edition": "Wiley version of record, International Journal for Numerical Methods in Fluids (2017)",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/fld.4395",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P08",
+      "doi": "10.1017/jfm.2022.343",
+      "title": "Bottom wall shear stress fluctuations in shallow-water Langmuir turbulence",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Fluid Mechanics (2022).",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3DBCCE3B4BDCAFCB426085431ECD34EB/S0022112022003433a.pdf/div-class-title-bottom-wall-shear-stress-fluctuations-in-shallow-water-langmuir-turbulence-div.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P09",
+      "doi": "10.1103/physrevfluids.8.084602",
+      "title": "Quantifying inner-outer interactions in noncanonical wall-bounded flows",
+      "edition": "arXiv:2304.13707v1",
+      "source_url": "https://arxiv.org/abs/2304.13707v1",
+      "eligibility_status": "contested"
+    },
+    {
+      "study_id": "P10",
+      "doi": "10.1016/j.compfluid.2007.10.018",
+      "title": "On the outer large-scale motions of wall turbulence and their interaction with near-wall structures using large eddy simulation",
+      "edition": "HUSCAP repository cover followed by a revised manuscript submitted to Computers & Fluids, 23 January 2007.",
+      "source_url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/49858/CaF38-1_37-48.pdf",
+      "eligibility_status": "excluded"
+    },
+    {
+      "study_id": "P11",
+      "doi": "10.1017/jfm.2025.10816",
+      "title": "A formally exact wall-boundary condition in large eddy simulations using volume filtering",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Fluid Mechanics (2025).",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6CBF5189852B8655554E43E7F2B9DE5F/S0022112025108161a.pdf/div-class-title-a-formally-exact-wall-boundary-condition-in-large-eddy-simulations-using-volume-filtering-div.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P12",
+      "doi": "10.2514/1.j061041",
+      "title": "Performance of Wall-Modeled LES with Boundary-Layer-Conforming Grids for External Aerodynamics",
+      "edition": "arXiv:2107.01506v1",
+      "source_url": "https://arxiv.org/abs/2107.01506v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P13",
+      "doi": "10.5293/ijfms.2009.2.4.346",
+      "title": "Large Eddy Simulation of a High Reynolds Number Swirling Flow in a Conical Diffuser",
+      "edition": "Journal layout and article identity verified in the retrieved full text, International Journal of Fluid Machinery and Systems (2009).",
+      "source_url": "https://doi.org/10.5293/ijfms.2009.2.4.346",
+      "eligibility_status": "contested"
+    },
+    {
+      "study_id": "P14",
+      "doi": "10.1103/physrevfluids.10.044604",
+      "title": "Wall-modeled large eddy simulations using the volume-filtering framework",
+      "edition": "Physical Review Fluids 10, 044604 (2025), version of record.",
+      "source_url": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevFluids.10.044604/fulltext",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P15",
+      "doi": "10.3329/jname.v15i2.31266",
+      "title": "Large eddy simulation of turbulent channel flow using differential equation wall model",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Naval Architecture and Marine Engineering (2018).",
+      "source_url": "https://www.banglajol.info/index.php/JNAME/article/download/31266/29599",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P16",
+      "doi": "10.1017/jfm.2025.10171",
+      "title": "A new dynamic slip approach for wall-modelled large eddy simulations in a consistent discontinuous Galerkin framework",
+      "edition": "Journal of Fluid Mechanics version of record for channel, periodic hills and limiter appendix. Archived arXiv figure numbers retained for the design rows.",
+      "source_url": "https://doi.org/10.1017/jfm.2025.10171",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P17",
+      "doi": "10.1103/gfr7-6l2m",
+      "title": "Physics-based distinction of nonequilibrium effects in near-wall modeling of turbulent separation bubble with and without sweep",
+      "edition": "arXiv:2403.05476v1, submitted March 8, 2024 (PDF title page dated March 11), for figures; APS Phys. Rev. Fluids 10, 104602 (2025) for the authors' published abstract. Only v1 is listed by arXiv. Published figures could not be equated to v1.",
+      "source_url": "https://arxiv.org/abs/2403.05476v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P18",
+      "doi": "10.1017/jfm.2026.11947",
+      "title": "Turbulent flow in a square duct at extreme Reynolds number",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Fluid Mechanics (2026).",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3DAB1AC62E975591CFD93D57C53E31E/S0022112026119478a.pdf/div-class-title-turbulent-flow-in-a-square-duct-at-extreme-reynolds-number-div.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P19",
+      "doi": "10.1017/jfm.2023.331",
+      "title": "Machine learning building-block-flow wall model for large-eddy simulation",
+      "edition": "Cambridge version of record; Journal of Fluid Mechanics 963, A35 (2023).",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0022112023003312",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P20",
+      "doi": "10.1063/5.0147570",
+      "title": "Log-law recovery through reinforcement-learning wall model for large eddy simulation",
+      "edition": "Physics of Fluids 35, 055122 (2023), version of record (repository cover precedes journal pages).",
+      "source_url": "https://doi.org/10.1063/5.0147570",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P21",
+      "doi": "10.1017/dce.2024.7",
+      "title": "Using graph neural networks for wall modeling in compressible anisothermal flows",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Data-Centric Engineering (2024).",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F57EE0DDC18CC85707B8F388EA756810/S2632673624000078a.pdf/div-class-title-using-graph-neural-networks-for-wall-modeling-in-compressible-anisothermal-flows-div.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P22",
+      "doi": "10.1103/physrevfluids.6.054610",
+      "title": "Wall model based on neural networks for LES of turbulent flows over periodic hills",
+      "edition": "arXiv:2011.04157v1",
+      "source_url": "https://arxiv.org/abs/2011.04157v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P23",
+      "doi": "10.1038/s44172-024-00278-1",
+      "title": "Building-block-flow computational model for large-eddy simulation of external aerodynamic applications",
+      "edition": "Communications Engineering 3, 127 (2024), version of record.",
+      "source_url": "https://www.nature.com/articles/s44172-024-00278-1.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P24",
+      "doi": "10.1038/s42005-024-01832-1",
+      "title": "Physics informed data-driven near-wall modelling for lattice Boltzmann simulation of high Reynolds number turbulent flows",
+      "edition": "Communications Physics 7, 338 (2024), published article with repository front matter.",
+      "source_url": "https://doi.org/10.1038/s42005-024-01832-1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P25",
+      "doi": "10.1017/jfm.2024.1127",
+      "title": "A wall model for separated flows: embedded learning to improve a posteriori performance",
+      "edition": "Cambridge version of record, JFM 1002 A3 (2025); archive figures retain their own coordinates.",
+      "source_url": "https://doi.org/10.1017/jfm.2024.1127",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P26",
+      "doi": "10.1038/s41467-022-28957-7",
+      "title": "Scientific multi-agent reinforcement learning for wall-models of turbulent flows",
+      "edition": "Nature Communications 13, 1443 (2022), publisher PDF.",
+      "source_url": "https://www.nature.com/articles/s41467-022-28957-7.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P27",
+      "doi": "10.1299/kikaib.71.1694",
+      "title": "Numerical Analysis on Steady State In-Cylinder-Flow by Partial Cells in Cartesian Coordinate Method and Verification with PIV Measurement",
+      "edition": "Journal layout and article identity verified in the retrieved full text, TRANSACTIONS OF THE JAPAN SOCIETY OF MECHANICAL ENGINEERS Series B (2005).",
+      "source_url": "https://www.jstage.jst.go.jp/article/kikaib1979/71/706/71_706_1694/_pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P28",
+      "doi": "10.1017/jfm.2026.11595",
+      "title": "Reynolds number invariance in the coherent structures of wall-bounded turbulence",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Fluid Mechanics (2026).",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/29E7EA6DF80CC7E8B45474593413F18A/S002211202611595Xa.pdf/div-class-title-reynolds-number-invariance-in-the-coherent-structures-of-wall-bounded-turbulence-div.pdf",
+      "eligibility_status": "excluded"
+    },
+    {
+      "study_id": "P29",
+      "doi": "10.1016/j.jcp.2025.114532",
+      "title": "A weakly compressible SPH method for RANS simulation of wall-bounded turbulent flows",
+      "edition": "Author preprint arXiv:2501.18397v1 (30 January 2025); attributed to subsequent Journal of Computational Physics article.",
+      "source_url": "https://arxiv.org/abs/2501.18397v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P30",
+      "doi": "10.1063/5.0242532",
+      "title": "An enrichment wall modeling framework for spectral element methods",
+      "edition": "arXiv:2403.05670v4",
+      "source_url": "https://arxiv.org/abs/2403.05670v4",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P31",
+      "doi": "10.2514/1.j063691",
+      "title": "Wall Modeling of Turbulent Flows with Varying Pressure Gradients Using Multi-Agent Reinforcement Learning",
+      "edition": "Zhou & Bae author preprint arXiv:2305.02540v3 (26 July 2024); linked AIAA Journal article DOI 10.2514/1.J063691.",
+      "source_url": "https://arxiv.org/abs/2305.02540v3",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P32",
+      "doi": "10.46491/jp.v4e3.398.58-66",
+      "title": "STUDI NUMERIK PERBANDINGAN KARAKTERISTIK ALIRAN BACKWARD FACING STEP DENGAN BODI PENGGANGGU (BUMP) TIPE RECTANGULAR DENGAN BILANGAN REYNOLDS TINGGI",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Jurnal Penelitian (2019).",
+      "source_url": "https://ejournal.poltekbangsby.ac.id/index.php/jurnalpenelitian/article/download/398/400",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P33",
+      "doi": "10.14529/jsfi220406",
+      "title": "Penalized Wall Function Method for Turbulent Flow Modeling",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Supercomputing Frontiers and Innovations (2022).",
+      "source_url": "https://superfri.org/index.php/superfri/article/download/480/715",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P34",
+      "doi": "10.2507/ijsimm13(1)4.253",
+      "title": "Adiabatic Flow Simulation in an Air-Conditioned Vehicle Passenger Compartment",
+      "edition": "Journal layout and article identity verified in the retrieved full text, International Journal of Simulation Modelling (2014).",
+      "source_url": "https://doi.org/10.2507/ijsimm13(1)4.253",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P35",
+      "doi": "10.2322/astj.jsass-d-20-00021",
+      "title": "Validation of Wall-Modeled LES Based on Lattice Boltzmann Method with Turbulent Channel Flow",
+      "edition": "Journal layout and article identity verified in the retrieved full text, AEROSPACE TECHNOLOGY JAPAN THE JAPAN SOCIETY FOR AERONAUTICAL AND SPACE SCIENCES (2020).",
+      "source_url": "https://www.jstage.jst.go.jp/article/astj/19/0/19_JSASS-D-20-00021/_pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "P36",
+      "doi": "10.1017/jfm.2019.360",
+      "title": "Wall-modelled large-eddy simulation of turbulent flow past airfoils",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Fluid Mechanics (2019).",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1872E2901B3CC9A5C3242D242AB1D907/S0022112019003604a.pdf/div-class-title-wall-modelled-large-eddy-simulation-of-turbulent-flow-past-airfoils-div.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N008",
+      "doi": "10.17512/jamcm.2022.2.04",
+      "title": "Application of a near wall model to Navier-Stokes equations with nonlinear time-relaxation model",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Applied Mathematics and Computational Mechanics (2022).",
+      "source_url": "https://doi.org/10.17512/jamcm.2022.2.04",
+      "eligibility_status": "excluded"
+    },
+    {
+      "study_id": "N011",
+      "doi": "10.1017/jfm.2025.10150",
+      "title": "A deep learning approach to wall-shear stress quantification: from numerical training to zero-shot experimental application",
+      "edition": "Publisher PDF, Journal of Fluid Mechanics 1014 (2025) A1, article pp. 1–43; title page verified.",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S002211202510150X",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N019",
+      "doi": "10.1016/j.nucengdes.2023.112302",
+      "title": "Demonstration of RANS models with wall functions in the spectral element code Nek5000",
+      "edition": "Author manuscript deposited with OSTI; use the section and figure numbers in that file.",
+      "source_url": "https://www.osti.gov/servlets/purl/2377413",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N025",
+      "doi": "10.1002/fld.4712",
+      "title": "A multiscale approach to hybrid RANS/LES wall modeling within a high‐order discontinuous Galerkin scheme using function enrichment",
+      "edition": "Typeset International Journal for Numerical Methods in Fluids 90 (2019), pp. 81–113, retrieved from the TUM author repository.",
+      "source_url": "https://doi.org/10.1002/fld.4712",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N037",
+      "doi": "10.1017/flo.2025.10032",
+      "title": "Large language model driven development of turbulence models",
+      "edition": "arXiv:2505.01681v1",
+      "source_url": "https://arxiv.org/abs/2505.01681v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N054",
+      "doi": "10.1016/j.ijheatfluidflow.2026.110596",
+      "title": "Benchmarking of CFD modelling of a reactor vessel auxiliary cooling system (RVACS)",
+      "edition": "Journal layout and article identity verified in the retrieved full text, International Journal of Heat and Fluid Flow (2026).",
+      "source_url": "https://eprints.whiterose.ac.uk/id/eprint/245405/1/1-s2.0-S0142727X26003620-main.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N076",
+      "doi": "10.1063/1.5099658",
+      "title": "Algebraic non-equilibrium wall-stress modeling for large eddy simulation based on analytical integration of the thin boundary-layer equation",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Physics of Fluids (2019).",
+      "source_url": "https://omu.repo.nii.ac.jp/record/11599/files/2019000225.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N080",
+      "doi": "10.1108/hff-09-2025-0715",
+      "title": "Cause-and-effect approach to turbulence forecasting",
+      "edition": "arXiv:2509.25065v1",
+      "source_url": "https://arxiv.org/abs/2509.25065v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N085",
+      "doi": "10.1017/jfm.2026.11426",
+      "title": "Model of incompressible turbulent flows via a kinetic theory",
+      "edition": "arXiv:2512.06433v2",
+      "source_url": "https://arxiv.org/abs/2512.06433v2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N144",
+      "doi": "10.1016/j.ijheatfluidflow.2021.108879",
+      "title": "Data-driven enhancement of coherent structure-based models for predicting instantaneous wall turbulence",
+      "edition": "arXiv:2107.01750v2",
+      "source_url": "https://arxiv.org/abs/2107.01750v2",
+      "eligibility_status": "excluded"
+    },
+    {
+      "study_id": "N147",
+      "doi": "10.1088/0169-5983/41/1/012203",
+      "title": "Limiters and wall treatments in applied turbulence modeling",
+      "edition": "Publisher PDF, Fluid Dynamics Research 41 (2009) 012203, 18 printed pages and a cover. Article title page PDF p. 2 labels it INVITED REVIEW.",
+      "source_url": "https://iopscience.iop.org/article/10.1088/0169-5983/41/1/012203/pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N164",
+      "doi": "10.12941/jksiam.2016.20.037",
+      "title": "LARGE EDDY SIMULATION OF TURBULENT CHANNEL FLOW USING ALGEBRAIC WALL MODEL",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of the Korea Society for Industrial and Applied Mathematics (2016).",
+      "source_url": "https://doi.org/10.12941/jksiam.2016.20.037",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N166",
+      "doi": "10.1103/physrevfluids.9.104602",
+      "title": "Mechanisms and models of the turbulent boundary layers at transcritical conditions",
+      "edition": "Deposited author manuscript with numbered lines; journal DOI linked separately.",
+      "source_url": "https://www.osti.gov/servlets/purl/2584263",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N174",
+      "doi": "10.3934/dcdss.2023212",
+      "title": "Key ingredients for wall-modeled LES with the Lattice Boltzmann method: Systematic comparison of collision schemes, SGS models, and wall functions on simulation accuracy and efficiency for turbulent channel flow",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Discrete and Continuous Dynamical Systems - S (2023).",
+      "source_url": "https://www.aimsciences.org/data/article/export-pdf?id=6578251d4aaea52710702d59",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N181",
+      "doi": "10.1016/j.jcp.2025.114029",
+      "title": "A total-shear-stress-conserved wall model for large-eddy simulation of high-Reynolds number wall turbulence",
+      "edition": "arXiv:2411.12402v1",
+      "source_url": "https://arxiv.org/abs/2411.12402v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N188",
+      "doi": "10.4038/engineer.v59i1.7732",
+      "title": "CFD Analysis of Transition & Turbulent Flow Through Pipes",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Engineer Journal of the Institution of Engineers Sri Lanka (2026).",
+      "source_url": "https://engineer.sljol.info/articles/7732/files/699e941c2d396.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N189",
+      "doi": "10.1016/j.jcp.2024.113128",
+      "title": "Centralized gradient-based reconstruction for wall modeled large eddy simulations of hypersonic boundary layer transition",
+      "edition": "arXiv:2405.11376v1",
+      "source_url": "https://arxiv.org/abs/2405.11376v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N195",
+      "doi": "10.1016/j.cpc.2019.01.016",
+      "title": "A library for wall-modelled large-eddy simulation based on OpenFOAM technology",
+      "edition": "arXiv:1807.11786v1 (2018), pp. 13–29. Journal DOI 10.1016/j.cpc.2019.01.016.",
+      "source_url": "https://arxiv.org/abs/1807.11786v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N218",
+      "doi": "10.1016/j.cma.2026.119100",
+      "title": "Density-based topology optimization for turbulent fluid flow using the standard k–ɛ RANS model with wall functions imposed through an implicit wall penalty formulation",
+      "edition": "arXiv:2601.02202v1",
+      "source_url": "https://arxiv.org/abs/2601.02202v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N239",
+      "doi": "10.1016/j.compfluid.2026.107247",
+      "title": "A features-embedded-learning immersed boundary model for large-eddy simulation of turbulent flows with complex boundaries",
+      "edition": "arXiv:2506.21985v1 (2025), pp. 6–21; journal DOI 10.1016/j.compfluid.2026.107247.",
+      "source_url": "https://arxiv.org/abs/2506.21985v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N240",
+      "doi": "10.1017/jfm.2023.857",
+      "title": "A POD-mode-augmented wall model and its applications to flows at non-equilibrium conditions",
+      "edition": "arXiv:2301.06803v2",
+      "source_url": "https://arxiv.org/abs/2301.06803v2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N251",
+      "doi": "10.3311/pptr.22671",
+      "title": "Comparison of Different Turbulence Models and Wall Treatment Methods for Vehicle Aerodynamics Investigations",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Periodica Polytechnica Transportation Engineering (2023).",
+      "source_url": "https://pp.bme.hu/tr/article/download/22671/9971",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N253",
+      "doi": "10.1017/jfm.2022.1030",
+      "title": "A unified understanding of scale-resolving simulations and near-wall modelling of turbulent flows using optimal finite-element projections",
+      "edition": "arXiv:2207.13060v1",
+      "source_url": "https://arxiv.org/abs/2207.13060v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N262",
+      "doi": "10.1063/5.0302986",
+      "title": "Flux-controlled wall model for large eddy simulation integrating the compressible law of the wall",
+      "edition": "arXiv:2512.04688v2",
+      "source_url": "https://arxiv.org/abs/2512.04688v2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N273",
+      "doi": "10.1299/jtst.2020jtst0014",
+      "title": "Performance of a hybrid LES/RANS model combined with a wall function for predicting quite high Reynolds-number turbulent channel flows up to Reτ=6×107",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Thermal Science and Technology (2020).",
+      "source_url": "https://www.jstage.jst.go.jp/article/jtst/15/2/15_2020jtst0014/_pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N280",
+      "doi": "10.1016/j.compfluid.2021.104885",
+      "title": "Predictive accuracy of wall-modelled large-eddy simulation on unstructured grids",
+      "edition": "Version of record, Comput. Fluids 221, 104885, Chalmers copy. Also checked arXiv:2009.00295v1 §§3–4.",
+      "source_url": "https://research.chalmers.se/publication/522898/file/522898_Fulltext.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N291",
+      "doi": "10.2478/ijnaoe-2013-0116",
+      "title": "Investigation on the wall function implementation for the prediction of ship resistance",
+      "edition": "Journal layout and article identity verified in the retrieved full text, International Journal of Naval Architecture and Ocean Engineering (2013).",
+      "source_url": "https://doi.org/10.2478/ijnaoe-2013-0116",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N297",
+      "doi": "10.1016/j.jnnfm.2023.105136",
+      "title": "Wall-modeled large-eddy simulation of turbulent non-Newtonian power-law fluid flows",
+      "edition": "Author manuscript on arXiv; version identified by file checksum, journal figure identity unverified.",
+      "source_url": "https://arxiv.org/abs/2511.08572",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N300",
+      "doi": "10.3390/e26121095",
+      "title": "A Near-Wall Methodology for Large-Eddy Simulation Based on Dynamic Hybrid RANS-LES",
+      "edition": "Published JATS article XML, Entropy (2024).",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11675691/fullTextXML",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N318",
+      "doi": "10.1016/j.compfluid.2023.106014",
+      "title": "Improved Delayed Detached Eddy Simulation with Reynolds-stress background modelling",
+      "edition": "arXiv:2301.07223v2",
+      "source_url": "https://arxiv.org/abs/2301.07223v2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N327",
+      "doi": "10.1017/jfm.2018.838",
+      "title": "Dynamic slip wall model for large-eddy simulation",
+      "edition": "arXiv:1810.04214v1",
+      "source_url": "https://arxiv.org/abs/1810.04214v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N332",
+      "doi": "10.1016/j.ijheatfluidflow.2023.109200",
+      "title": "Predicting the wall-shear stress and wall pressure through convolutional neural networks",
+      "edition": "arXiv:2303.00706v1",
+      "source_url": "https://arxiv.org/abs/2303.00706v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N339",
+      "doi": "10.1063/5.0306421",
+      "title": "Enhanced wall-boundary modeling for turbulent flows using the lattice Boltzmann method with adaptive Cartesian grids",
+      "edition": "Author-accepted Physics of Fluids manuscript bearing DOI 10.1063/5.0306421, distributed through arXiv:2601.18443.",
+      "source_url": "https://arxiv.org/abs/2601.18443",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N357",
+      "doi": "10.1017/jfm.2023.585",
+      "title": "A multi-time-scale wall model for large-eddy simulations and applications to non-equilibrium channel flows",
+      "edition": "Journal of Fluid Mechanics 974, A51 (2023), version of record.",
+      "source_url": "https://doi.org/10.1017/jfm.2023.585",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N358",
+      "doi": "10.1016/j.apm.2015.05.011",
+      "title": "A near-wall domain decomposition approach in application to turbulent flow in a diffuser",
+      "edition": "Author-hosted published PDF, Applied Mathematical Modelling 40 (2016) 329–342; source pagination, running headers, Fig. 5, Fig. 7 and §7.2 checked against the Manchester accepted manuscript. Local HTTP timed out on the author server; published PDF read through the research browser.",
+      "source_url": "https://personalpages.manchester.ac.uk/staff/S.Utyuzhnikov/Papers/AMM_AJSU2016.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N364",
+      "doi": "10.1016/j.compfluid.2019.03.025",
+      "title": "Systematic study of accuracy of wall-modeled large eddy simulation using uncertainty quantification techniques",
+      "edition": "arXiv:1810.05213v2 (2019), pp. 7–15, 30–32; journal DOI 10.1016/j.compfluid.2019.03.025.",
+      "source_url": "https://arxiv.org/abs/1810.05213v2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N372",
+      "doi": "10.1063/5.0201967",
+      "title": "Large eddy simulations of turbulent pipe flows at moderate Reynolds numbers",
+      "edition": "arXiv:2211.04359v2",
+      "source_url": "https://arxiv.org/abs/2211.04359v2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N391",
+      "doi": "10.1016/j.cpc.2025.109546",
+      "title": "CaLES: A GPU-accelerated solver for large-eddy simulation of wall-bounded flows",
+      "edition": "arXiv:2411.09364v2",
+      "source_url": "https://arxiv.org/abs/2411.09364v2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N392",
+      "doi": "10.1063/5.0153526",
+      "title": "Wall-modeled large-eddy simulation integrated with synthetic turbulence generator for multiple-relaxation-time lattice Boltzmann method",
+      "edition": "arXiv:2304.04214v1",
+      "source_url": "https://arxiv.org/abs/2304.04214v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N395",
+      "doi": "10.1016/j.jcp.2024.112948",
+      "title": "Sensitivity analysis of wall-modeled large-eddy simulation for separated turbulent flow",
+      "edition": "Author-hosted Elsevier version of record. Title page states Journal of Computational Physics 506 (2024) 112948.",
+      "source_url": "https://www.its.caltech.edu/~jbae/publications/Zhou_Bae_2024_JCP.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N400",
+      "doi": "10.1016/j.ijheatfluidflow.2026.110514",
+      "title": "Generalization capability of deep learning for predicting drag reduction in pulsating turbulent pipe flow with arbitrary acceleration and deceleration",
+      "edition": "arXiv:2512.24757v2 dated 20 June 2026, 56 PDF pages; title page verified. Crossref locates IJHFF 121, 110514 (2026). Publisher full text gave HTTP 403; Elsevier article API timed out; OpenAlex lists arXiv as the open copy.",
+      "source_url": "https://arxiv.org/abs/2512.24757v2",
+      "eligibility_status": "excluded"
+    },
+    {
+      "study_id": "N418",
+      "doi": "10.1103/physrevfluids.9.124603",
+      "title": "Nonequilibrium wall model for large eddy simulations of complex flows exhibiting turbulent smooth body separation",
+      "edition": "27-page typeset APS version, Physical Review Fluids 9, 124603 (2024). Title page with authors, receipt 16 July, acceptance 25 Nov, publication 20 Dec inspected from author’s public published PDF (uploaded 21 Dec 2024). A separate checksum below belongs to the arXiv v1 PDF; the raw bytes of the VOR were not returned to the local HTTP client.",
+      "source_url": "https://www.researchgate.net/profile/Rahul-Agrawal-22/publication/387287722_Nonequilibrium_wall_model_for_large_eddy_simulations_of_complex_flows_exhibiting_turbulent_smooth_body_separation/links/67667010117f340ec3d19049/Nonequilibrium-wall-model-for-large-eddy-simulations-of-complex-flows-exhibiting-turbulent-smooth-body-separation.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N419",
+      "doi": "10.4028/www.scientific.net/ddf.312-315.671",
+      "title": "Numerical Simulations of Heat Transfer in Plane Channel Flow",
+      "edition": "Author manuscript at the listed arXiv address; the section and figure coordinates refer to this file.",
+      "source_url": "https://arxiv.org/abs/1011.4694",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N434",
+      "doi": "10.1016/j.compfluid.2023.105796",
+      "title": "Residual estimation for grid modification in wall-modeled large eddy simulation using unstructured high-order methods",
+      "edition": "arXiv:2301.03199v1",
+      "source_url": "https://arxiv.org/abs/2301.03199v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N437",
+      "doi": "10.1017/jfm.2025.10819",
+      "title": "Wall-model response to departure from equilibrium in turbulent flows over rough surfaces",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Fluid Mechanics (2025).",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/31DFC47425BBE0B4CC8C0BD33823427D/S0022112025108197a.pdf/div-class-title-wall-model-response-to-departure-from-equilibrium-in-turbulent-flows-over-rough-surfaces-div.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N444",
+      "doi": "10.1038/s41598-020-69671-y",
+      "title": "Characterization of pressure fluctuations within a controlled-diffusion blade boundary layer using the equilibrium wall-modelled LES",
+      "edition": "Published JATS article XML, Scientific Reports (2020).",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7391728/fullTextXML",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N445",
+      "doi": "10.46939/j.sci.arts-25.4-c03",
+      "title": "NUMERICAL ANALYSIS OF UNSTEADY PULSATING FLOWS USING A MODIFIED WALL-FUNCTION",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Science and Arts (2025).",
+      "source_url": "https://ltu.diva-portal.org/smash/get/diva2:2039973/FULLTEXT01",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N446",
+      "doi": "10.1017/jfm.2022.1024",
+      "title": "Two-scale solution for tripped turbulent boundary layer",
+      "edition": "Cambridge version of record, JFM 955, A5 (2023)",
+      "source_url": "https://doi.org/10.1017/jfm.2022.1024",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N456",
+      "doi": "10.3390/e23060725",
+      "title": "Predictions of Conjugate Heat Transfer in Turbulent Channel Flow Using Advanced Wall-Modeled Large Eddy Simulation Techniques",
+      "edition": "Published JATS article XML, Entropy (2021).",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8230178/fullTextXML",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N457",
+      "doi": "10.1002/fld.4409",
+      "title": "Wall modeling via function enrichment within a high‐order DG method for RANS simulations of incompressible flow",
+      "edition": "arXiv:1610.08205v1",
+      "source_url": "https://arxiv.org/abs/1610.08205v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N459",
+      "doi": "10.1016/j.jbiomech.2010.04.038",
+      "title": "Computational fluid dynamics analysis of cyclist aerodynamics: Performance of different turbulence-modelling and boundary-layer modelling approaches",
+      "edition": "Deposited author text with printed journal citation. Use this copy’s figures.",
+      "source_url": "https://www.dora.lib4ri.ch/empa/dload/empa:4092/PDF2/view",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N464",
+      "doi": "10.1017/jfm.2021.1156",
+      "title": "A Lagrangian relaxation towards equilibrium wall model for large eddy simulation",
+      "edition": "arXiv:2107.02329v2",
+      "source_url": "https://arxiv.org/abs/2107.02329v2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N476",
+      "doi": "10.1002/fld.873",
+      "title": "Generalized wall functions and their application for simulation of turbulent flows",
+      "edition": "Author edition of Generalized Wall-functions; use the listed archive file.",
+      "source_url": "https://export.arxiv.org/pdf/physics/0310109",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N497",
+      "doi": "10.1007/s10494-025-00641-y",
+      "title": "Wall Model Based on a Mixture Density Network to Predict the Wall Shear Stress Distribution for Turbulent Separated Flows",
+      "edition": "Version of record, Flow, Turbulence and Combustion 115, 1157–1180 (2025). The PDF header labels this a Review, but §3.2.2 and Tables 4–5 contain original matched simulations.",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10494-025-00641-y.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N498",
+      "doi": "10.3390/jmse14171599",
+      "title": "Investigation of Turbulent Skin Friction Behaviour over Coated, Biofouled, and Laser-Cleaned Marine Surfaces",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Journal of Marine Science and Engineering (2026).",
+      "source_url": "https://strathprints.strath.ac.uk/97296/1/Bordbar-etal-2026-Investigation-of-turbulent-skin-friction.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N500",
+      "doi": "10.1088/1873-7005/ac1782",
+      "title": "A wall function approach in lattice Boltzmann method: algorithm and validation using turbulent channel flow",
+      "edition": "Author manuscript marked under review. Use the archive figures and journal DOI separately.",
+      "source_url": "https://arxiv.org/abs/2009.04352",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N502",
+      "doi": "10.1016/j.compfluid.2018.07.019",
+      "title": "Wall modeling via function enrichment: Extension to detached-eddy simulation",
+      "edition": "arXiv:1712.08469v1",
+      "source_url": "https://arxiv.org/abs/1712.08469v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N530",
+      "doi": "10.5194/gmd-12-2607-2019",
+      "title": "Implementation of an immersed boundary method in the Meso-NH v5.2 model: applications to an idealized urban environment",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Geoscientific model development (2019).",
+      "source_url": "https://gmd.copernicus.org/articles/12/2607/2019/gmd-12-2607-2019.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N540",
+      "doi": "10.1115/1.4068997",
+      "title": "Wall-Modeled Large Eddy Simulation of Turbulent Smooth Body Separation Using the openfoam Flow Solver",
+      "edition": "arXiv:2412.16668v1",
+      "source_url": "https://arxiv.org/abs/2412.16668v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N551",
+      "doi": "10.1017/jfm.2023.143",
+      "title": "Wall-modelled large-eddy simulation of three-dimensional turbulent boundary layer in a bent square duct",
+      "edition": "Journal of Fluid Mechanics 960, A29 (2023), Hu, Hayat & Park, version of record.",
+      "source_url": "https://doi.org/10.1017/jfm.2023.143",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N556",
+      "doi": "10.1063/5.0283984",
+      "title": "Wall-modeled large-eddy simulation based on spectral-element discretization",
+      "edition": "Publisher HTML, Phys. Fluids 37, 105158, published 22 October 2025, three authors; publisher PDF title page also verified. CC BY. Compared with two-author arXiv:2404.05378v1 Table III.",
+      "source_url": "https://doi.org/10.1063/5.0283984",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N582",
+      "doi": "10.1016/j.euromechflu.2022.03.013",
+      "title": "A new single formula for the law of the wall and its application to wall-modeled large-eddy simulation",
+      "edition": "arXiv:2104.09054v1",
+      "source_url": "https://arxiv.org/abs/2104.09054v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N592",
+      "doi": "10.1017/dce.2026.10064",
+      "title": "Hierarchical Fourier Neural Operator (HFNO): an interpretable data-driven decomposition strategy for turbulent flows",
+      "edition": "arXiv:2511.01535v1",
+      "source_url": "https://arxiv.org/abs/2511.01535v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N596",
+      "doi": "10.1115/1.4062165",
+      "title": "Numerical and Experimental Analysis of the Cold Flow Physics of a Nonpremixed Industrial Gas Burner",
+      "edition": "Numbered author manuscript; full text read in the archived file.",
+      "source_url": "https://eprints.lancs.ac.uk/id/eprint/191312/1/FE_22_1566_final.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N611",
+      "doi": "10.1016/j.jcp.2016.04.001",
+      "title": "A new approach to wall modeling in LES of incompressible flow via function enrichment",
+      "edition": "Krank & Wall, arXiv:1505.05786v1 (2015), pp. 12–22. Journal of Computational Physics 316 (2016), DOI 10.1016/j.jcp.2016.04.001.",
+      "source_url": "https://arxiv.org/abs/1505.05786v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N623",
+      "doi": "10.1103/physrevfluids.8.064603",
+      "title": "Survey of machine-learning wall models for large-eddy simulation",
+      "edition": "arXiv:2211.03614v2",
+      "source_url": "https://arxiv.org/abs/2211.03614v2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N626",
+      "doi": "10.1017/dce.2023.2",
+      "title": "Modeling the wall shear stress in large-eddy simulation using graph neural networks",
+      "edition": "Cambridge version of record, Data-Centric Engineering 4, e7 (2023).",
+      "source_url": "https://doi.org/10.1017/dce.2023.2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N632",
+      "doi": "10.1017/flo.2021.17",
+      "title": "Large eddy simulation of aircraft at affordable cost: a milestone in computational fluid dynamics",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Flow (2021).",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D5659DC34EE5F0F3D6A273AFF14C1286/S2633425921000179a.pdf/div-class-title-large-eddy-simulation-of-aircraft-at-affordable-cost-a-milestone-in-computational-fluid-dynamics-div.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N635",
+      "doi": "10.1007/s10494-021-00286-7",
+      "title": "Adjoint Complement to the Universal Momentum Law of the Wall",
+      "edition": "arXiv:2012.09564v1",
+      "source_url": "https://arxiv.org/abs/2012.09564v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N647",
+      "doi": "10.1007/s10494-018-9972-9",
+      "title": "High Reynolds Number Airfoil: From Wall-Resolved to Wall-Modeled LES",
+      "edition": "Liège deposit marked postprint, with published 2018 bibliographic details.",
+      "source_url": "https://orbi.uliege.be/bitstream/2268/262464/1/Fr%c3%a8re2018_Article_HighReynoldsNumberAirfoilFromW.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N653",
+      "doi": "10.1108/hff-06-2022-0389",
+      "title": "Experimental and LBM analysis of medium-Reynolds number fluid flow around NACA0012 airfoil",
+      "edition": "arXiv:2302.04951v1",
+      "source_url": "https://arxiv.org/abs/2302.04951v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N655",
+      "doi": "10.1017/jfm.2019.869",
+      "title": "Non-equilibrium three-dimensional boundary layers at moderate Reynolds numbers",
+      "edition": "Journal of Fluid Mechanics 883, A20 (2020), Lozano-Durán, Giometto, Park & Moin, version of record.",
+      "source_url": "https://doi.org/10.1017/jfm.2019.869",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N657",
+      "doi": "10.1016/j.jfoodeng.2012.09.003",
+      "title": "CFD modelling of flow and scalar exchange of spherical food products: Turbulence and boundary-layer modelling",
+      "edition": "Deposited author text, with journal citation in the header.",
+      "source_url": "https://lirias.kuleuven.be/retrieve/23a33a12-587b-4e49-a10b-bd3b23784dc2",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N672",
+      "doi": "10.1016/j.jcp.2019.04.063",
+      "title": "Error scaling of large-eddy simulation in the outer region of wall-bounded turbulence",
+      "edition": "arXiv:1806.01914v5",
+      "source_url": "https://arxiv.org/abs/1806.01914v5",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N674",
+      "doi": "10.1080/14685248.2025.2476430",
+      "title": "Hybrid LES/RANS for flows including separation: a new wall function using machine learning based on binary search trees",
+      "edition": "Journal of Turbulence 26 (2025), Davidson, version of record, pp. 90–111.",
+      "source_url": "https://research.chalmers.se/publication/545663/file/545663_Fulltext.pdf",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N680",
+      "doi": "10.1016/j.jcp.2023.112175",
+      "title": "Efficient spectral implementation of ODE wall model and the extension of integral wall model to unstructured LES solvers",
+      "edition": "arXiv:2111.02542v4",
+      "source_url": "https://arxiv.org/abs/2111.02542v4",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N707",
+      "doi": "10.15832/ankutbd.433830",
+      "title": "Measurement and Prediction of Total Friction Losses in Drip Irrigation Laterals with Cylindrical Integrated in-line Drip Emitters using CFD Analysis Method",
+      "edition": "Journal layout and article identity verified in the retrieved full text, Tarım Bilimleri Dergisi (2019).",
+      "source_url": "https://dergipark.org.tr/en/download/article-file/800197",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N709",
+      "doi": "10.1108/hff-09-2025-0724",
+      "title": "Efficient wall-modelled large eddy simulation of rotors using homogenized lattice Boltzmann methods",
+      "edition": "arXiv:2510.13726v1",
+      "source_url": "https://arxiv.org/abs/2510.13726v1",
+      "eligibility_status": "documented eligible design"
+    },
+    {
+      "study_id": "N719",
+      "doi": "10.1017/jfm.2024.1007",
+      "title": "Informative and non-informative decomposition of turbulent flow fields",
+      "edition": "arXiv:2402.11448v2",
+      "source_url": "https://arxiv.org/abs/2402.11448v2",
+      "eligibility_status": "documented eligible design"
+    }
+  ]
+}

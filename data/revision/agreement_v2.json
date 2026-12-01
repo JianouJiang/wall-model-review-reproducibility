@@ -1,0 +1,1441 @@
+{
+  "statistics": {
+    "fresh_random_sample": {
+      "broad": {
+        "both": 13,
+        "first_only": 2,
+        "second_only": 0,
+        "neither": 15,
+        "n": 30,
+        "kappa": 0.8666666666666667,
+        "kappa_bootstrap_95": [
+          0.6666666666666667,
+          1.0
+        ]
+      }
+    },
+    "constitutive_pool": {
+      "constitutive": {
+        "both": 14,
+        "first_only": 6,
+        "second_only": 1,
+        "neither": 23,
+        "n": 44,
+        "kappa": 0.672340425531915,
+        "kappa_bootstrap_95": [
+          0.4398067055909413,
+          0.8636363636363635
+        ]
+      }
+    },
+    "transfer_pool": {
+      "has_transfer": {
+        "both": 33,
+        "first_only": 1,
+        "second_only": 1,
+        "neither": 8,
+        "n": 43,
+        "kappa": 0.8594771241830067,
+        "kappa_bootstrap_95": [
+          0.6143497757847531,
+          1.0
+        ]
+      }
+    }
+  },
+  "sample": {
+    "fresh_random_sample": [
+      "N181",
+      "N188",
+      "N218",
+      "N239",
+      "N253",
+      "N262",
+      "N273",
+      "N318",
+      "N332",
+      "N339",
+      "N364",
+      "N372",
+      "N444",
+      "N446",
+      "N498",
+      "N530",
+      "N551",
+      "N592",
+      "N596",
+      "N611",
+      "N657",
+      "N709",
+      "P01",
+      "P05",
+      "P06",
+      "P13",
+      "P16",
+      "P19",
+      "P24",
+      "P26"
+    ],
+    "fresh_sample_frame": [
+      "N019",
+      "N025",
+      "N037",
+      "N076",
+      "N080",
+      "N164",
+      "N166",
+      "N181",
+      "N188",
+      "N195",
+      "N218",
+      "N239",
+      "N251",
+      "N253",
+      "N262",
+      "N273",
+      "N297",
+      "N300",
+      "N318",
+      "N332",
+      "N339",
+      "N364",
+      "N372",
+      "N392",
+      "N395",
+      "N434",
+      "N437",
+      "N444",
+      "N445",
+      "N446",
+      "N456",
+      "N457",
+      "N459",
+      "N464",
+      "N497",
+      "N498",
+      "N500",
+      "N502",
+      "N530",
+      "N551",
+      "N582",
+      "N592",
+      "N596",
+      "N611",
+      "N647",
+      "N653",
+      "N655",
+      "N657",
+      "N674",
+      "N680",
+      "N707",
+      "N709",
+      "P01",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P12",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P18",
+      "P19",
+      "P20",
+      "P23",
+      "P24",
+      "P25",
+      "P26",
+      "P27",
+      "P30",
+      "P31",
+      "P32",
+      "P33",
+      "P34",
+      "P35",
+      "P36"
+    ],
+    "all_works_read_twice": [
+      "N011",
+      "N025",
+      "N037",
+      "N076",
+      "N080",
+      "N147",
+      "N166",
+      "N181",
+      "N188",
+      "N195",
+      "N218",
+      "N239",
+      "N240",
+      "N253",
+      "N262",
+      "N273",
+      "N291",
+      "N297",
+      "N300",
+      "N318",
+      "N327",
+      "N332",
+      "N339",
+      "N357",
+      "N364",
+      "N372",
+      "N400",
+      "N418",
+      "N419",
+      "N437",
+      "N444",
+      "N446",
+      "N464",
+      "N497",
+      "N498",
+      "N530",
+      "N540",
+      "N551",
+      "N556",
+      "N582",
+      "N592",
+      "N596",
+      "N611",
+      "N623",
+      "N626",
+      "N635",
+      "N647",
+      "N655",
+      "N657",
+      "N674",
+      "N680",
+      "N709",
+      "N719",
+      "P01",
+      "P05",
+      "P06",
+      "P08",
+      "P09",
+      "P11",
+      "P13",
+      "P14",
+      "P16",
+      "P17",
+      "P19",
+      "P20",
+      "P21",
+      "P22",
+      "P23",
+      "P24",
+      "P25",
+      "P26",
+      "P27",
+      "P29",
+      "P31"
+    ],
+    "constitutive_pool": [
+      "N011",
+      "N080",
+      "N166",
+      "N181",
+      "N195",
+      "N240",
+      "N253",
+      "N262",
+      "N291",
+      "N297",
+      "N327",
+      "N332",
+      "N357",
+      "N364",
+      "N400",
+      "N418",
+      "N437",
+      "N444",
+      "N446",
+      "N464",
+      "N497",
+      "N540",
+      "N551",
+      "N556",
+      "N582",
+      "N592",
+      "N623",
+      "N626",
+      "N635",
+      "N647",
+      "N655",
+      "N680",
+      "N719",
+      "P08",
+      "P09",
+      "P11",
+      "P14",
+      "P17",
+      "P19",
+      "P21",
+      "P22",
+      "P24",
+      "P25",
+      "P26"
+    ],
+    "transfer_pool": [
+      "N011",
+      "N025",
+      "N037",
+      "N076",
+      "N080",
+      "N147",
+      "N239",
+      "N240",
+      "N253",
+      "N262",
+      "N300",
+      "N318",
+      "N327",
+      "N332",
+      "N364",
+      "N400",
+      "N419",
+      "N497",
+      "N530",
+      "N556",
+      "N582",
+      "N592",
+      "N623",
+      "N626",
+      "N647",
+      "N674",
+      "N719",
+      "P01",
+      "P06",
+      "P08",
+      "P09",
+      "P16",
+      "P19",
+      "P20",
+      "P21",
+      "P22",
+      "P23",
+      "P24",
+      "P25",
+      "P26",
+      "P27",
+      "P29",
+      "P31"
+    ]
+  },
+  "per_work": [
+    {
+      "study_id": "N011",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N025",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N037",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N076",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N080",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N147",
+      "first": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N166",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N181",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N188",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N195",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N218",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N239",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N240",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N253",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N262",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N273",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N291",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N297",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N300",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N318",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N327",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N332",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N339",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N357",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N364",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N372",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N400",
+      "first": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "excluded",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N418",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N419",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N437",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N444",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N446",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N464",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N497",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N498",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N530",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N540",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N551",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N556",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N582",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N592",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N596",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N611",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N623",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N626",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N635",
+      "first": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N647",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N655",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N657",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N674",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N680",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "N709",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "N719",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P01",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P05",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P06",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P08",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P09",
+      "first": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P11",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P13",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "contested",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P14",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P16",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P17",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": false,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P19",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P20",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P21",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P22",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P23",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P24",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P25",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": true,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P26",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    },
+    {
+      "study_id": "P27",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P29",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": false,
+        "broad": false
+      }
+    },
+    {
+      "study_id": "P31",
+      "first": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      },
+      "second": {
+        "disposition": "eligible",
+        "constitutive": false,
+        "has_transfer": true,
+        "broad": true
+      }
+    }
+  ],
+  "seed": 2026111918
+}

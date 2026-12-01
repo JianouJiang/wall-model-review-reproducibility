@@ -1,0 +1,5889 @@
+{
+ "sources": {
+  "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177": "Fowler et al., JFM 974, A51, doi:10.1017/jfm.2023.585",
+  "3c97d80d7ee04c204a50f637a656e55c733d9a7c77cd2219a59fd0a2053fa546": "Krank et al., arXiv:1705.08813v2, Fig. 14",
+  "695622438244d2140b1c093353ed3343f2d6fa37a705d2d92812346f0f84828f": "Zhou et al., JFM 1002, A3, doi:10.1017/jfm.2024.1127",
+  "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d": "Krank and Wall, arXiv:1505.05786v1, Figs. 10 and 11",
+  "b1f71edd8daa04f8cffa4fb05f844116896654b9b5b7bfcaf00ab42760587221": "Boxho et al., doi:10.1007/s10494-025-00641-y, Fig. 6"
+ },
+ "method": "Linear interpolation of the native vector paths. A direction requires a difference in absolute errors exceeding one treatment stroke. For the same runs and quantity, sum the lengths on which both predictions and the corresponding reference are present. Each uninterrupted interval stays on one station or wall. For hill pressure, the two source rows identify separate walls of the same pressure field. Phase and periodic-hill endpoints are not joined. The two readings use the first or last plotted ordinate where a PDF abscissa repeats.",
+ "observations": {
+  "N357-K01/r6/a1@c1": {
+   "figure": 7,
+   "panel": "a",
+   "page": 18,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.001",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    20,
+    21,
+    19
+   ],
+   "frame_x": [
+    96.53399658203125,
+    192.26199340820312
+   ],
+   "axis_limits": [
+    0,
+    18
+   ],
+   "stroke_pt": 0.803,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1610974,
+   "reference_supported_interval": [
+    0.09382845,
+    17.43740514
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.09382845,
+       1.53714938
+      ],
+      [
+       6.44787651,
+       6.47351176
+      ],
+      [
+       7.42285358,
+       10.49648436
+      ],
+      [
+       15.39561224,
+       17.43740514
+      ]
+     ],
+     "j": []
+    },
+    "last": {
+     "0": [
+      [
+       0.09382845,
+       1.53714938
+      ],
+      [
+       6.44787651,
+       6.47351176
+      ],
+      [
+       7.42285358,
+       10.49648436
+      ],
+      [
+       15.39561224,
+       17.43740514
+      ]
+     ],
+     "j": []
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r7/a1@c2": {
+   "figure": 7,
+   "panel": "b",
+   "page": 18,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.003",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    43,
+    44,
+    42
+   ],
+   "frame_x": [
+    214.83799743652344,
+    310.56500244140625
+   ],
+   "axis_limits": [
+    0,
+    6
+   ],
+   "stroke_pt": 0.803,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1610974,
+   "reference_supported_interval": [
+    0.03127695,
+    5.81252956
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.03127695,
+       1.38972735
+      ],
+      [
+       1.96851051,
+       4.63281021
+      ],
+      [
+       5.29948297,
+       5.81252956
+      ]
+     ],
+     "j": []
+    },
+    "last": {
+     "0": [
+      [
+       0.03127695,
+       1.38972735
+      ],
+      [
+       1.96851051,
+       4.63281021
+      ],
+      [
+       5.29948297,
+       5.81252956
+      ]
+     ],
+     "j": []
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r7/a1@c3": {
+   "figure": 7,
+   "panel": "c",
+   "page": 18,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.006",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    66,
+    67,
+    65
+   ],
+   "frame_x": [
+    333.4440002441406,
+    428.8690185546875
+   ],
+   "axis_limits": [
+    0,
+    3
+   ],
+   "stroke_pt": 0.803,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1610974,
+   "reference_supported_interval": [
+    0.01562512,
+    2.90628187
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.01562512,
+       0.89627077
+      ],
+      [
+       1.30791547,
+       2.80110482
+      ]
+     ],
+     "j": [
+      [
+       0.99637736,
+       1.18523713
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.01562512,
+       0.89627077
+      ],
+      [
+       1.30791547,
+       2.80110482
+      ]
+     ],
+     "j": [
+      [
+       0.99637736,
+       1.18523713
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r7/a1@c4": {
+   "figure": 7,
+   "panel": "d",
+   "page": 18,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.01",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    89,
+    90,
+    88
+   ],
+   "frame_x": [
+    96.53399658203125,
+    192.26199340820312
+   ],
+   "axis_limits": [
+    0,
+    1.8
+   ],
+   "stroke_pt": 0.803,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1617098,
+   "reference_supported_interval": [
+    0.00938285,
+    1.74374051
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00938285,
+       0.05493404
+      ],
+      [
+       0.19434138,
+       0.87874219
+      ],
+      [
+       1.0259994,
+       1.74374051
+      ]
+     ],
+     "j": [
+      [
+       0.09507388,
+       0.14982246
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00938285,
+       0.05493404
+      ],
+      [
+       0.19434138,
+       0.87874219
+      ],
+      [
+       1.0259994,
+       1.74374051
+      ]
+     ],
+     "j": [
+      [
+       0.09507388,
+       0.14982246
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r8/a1@c5": {
+   "figure": 7,
+   "panel": "e",
+   "page": 18,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.02",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    112,
+    113,
+    111
+   ],
+   "frame_x": [
+    214.83799743652344,
+    310.56500244140625
+   ],
+   "axis_limits": [
+    0,
+    0.9
+   ],
+   "stroke_pt": 0.803,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1617098,
+   "reference_supported_interval": [
+    0.00469154,
+    0.87187943
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00469154,
+       0.14028208
+      ],
+      [
+       0.24672806,
+       0.59554589
+      ],
+      [
+       0.7067339,
+       0.87187943
+      ]
+     ],
+     "j": [
+      [
+       0.15280606,
+       0.23360294
+      ],
+      [
+       0.61011778,
+       0.69329907
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00469154,
+       0.14028208
+      ],
+      [
+       0.24672806,
+       0.59554589
+      ],
+      [
+       0.7067339,
+       0.87187943
+      ]
+     ],
+     "j": [
+      [
+       0.15280606,
+       0.23360294
+      ],
+      [
+       0.61011778,
+       0.69329907
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r8/a1@c6": {
+   "figure": 7,
+   "panel": "f",
+   "page": 18,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.04",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    135,
+    136,
+    134
+   ],
+   "frame_x": [
+    333.4440002441406,
+    428.8690185546875
+   ],
+   "axis_limits": [
+    0,
+    0.45
+   ],
+   "stroke_pt": 0.803,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1617098,
+   "reference_supported_interval": [
+    0.00234377,
+    0.43594228
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00234377,
+       0.10979244
+      ],
+      [
+       0.15420723,
+       0.33855745
+      ],
+      [
+       0.38080774,
+       0.43594228
+      ]
+     ],
+     "j": [
+      [
+       0.11412401,
+       0.14970082
+      ],
+      [
+       0.34286452,
+       0.37676423
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00234377,
+       0.10979244
+      ],
+      [
+       0.15420723,
+       0.33855745
+      ],
+      [
+       0.38080774,
+       0.43594228
+      ]
+     ],
+     "j": [
+      [
+       0.11412401,
+       0.14970082
+      ],
+      [
+       0.34286452,
+       0.37676423
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r30/a1@c1": {
+   "figure": 23,
+   "panel": "a",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.001",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    20,
+    21,
+    19
+   ],
+   "frame_x": [
+    81.08399963378906,
+    173.7860107421875
+   ],
+   "axis_limits": [
+    0,
+    18
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1609675,
+   "reference_supported_interval": [
+    0.09359064,
+    17.43748732
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.09359064,
+       1.53848553
+      ],
+      [
+       6.43412683,
+       6.47678335
+      ],
+      [
+       7.42145731,
+       10.49733737
+      ],
+      [
+       15.39485512,
+       17.43748732
+      ]
+     ],
+     "j": []
+    },
+    "last": {
+     "0": [
+      [
+       0.09359064,
+       1.53848553
+      ],
+      [
+       6.43412683,
+       6.47678335
+      ],
+      [
+       7.42145731,
+       10.49733737
+      ],
+      [
+       15.39485512,
+       17.43748732
+      ]
+     ],
+     "j": []
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r30/a2@c1": {
+   "figure": 23,
+   "panel": "a",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.001",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    20,
+    22,
+    19
+   ],
+   "frame_x": [
+    81.08399963378906,
+    173.7860107421875
+   ],
+   "axis_limits": [
+    0,
+    18
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1609675,
+   "reference_supported_interval": [
+    0.09359064,
+    17.43748732
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.09359064,
+       2.44008546
+      ],
+      [
+       4.98268349,
+       11.65742992
+      ],
+      [
+       14.46846355,
+       17.43748732
+      ]
+     ],
+     "j": []
+    },
+    "last": {
+     "0": [
+      [
+       0.09359064,
+       2.44008546
+      ],
+      [
+       4.98268349,
+       11.65742992
+      ],
+      [
+       14.46846355,
+       17.43748732
+      ]
+     ],
+     "j": []
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r31/a1@c2": {
+   "figure": 23,
+   "panel": "b",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.003",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    44,
+    45,
+    43
+   ],
+   "frame_x": [
+    204.33700561523438,
+    297.03900146484375
+   ],
+   "axis_limits": [
+    0,
+    6
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1609675,
+   "reference_supported_interval": [
+    0.03126157,
+    5.8126261
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.03126157,
+       1.38950801
+      ],
+      [
+       1.96854154,
+       4.63324589
+      ],
+      [
+       5.2993664,
+       5.8126261
+      ]
+     ],
+     "j": []
+    },
+    "last": {
+     "0": [
+      [
+       0.03126157,
+       1.38950801
+      ],
+      [
+       1.96854154,
+       4.63324589
+      ],
+      [
+       5.2993664,
+       5.8126261
+      ]
+     ],
+     "j": []
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r31/a2@c2": {
+   "figure": 23,
+   "panel": "b",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.003",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    44,
+    46,
+    43
+   ],
+   "frame_x": [
+    204.33700561523438,
+    297.03900146484375
+   ],
+   "axis_limits": [
+    0,
+    6
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1609675,
+   "reference_supported_interval": [
+    0.03126157,
+    5.8126261
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.03126157,
+       1.48264565
+      ],
+      [
+       1.9473997,
+       4.8532374
+      ],
+      [
+       5.33165214,
+       5.8126261
+      ]
+     ],
+     "j": []
+    },
+    "last": {
+     "0": [
+      [
+       0.03126157,
+       1.48264565
+      ],
+      [
+       1.9473997,
+       4.8532374
+      ],
+      [
+       5.33165214,
+       5.8126261
+      ]
+     ],
+     "j": []
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r32/a1@c3": {
+   "figure": 23,
+   "panel": "c",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.006",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    68,
+    69,
+    67
+   ],
+   "frame_x": [
+    327.8819885253906,
+    420.2929992675781
+   ],
+   "axis_limits": [
+    0,
+    3
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1609675,
+   "reference_supported_interval": [
+    0.01561561,
+    2.90627762
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.01561561,
+       0.89629872
+      ],
+      [
+       1.30779353,
+       2.80122443
+      ]
+     ],
+     "j": [
+      [
+       0.99628754,
+       1.18525253
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.01561561,
+       0.89629872
+      ],
+      [
+       1.30779353,
+       2.80122443
+      ]
+     ],
+     "j": [
+      [
+       0.99628754,
+       1.18525253
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r32/a2@c3": {
+   "figure": 23,
+   "panel": "c",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.006",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    68,
+    70,
+    67
+   ],
+   "frame_x": [
+    327.8819885253906,
+    420.2929992675781
+   ],
+   "axis_limits": [
+    0,
+    3
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1609675,
+   "reference_supported_interval": [
+    0.01561561,
+    2.90627762
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.01561561,
+       0.74431705
+      ],
+      [
+       1.16664171,
+       1.41072753
+      ],
+      [
+       2.21089843,
+       2.8050525
+      ]
+     ],
+     "j": [
+      [
+       0.84850311,
+       1.02377375
+      ],
+      [
+       1.53350239,
+       2.08548861
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.01561561,
+       0.74431705
+      ],
+      [
+       1.16664171,
+       1.41072753
+      ],
+      [
+       2.21089843,
+       2.8050525
+      ]
+     ],
+     "j": [
+      [
+       0.84850311,
+       1.02377375
+      ],
+      [
+       1.53350239,
+       2.08548861
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r32/a1@c4": {
+   "figure": 23,
+   "panel": "d",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.01",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    92,
+    93,
+    91
+   ],
+   "frame_x": [
+    81.08399963378906,
+    173.7860107421875
+   ],
+   "axis_limits": [
+    0,
+    1.8
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1615784,
+   "reference_supported_interval": [
+    0.00935906,
+    1.74374873
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00935906,
+       0.05492952
+      ],
+      [
+       0.19434329,
+       0.87855977
+      ],
+      [
+       1.02548227,
+       1.74374873
+      ]
+     ],
+     "j": [
+      [
+       0.09506375,
+       0.1498013
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00935906,
+       0.05492952
+      ],
+      [
+       0.19434329,
+       0.87855977
+      ],
+      [
+       1.02548227,
+       1.74374873
+      ]
+     ],
+     "j": [
+      [
+       0.09506375,
+       0.1498013
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r32/a2@c4": {
+   "figure": 23,
+   "panel": "d",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.01",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    92,
+    94,
+    91
+   ],
+   "frame_x": [
+    81.08399963378906,
+    173.7860107421875
+   ],
+   "axis_limits": [
+    0,
+    1.8
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1615784,
+   "reference_supported_interval": [
+    0.00935906,
+    1.74374873
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.27886702,
+       0.55459747
+      ],
+      [
+       0.71147397,
+       0.91321962
+      ],
+      [
+       1.49741105,
+       1.74374873
+      ]
+     ],
+     "j": [
+      [
+       0.03363205,
+       0.13453404
+      ],
+      [
+       0.63083634,
+       0.64859438
+      ],
+      [
+       1.18663904,
+       1.44534626
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.27886702,
+       0.55459747
+      ],
+      [
+       0.71147397,
+       0.91321962
+      ],
+      [
+       1.49741105,
+       1.74374873
+      ]
+     ],
+     "j": [
+      [
+       0.03363205,
+       0.13453404
+      ],
+      [
+       0.63083634,
+       0.64859438
+      ],
+      [
+       1.18663904,
+       1.44534626
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r33/a1@c5": {
+   "figure": 23,
+   "panel": "e",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.02",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    116,
+    117,
+    115
+   ],
+   "frame_x": [
+    204.33700561523438,
+    297.03900146484375
+   ],
+   "axis_limits": [
+    0,
+    0.9
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1615784,
+   "reference_supported_interval": [
+    0.00468924,
+    0.87189392
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00468924,
+       0.14028376
+      ],
+      [
+       0.24669651,
+       0.59555209
+      ],
+      [
+       0.706703,
+       0.87189392
+      ]
+     ],
+     "j": [
+      [
+       0.15279275,
+       0.23359318
+      ],
+      [
+       0.61010661,
+       0.69328852
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00468924,
+       0.14028376
+      ],
+      [
+       0.24669651,
+       0.59555209
+      ],
+      [
+       0.706703,
+       0.87189392
+      ]
+     ],
+     "j": [
+      [
+       0.15279275,
+       0.23359318
+      ],
+      [
+       0.61010661,
+       0.69328852
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r33/a2@c5": {
+   "figure": 23,
+   "panel": "e",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.02",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    116,
+    118,
+    115
+   ],
+   "frame_x": [
+    204.33700561523438,
+    297.03900146484375
+   ],
+   "axis_limits": [
+    0,
+    0.9
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1615784,
+   "reference_supported_interval": [
+    0.00468924,
+    0.87189392
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00468924,
+       0.02307899
+      ],
+      [
+       0.38057407,
+       0.43237119
+      ],
+      [
+       0.80982827,
+       0.87189392
+      ]
+     ],
+     "j": [
+      [
+       0.05539559,
+       0.35117133
+      ],
+      [
+       0.4481996,
+       0.49410434
+      ],
+      [
+       0.68133101,
+       0.79474413
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00468924,
+       0.02307899
+      ],
+      [
+       0.38057407,
+       0.43237119
+      ],
+      [
+       0.80982827,
+       0.87189392
+      ]
+     ],
+     "j": [
+      [
+       0.05539559,
+       0.35117133
+      ],
+      [
+       0.4481996,
+       0.49410434
+      ],
+      [
+       0.68133101,
+       0.79474413
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r33/a1@c6": {
+   "figure": 23,
+   "panel": "f",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.04",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    140,
+    141,
+    139
+   ],
+   "frame_x": [
+    327.8819885253906,
+    420.2929992675781
+   ],
+   "axis_limits": [
+    0,
+    0.45
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1615784,
+   "reference_supported_interval": [
+    0.00234234,
+    0.43594164
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00234234,
+       0.10978867
+      ],
+      [
+       0.15422457,
+       0.33855687
+      ],
+      [
+       0.38080254,
+       0.43594164
+      ]
+     ],
+     "j": [
+      [
+       0.11412038,
+       0.14971758
+      ],
+      [
+       0.34285538,
+       0.37676164
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00234234,
+       0.10978867
+      ],
+      [
+       0.15422457,
+       0.33855687
+      ],
+      [
+       0.38080254,
+       0.43594164
+      ]
+     ],
+     "j": [
+      [
+       0.11412038,
+       0.14971758
+      ],
+      [
+       0.34285538,
+       0.37676164
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K01/r33/a2@c6": {
+   "figure": 23,
+   "panel": "f",
+   "page": 31,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Weng et al. (2016) DNS",
+   "observable": "periodic streamwise wall stress",
+   "condition": "forcing angular frequency in wall units = 0.04",
+   "axis": "time in forcing wall units",
+   "path_indices": [
+    140,
+    142,
+    139
+   ],
+   "frame_x": [
+    327.8819885253906,
+    420.2929992675781
+   ],
+   "axis_limits": [
+    0,
+    0.45
+   ],
+   "stroke_pt": 0.777,
+   "ordinate": "periodic wall stress / U_cl^2 in units of 10^-4",
+   "stroke_ordinate": 0.1615784,
+   "reference_supported_interval": [
+    0.00234234,
+    0.43594164
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00395792,
+       0.02246193
+      ],
+      [
+       0.1955757,
+       0.24452685
+      ],
+      [
+       0.29735754,
+       0.32604898
+      ]
+     ],
+     "j": [
+      [
+       0.03894972,
+       0.18004811
+      ],
+      [
+       0.24998508,
+       0.25891458
+      ],
+      [
+       0.36639966,
+       0.43569307
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00395792,
+       0.02246193
+      ],
+      [
+       0.1955757,
+       0.24452685
+      ],
+      [
+       0.29735754,
+       0.32604898
+      ]
+     ],
+     "j": [
+      [
+       0.03894972,
+       0.18004811
+      ],
+      [
+       0.24998508,
+       0.25891458
+      ],
+      [
+       0.36639966,
+       0.43569307
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r5/a1@c1": {
+   "figure": 19,
+   "panel": "a",
+   "page": 27,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 0.1",
+   "axis": "t*",
+   "path_indices": [
+    26,
+    27,
+    25
+   ],
+   "frame_x": [
+    138.47500610351562,
+    238.94900512695312
+   ],
+   "axis_limits": [
+    -0.5,
+    3
+   ],
+   "stroke_pt": 0.886,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0264484,
+   "reference_supported_interval": [
+    -0.5,
+    3.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00023063,
+       0.10870361
+      ],
+      [
+       0.17827031,
+       0.8679597
+      ]
+     ],
+     "j": [
+      [
+       0.11277323,
+       0.17294147
+      ],
+      [
+       0.90267981,
+       1.37316444
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00023063,
+       0.10870361
+      ],
+      [
+       0.17827031,
+       0.8679597
+      ]
+     ],
+     "j": [
+      [
+       0.11277323,
+       0.17294147
+      ],
+      [
+       0.90267981,
+       1.37316444
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r5/a1@c2": {
+   "figure": 19,
+   "panel": "b",
+   "page": 27,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 1",
+   "axis": "t*",
+   "path_indices": [
+    53,
+    54,
+    52
+   ],
+   "frame_x": [
+    268.0920104980469,
+    368.5660095214844
+   ],
+   "axis_limits": [
+    -0.5,
+    5
+   ],
+   "stroke_pt": 0.886,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0264484,
+   "reference_supported_interval": [
+    -0.5,
+    5.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.02311602,
+       0.29140028
+      ],
+      [
+       0.45498244,
+       1.21951128
+      ],
+      [
+       2.99302039,
+       3.15152598
+      ],
+      [
+       3.20054649,
+       3.52107011
+      ],
+      [
+       3.71044219,
+       3.81307873
+      ],
+      [
+       4.58139393,
+       4.60325178
+      ]
+     ],
+     "j": [
+      [
+       0.00061751,
+       0.01527588
+      ],
+      [
+       0.35214589,
+       0.38285985
+      ],
+      [
+       1.25178585,
+       1.82502
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.02311602,
+       0.29140028
+      ],
+      [
+       0.45498244,
+       1.21951128
+      ],
+      [
+       2.99302039,
+       3.15152598
+      ],
+      [
+       3.20054649,
+       3.52107011
+      ],
+      [
+       3.71044219,
+       3.81307873
+      ],
+      [
+       4.58139393,
+       4.60325178
+      ]
+     ],
+     "j": [
+      [
+       0.00061751,
+       0.01527588
+      ],
+      [
+       0.35214589,
+       0.38285985
+      ],
+      [
+       1.25178585,
+       1.82502
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r5/a1@c3": {
+   "figure": 19,
+   "panel": "c",
+   "page": 27,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 3",
+   "axis": "t*",
+   "path_indices": [
+    74,
+    75,
+    73
+   ],
+   "frame_x": [
+    83.18800354003906,
+    183.6610107421875
+   ],
+   "axis_limits": [
+    -0.5,
+    5
+   ],
+   "stroke_pt": 0.886,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0105791,
+   "reference_supported_interval": [
+    -0.08002667,
+    5.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00810264,
+       0.35758309
+      ],
+      [
+       0.68903135,
+       1.65736972
+      ],
+      [
+       3.49638541,
+       4.13692701
+      ],
+      [
+       4.17416674,
+       4.41567286
+      ],
+      [
+       4.42222689,
+       5.0
+      ]
+     ],
+     "j": [
+      [
+       0.43250641,
+       0.56469905
+      ],
+      [
+       1.74771585,
+       3.30545796
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00810264,
+       0.35758309
+      ],
+      [
+       0.68903135,
+       1.65736972
+      ],
+      [
+       3.49638541,
+       4.13692701
+      ],
+      [
+       4.17416674,
+       4.41567286
+      ],
+      [
+       4.42222689,
+       5.0
+      ]
+     ],
+     "j": [
+      [
+       0.43250641,
+       0.56469905
+      ],
+      [
+       1.74771585,
+       3.30545796
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r5/a1@c4": {
+   "figure": 19,
+   "panel": "d",
+   "page": 27,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 5",
+   "axis": "t*",
+   "path_indices": [
+    95,
+    96,
+    94
+   ],
+   "frame_x": [
+    204.5989990234375,
+    305.0719909667969
+   ],
+   "axis_limits": [
+    -0.5,
+    12
+   ],
+   "stroke_pt": 0.886,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0105791,
+   "reference_supported_interval": [
+    -0.5,
+    8.00004814
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.05279678,
+       0.35358333
+      ],
+      [
+       0.96733017,
+       1.88151626
+      ],
+      [
+       5.24339962,
+       5.95717604
+      ],
+      [
+       6.02167158,
+       6.25329739
+      ],
+      [
+       6.75921266,
+       6.8173024
+      ],
+      [
+       6.84338305,
+       8.00004814
+      ]
+     ],
+     "j": [
+      [
+       0.01140765,
+       0.0278245
+      ],
+      [
+       0.4874592,
+       0.6722273
+      ],
+      [
+       2.03628799,
+       4.28589222
+      ],
+      [
+       4.30803881,
+       4.37481838
+      ],
+      [
+       4.43463663,
+       4.48330335
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.05279678,
+       0.35358333
+      ],
+      [
+       0.96733017,
+       1.88151626
+      ],
+      [
+       5.24339962,
+       5.95717604
+      ],
+      [
+       6.02167158,
+       6.25329739
+      ],
+      [
+       6.75921266,
+       6.8173024
+      ],
+      [
+       6.84338305,
+       8.00004814
+      ]
+     ],
+     "j": [
+      [
+       0.01140765,
+       0.0278245
+      ],
+      [
+       0.4874592,
+       0.6722273
+      ],
+      [
+       2.03628799,
+       4.28589222
+      ],
+      [
+       4.30803881,
+       4.37481838
+      ],
+      [
+       4.43463663,
+       4.48330335
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r6/a1@c5": {
+   "figure": 19,
+   "panel": "e",
+   "page": 27,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 10",
+   "axis": "t*",
+   "path_indices": [
+    116,
+    117,
+    115
+   ],
+   "frame_x": [
+    324.8269958496094,
+    425.3009948730469
+   ],
+   "axis_limits": [
+    -0.5,
+    12
+   ],
+   "stroke_pt": 0.886,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0105791,
+   "reference_supported_interval": [
+    -0.5,
+    10.99999074
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.08541473,
+       0.13330369
+      ],
+      [
+       1.37787588,
+       1.43378169
+      ],
+      [
+       2.24917798,
+       2.41038281
+      ],
+      [
+       9.50723565,
+       9.88156245
+      ],
+      [
+       9.95913243,
+       10.99999074
+      ]
+     ],
+     "j": [
+      [
+       0.01532115,
+       0.02192236
+      ],
+      [
+       0.2800866,
+       0.29972878
+      ],
+      [
+       0.62101192,
+       1.21866745
+      ],
+      [
+       1.59678154,
+       2.03690858
+      ],
+      [
+       2.62974044,
+       4.07654248
+      ],
+      [
+       4.12526354,
+       4.51382061
+      ],
+      [
+       4.65543834,
+       5.23012624
+      ],
+      [
+       5.36268748,
+       5.71336223
+      ],
+      [
+       5.75653202,
+       5.92493524
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.08541473,
+       0.13330369
+      ],
+      [
+       1.37787588,
+       1.43378169
+      ],
+      [
+       2.24917798,
+       2.41038281
+      ],
+      [
+       9.50723565,
+       9.88156245
+      ],
+      [
+       9.95913243,
+       10.99999074
+      ]
+     ],
+     "j": [
+      [
+       0.01532115,
+       0.02192236
+      ],
+      [
+       0.2800866,
+       0.29972878
+      ],
+      [
+       0.62101192,
+       1.21866745
+      ],
+      [
+       1.59678154,
+       2.03690858
+      ],
+      [
+       2.62974044,
+       4.07654248
+      ],
+      [
+       4.12526354,
+       4.51382061
+      ],
+      [
+       4.65543834,
+       5.23012624
+      ],
+      [
+       5.36268748,
+       5.71336223
+      ],
+      [
+       5.75653202,
+       5.92493524
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r9/a1@c1": {
+   "figure": 25,
+   "panel": "a",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 0.1",
+   "axis": "t*",
+   "path_indices": [
+    115,
+    117,
+    114
+   ],
+   "frame_x": [
+    162.21400451660156,
+    263.0350036621094
+   ],
+   "axis_limits": [
+    -0.5,
+    3
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0264464,
+   "reference_supported_interval": [
+    -0.5,
+    3.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00024412,
+       0.10871649
+      ],
+      [
+       0.17826199,
+       0.86799073
+      ]
+     ],
+     "j": [
+      [
+       0.11275876,
+       0.17293415
+      ],
+      [
+       0.90270922,
+       1.37319074
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00024412,
+       0.10871649
+      ],
+      [
+       0.17826199,
+       0.86799073
+      ]
+     ],
+     "j": [
+      [
+       0.11275876,
+       0.17293415
+      ],
+      [
+       0.90270922,
+       1.37319074
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r9/a2@c1": {
+   "figure": 25,
+   "panel": "a",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 0.1",
+   "axis": "t*",
+   "path_indices": [
+    115,
+    116,
+    114
+   ],
+   "frame_x": [
+    162.21400451660156,
+    263.0350036621094
+   ],
+   "axis_limits": [
+    -0.5,
+    3
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0264464,
+   "reference_supported_interval": [
+    -0.5,
+    3.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.00435732,
+       0.00657371
+      ],
+      [
+       0.01076391,
+       0.01191503
+      ],
+      [
+       0.27694527,
+       0.83656352
+      ]
+     ],
+     "j": [
+      [
+       0.0027018,
+       0.00419079
+      ],
+      [
+       0.09602476,
+       0.19641113
+      ],
+      [
+       0.87508806,
+       1.53671509
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.00435732,
+       0.00657371
+      ],
+      [
+       0.01076391,
+       0.01191503
+      ],
+      [
+       0.27694527,
+       0.83656352
+      ]
+     ],
+     "j": [
+      [
+       0.0027018,
+       0.00419079
+      ],
+      [
+       0.09602476,
+       0.19641113
+      ],
+      [
+       0.87508806,
+       1.53671509
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r9/a1@c2": {
+   "figure": 25,
+   "panel": "b",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 1",
+   "axis": "t*",
+   "path_indices": [
+    143,
+    145,
+    142
+   ],
+   "frame_x": [
+    287.4339904785156,
+    388.2550048828125
+   ],
+   "axis_limits": [
+    -0.5,
+    5
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0264464,
+   "reference_supported_interval": [
+    -0.5,
+    5.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.02314959,
+       0.29149316
+      ],
+      [
+       0.45509273,
+       1.21949527
+      ],
+      [
+       2.99296704,
+       3.15184277
+      ],
+      [
+       3.20030169,
+       3.52116315
+      ],
+      [
+       3.7100748,
+       3.81392148
+      ],
+      [
+       4.58020976,
+       4.60411456
+      ]
+     ],
+     "j": [
+      [
+       0.00068986,
+       0.01529935
+      ],
+      [
+       0.35222947,
+       0.38283693
+      ],
+      [
+       1.25175406,
+       1.82492386
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.02314959,
+       0.29149316
+      ],
+      [
+       0.45509273,
+       1.21949527
+      ],
+      [
+       2.99296704,
+       3.15184277
+      ],
+      [
+       3.20030169,
+       3.52116315
+      ],
+      [
+       3.7100748,
+       3.81392148
+      ],
+      [
+       4.58020976,
+       4.60411456
+      ]
+     ],
+     "j": [
+      [
+       0.00068986,
+       0.01529935
+      ],
+      [
+       0.35222947,
+       0.38283693
+      ],
+      [
+       1.25175406,
+       1.82492386
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r9/a2@c2": {
+   "figure": 25,
+   "panel": "b",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 1",
+   "axis": "t*",
+   "path_indices": [
+    143,
+    144,
+    142
+   ],
+   "frame_x": [
+    287.4339904785156,
+    388.2550048828125
+   ],
+   "axis_limits": [
+    -0.5,
+    5
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0264464,
+   "reference_supported_interval": [
+    -0.5,
+    5.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.63337611,
+       1.01654164
+      ],
+      [
+       1.05289867,
+       1.13375161
+      ]
+     ],
+     "j": [
+      [
+       0.14898947,
+       0.16903802
+      ],
+      [
+       0.18199107,
+       0.1830019
+      ],
+      [
+       0.18461151,
+       0.2106697
+      ],
+      [
+       1.2036668,
+       2.04505502
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.63337611,
+       1.01654164
+      ],
+      [
+       1.05289867,
+       1.13375161
+      ]
+     ],
+     "j": [
+      [
+       0.14898947,
+       0.16903802
+      ],
+      [
+       0.18199107,
+       0.1830019
+      ],
+      [
+       0.18461151,
+       0.2106697
+      ],
+      [
+       1.2036668,
+       2.04505502
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r9/a1@c3": {
+   "figure": 25,
+   "panel": "c",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 3",
+   "axis": "t*",
+   "path_indices": [
+    165,
+    167,
+    164
+   ],
+   "frame_x": [
+    93.91100311279297,
+    194.73199462890625
+   ],
+   "axis_limits": [
+    -0.5,
+    5
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0105785,
+   "reference_supported_interval": [
+    -0.08000328,
+    5.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.0081208,
+       0.3575547
+      ],
+      [
+       0.68894293,
+       1.65734633
+      ],
+      [
+       3.49636006,
+       4.13706191
+      ],
+      [
+       4.17420042,
+       4.41561009
+      ],
+      [
+       4.42188628,
+       5.0
+      ]
+     ],
+     "j": [
+      [
+       0.43257015,
+       0.56448015
+      ],
+      [
+       1.74772886,
+       3.30518626
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.0081208,
+       0.3575547
+      ],
+      [
+       0.68894293,
+       1.65734633
+      ],
+      [
+       3.49636006,
+       4.13706191
+      ],
+      [
+       4.17420042,
+       4.41561009
+      ],
+      [
+       4.42188628,
+       5.0
+      ]
+     ],
+     "j": [
+      [
+       0.43257015,
+       0.56448015
+      ],
+      [
+       1.74772886,
+       3.30518626
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r9/a2@c3": {
+   "figure": 25,
+   "panel": "c",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 3",
+   "axis": "t*",
+   "path_indices": [
+    165,
+    166,
+    164
+   ],
+   "frame_x": [
+    93.91100311279297,
+    194.73199462890625
+   ],
+   "axis_limits": [
+    -0.5,
+    5
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0105785,
+   "reference_supported_interval": [
+    -0.08000328,
+    5.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.82638714,
+       1.59049278
+      ]
+     ],
+     "j": [
+      [
+       0.18345219,
+       0.34733349
+      ],
+      [
+       1.69328075,
+       3.82893914
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.82638714,
+       1.59049278
+      ]
+     ],
+     "j": [
+      [
+       0.18345219,
+       0.34733349
+      ],
+      [
+       1.69328075,
+       3.82893914
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r9/a1@c4": {
+   "figure": 25,
+   "panel": "d",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 5",
+   "axis": "t*",
+   "path_indices": [
+    187,
+    189,
+    186
+   ],
+   "frame_x": [
+    217.42599487304688,
+    318.2460021972656
+   ],
+   "axis_limits": [
+    -0.5,
+    12
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0105785,
+   "reference_supported_interval": [
+    -0.5,
+    7.99992584
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.05276454,
+       0.35348
+      ],
+      [
+       0.96738342,
+       1.88146353
+      ],
+      [
+       5.24288287,
+       5.95694857
+      ],
+      [
+       6.0216497,
+       6.25301216
+      ],
+      [
+       6.7592817,
+       6.81708995
+      ],
+      [
+       6.84358548,
+       7.99992584
+      ]
+     ],
+     "j": [
+      [
+       0.0113556,
+       0.02770696
+      ],
+      [
+       0.48740321,
+       0.67228803
+      ],
+      [
+       2.03619919,
+       4.28581845
+      ],
+      [
+       4.30824847,
+       4.37528673
+      ],
+      [
+       4.43446783,
+       4.48323592
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.05276454,
+       0.35348
+      ],
+      [
+       0.96738342,
+       1.88146353
+      ],
+      [
+       5.24288287,
+       5.95694857
+      ],
+      [
+       6.0216497,
+       6.25301216
+      ],
+      [
+       6.7592817,
+       6.81708995
+      ],
+      [
+       6.84358548,
+       7.99992584
+      ]
+     ],
+     "j": [
+      [
+       0.0113556,
+       0.02770696
+      ],
+      [
+       0.48740321,
+       0.67228803
+      ],
+      [
+       2.03619919,
+       4.28581845
+      ],
+      [
+       4.30824847,
+       4.37528673
+      ],
+      [
+       4.43446783,
+       4.48323592
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r9/a2@c4": {
+   "figure": 25,
+   "panel": "d",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 5",
+   "axis": "t*",
+   "path_indices": [
+    187,
+    188,
+    186
+   ],
+   "frame_x": [
+    217.42599487304688,
+    318.2460021972656
+   ],
+   "axis_limits": [
+    -0.5,
+    12
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0105785,
+   "reference_supported_interval": [
+    -0.5,
+    7.99992584
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       1.10206947,
+       1.83409265
+      ]
+     ],
+     "j": [
+      [
+       2.06461802,
+       5.27781616
+      ],
+      [
+       6.26426285,
+       6.5117562
+      ],
+      [
+       6.54196859,
+       6.62208052
+      ],
+      [
+       6.68295549,
+       6.76547684
+      ],
+      [
+       6.81129775,
+       6.84108356
+      ],
+      [
+       6.964134,
+       7.00326084
+      ],
+      [
+       7.06080075,
+       7.1003139
+      ],
+      [
+       7.25202306,
+       7.31309732
+      ],
+      [
+       7.48840657,
+       7.58004276
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       1.10206947,
+       1.83409265
+      ]
+     ],
+     "j": [
+      [
+       2.06461802,
+       5.27781616
+      ],
+      [
+       6.26426285,
+       6.5117562
+      ],
+      [
+       6.54196859,
+       6.62208052
+      ],
+      [
+       6.68295549,
+       6.76547684
+      ],
+      [
+       6.81129775,
+       6.84108356
+      ],
+      [
+       6.964134,
+       7.00326084
+      ],
+      [
+       7.06080075,
+       7.1003139
+      ],
+      [
+       7.25202306,
+       7.31309732
+      ],
+      [
+       7.48840657,
+       7.58004276
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r10/a1@c5": {
+   "figure": 25,
+   "panel": "e",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQWM"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 10",
+   "axis": "t*",
+   "path_indices": [
+    209,
+    211,
+    208
+   ],
+   "frame_x": [
+    341.8059997558594,
+    442.62701416015625
+   ],
+   "axis_limits": [
+    -0.5,
+    12
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0105785,
+   "reference_supported_interval": [
+    -0.5,
+    11.00008415
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.085324,
+       0.1333381
+      ],
+      [
+       1.37802881,
+       1.43368237
+      ],
+      [
+       2.249269,
+       2.41021262
+      ],
+      [
+       9.50712006,
+       9.88157855
+      ],
+      [
+       9.95922464,
+       11.00008415
+      ]
+     ],
+     "j": [
+      [
+       0.01528408,
+       0.02198062
+      ],
+      [
+       0.28002849,
+       0.29980012
+      ],
+      [
+       0.6212268,
+       1.21884542
+      ],
+      [
+       1.59665045,
+       2.03686288
+      ],
+      [
+       2.62957866,
+       4.07662658
+      ],
+      [
+       4.12531478,
+       4.51391561
+      ],
+      [
+       4.65539052,
+       5.23011512
+      ],
+      [
+       5.36273081,
+       5.71340474
+      ],
+      [
+       5.7565911,
+       5.92532181
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.085324,
+       0.1333381
+      ],
+      [
+       1.37802881,
+       1.43368237
+      ],
+      [
+       2.249269,
+       2.41021262
+      ],
+      [
+       9.50712006,
+       9.88157855
+      ],
+      [
+       9.95922464,
+       11.00008415
+      ]
+     ],
+     "j": [
+      [
+       0.01528408,
+       0.02198062
+      ],
+      [
+       0.28002849,
+       0.29980012
+      ],
+      [
+       0.6212268,
+       1.21884542
+      ],
+      [
+       1.59665045,
+       2.03686288
+      ],
+      [
+       2.62957866,
+       4.07662658
+      ],
+      [
+       4.12531478,
+       4.51391561
+      ],
+      [
+       4.65539052,
+       5.23011512
+      ],
+      [
+       5.36273081,
+       5.71340474
+      ],
+      [
+       5.7565911,
+       5.92532181
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N357-K02/r10/a2@c5": {
+   "figure": 25,
+   "panel": "e",
+   "page": 32,
+   "treatments": [
+    "MTS",
+    "EQMTS"
+   ],
+   "reference": "Plotted ramp DNS, attributed to Jung & Kim (2017) in section 4 and Weng et al. (2016) in the captions of Figs. 19 and 25",
+   "observable": "skin-friction coefficient",
+   "condition": "acceleration ramp time T* = 10",
+   "axis": "t*",
+   "path_indices": [
+    209,
+    210,
+    208
+   ],
+   "frame_x": [
+    341.8059997558594,
+    442.62701416015625
+   ],
+   "axis_limits": [
+    -0.5,
+    12
+   ],
+   "stroke_pt": 0.889,
+   "ordinate": "C_f / C_f,i",
+   "stroke_ordinate": 0.0105785,
+   "reference_supported_interval": [
+    -0.5,
+    11.00008415
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.41335871,
+       0.4476628
+      ],
+      [
+       1.39266198,
+       1.41288556
+      ],
+      [
+       2.17724657,
+       2.68168277
+      ],
+      [
+       4.05485697,
+       4.19122356
+      ]
+     ],
+     "j": [
+      [
+       0.64565188,
+       1.28184579
+      ],
+      [
+       1.5491724,
+       1.98020467
+      ],
+      [
+       2.87630586,
+       3.95567236
+      ],
+      [
+       4.28454984,
+       8.06656983
+      ],
+      [
+       8.06875206,
+       8.10235959
+      ],
+      [
+       8.60783493,
+       8.67616858
+      ],
+      [
+       8.82653651,
+       8.97206618
+      ],
+      [
+       9.01526383,
+       9.77438127
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.41335871,
+       0.4476628
+      ],
+      [
+       1.39266198,
+       1.41288556
+      ],
+      [
+       2.17724657,
+       2.68168277
+      ],
+      [
+       4.05485697,
+       4.19122356
+      ]
+     ],
+     "j": [
+      [
+       0.64565188,
+       1.28184579
+      ],
+      [
+       1.5491724,
+       1.98020467
+      ],
+      [
+       2.87630586,
+       3.95567236
+      ],
+      [
+       4.28454984,
+       8.06656983
+      ],
+      [
+       8.06875206,
+       8.10235959
+      ],
+      [
+       8.60783493,
+       8.67616858
+      ],
+      [
+       8.82653651,
+       8.97206618
+      ],
+      [
+       9.01526383,
+       9.77438127
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177"
+  },
+  "N025-K01/r1/a1@c1": {
+   "figure": 14,
+   "panel": "left",
+   "page": 25,
+   "treatments": [
+    "ph10595_stretch2",
+    "ph10595_stretch2_NWM"
+   ],
+   "reference": "KKW DNS",
+   "observable": "lower-wall skin-friction coefficient",
+   "condition": "periodic hill, Re_H = 10595, stretch2 mesh 32 x 16 x 16, k = 4",
+   "axis": "x1/H",
+   "frame_x": [
+    142.00537109375,
+    282.9384765625
+   ],
+   "axis_limits": [
+    0,
+    9
+   ],
+   "path_indices": [
+    [
+     51,
+     52,
+     53
+    ],
+    [
+     57,
+     58,
+     59
+    ],
+    [
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ]
+   ],
+   "stroke_pt": 0.7,
+   "stroke_ordinate": 0.0002673,
+   "reference_supported_interval": [
+    0.0,
+    9.0
+   ],
+   "endpoint_readings": {
+    "first": {
+     "0": [
+      [
+       0.0,
+       0.44330932
+      ],
+      [
+       2.64487371,
+       2.73802814
+      ],
+      [
+       3.10380231,
+       5.06250608
+      ],
+      [
+       5.06252592,
+       5.12209539
+      ],
+      [
+       5.9974989,
+       6.03103852
+      ],
+      [
+       6.93624115,
+       6.93625441
+      ],
+      [
+       6.99958385,
+       6.99959397
+      ],
+      [
+       7.09269914,
+       7.1182486
+      ],
+      [
+       7.71295617,
+       8.26739631
+      ],
+      [
+       8.27731069,
+       8.28464406
+      ],
+      [
+       8.67702691,
+       9.0
+      ]
+     ],
+     "j": [
+      [
+       0.55005858,
+       0.60605031
+      ],
+      [
+       1.92031993,
+       2.09354319
+      ],
+      [
+       2.21647443,
+       2.47196895
+      ],
+      [
+       8.3287922,
+       8.4540271
+      ],
+      [
+       8.4710377,
+       8.67335346
+      ]
+     ]
+    },
+    "last": {
+     "0": [
+      [
+       0.0,
+       0.44330932
+      ],
+      [
+       2.64487371,
+       2.73802814
+      ],
+      [
+       3.10380231,
+       5.06250608
+      ],
+      [
+       5.06252592,
+       5.12209539
+      ],
+      [
+       5.9974989,
+       6.03103852
+      ],
+      [
+       6.93624115,
+       6.93625441
+      ],
+      [
+       6.99958385,
+       6.99959397
+      ],
+      [
+       7.09269914,
+       7.1182486
+      ],
+      [
+       7.71295617,
+       8.26739631
+      ],
+      [
+       8.27731069,
+       8.28464406
+      ],
+      [
+       8.67702691,
+       9.0
+      ]
+     ],
+     "j": [
+      [
+       0.55005858,
+       0.60605031
+      ],
+      [
+       1.92031993,
+       2.09354319
+      ],
+      [
+       2.21647443,
+       2.47196895
+      ],
+      [
+       8.3287922,
+       8.4540271
+      ],
+      [
+       8.4710377,
+       8.67335346
+      ]
+     ]
+    }
+   },
+   "edition_sha256": "3c97d80d7ee04c204a50f637a656e55c733d9a7c77cd2219a59fd0a2053fa546"
+  },
+  "N025-K01/r2/a1@c1": {
+   "figure": 14,
+   "panel": "right",
+   "page": 25,
+   "treatments": [
+    "ph10595_stretch2",
+    "ph10595_stretch2_NWM"
+   ],
+   "reference": "KKW DNS",
+   "observable": "pressure coefficient on both walls",
+   "condition": "periodic hill, Re_H = 10595, stretch2 mesh 32 x 16 x 16, k = 4",
+   "axis": "x1/H",
+   "frame_x": [
+    327.44671630859375,
+    468.3804931640625
+   ],
+   "axis_limits": [
+    0,
+    9
+   ],
+   "length_observation": "N025-K01/r2/a1@c1",
+   "stations": [
+    {
+     "wall": "lower",
+     "source_row": "r2",
+     "path_indices": [
+      [
+       128,
+       129,
+       130
+      ],
+      [
+       140,
+       141,
+       142
+      ],
+      [
+       107,
+       108,
+       109,
+       110,
+       111,
+       112,
+       113,
+       114,
+       115,
+       116,
+       117,
+       118
+      ]
+     ],
+     "stroke_pt": 0.7,
+     "stroke_ordinate": 0.0074833,
+     "reference_supported_interval": [
+      0.0,
+      9.0
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         1.70735073,
+         4.31561781
+        ],
+        [
+         4.32128263,
+         4.3266814
+        ],
+        [
+         4.33799779,
+         4.35626042
+        ],
+        [
+         4.37301432,
+         4.37340518
+        ],
+        [
+         4.49662768,
+         4.50742757
+        ],
+        [
+         8.06127166,
+         8.5035383
+        ],
+        [
+         8.51638695,
+         8.65825787
+        ],
+        [
+         8.67288099,
+         8.73673622
+        ]
+       ],
+       "j": [
+        [
+         0.0,
+         0.25784398
+        ],
+        [
+         0.58237478,
+         1.26786018
+        ],
+        [
+         1.2777457,
+         1.27776178
+        ],
+        [
+         8.76069169,
+         9.0
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         1.70735073,
+         4.31561781
+        ],
+        [
+         4.32128263,
+         4.3266814
+        ],
+        [
+         4.33799779,
+         4.35626042
+        ],
+        [
+         4.37301432,
+         4.37340518
+        ],
+        [
+         4.49662768,
+         4.50742757
+        ],
+        [
+         8.06127166,
+         8.5035383
+        ],
+        [
+         8.51638695,
+         8.65825787
+        ],
+        [
+         8.67288099,
+         8.73673622
+        ]
+       ],
+       "j": [
+        [
+         0.0,
+         0.25784398
+        ],
+        [
+         0.58237478,
+         1.26786018
+        ],
+        [
+         1.2777457,
+         1.27776178
+        ],
+        [
+         8.76069169,
+         9.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "wall": "upper",
+     "source_row": "r3",
+     "path_indices": [
+      [
+       125,
+       126,
+       127
+      ],
+      [
+       137,
+       138,
+       139
+      ],
+      [
+       95,
+       96,
+       97,
+       98,
+       99,
+       100,
+       101,
+       102,
+       103,
+       104,
+       105,
+       106
+      ]
+     ],
+     "stroke_pt": 0.7,
+     "stroke_ordinate": 0.0074833,
+     "reference_supported_interval": [
+      0.0,
+      9.0
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         1.24796623,
+         1.28339862
+        ],
+        [
+         1.49750943,
+         1.51100162
+        ],
+        [
+         1.5142246,
+         1.58644883
+        ],
+        [
+         1.76945567,
+         1.78052839
+        ],
+        [
+         1.78071988,
+         1.88370518
+        ],
+        [
+         1.95408467,
+         1.97287176
+        ],
+        [
+         1.97678217,
+         1.9848258
+        ],
+        [
+         1.99657938,
+         1.99688712
+        ],
+        [
+         2.01584578,
+         2.21637427
+        ],
+        [
+         2.21654618,
+         3.38234408
+        ],
+        [
+         3.38257101,
+         3.40460838
+        ],
+        [
+         3.40480978,
+         3.56126696
+        ],
+        [
+         3.68418572,
+         3.68419913
+        ],
+        [
+         3.69525647,
+         3.7276546
+        ],
+        [
+         3.78086524,
+         3.78481593
+        ],
+        [
+         3.79565083,
+         3.80704478
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         1.24796623,
+         1.28339862
+        ],
+        [
+         1.49750943,
+         1.51100162
+        ],
+        [
+         1.5142246,
+         1.58644883
+        ],
+        [
+         1.76945567,
+         1.78052839
+        ],
+        [
+         1.78071988,
+         1.88370518
+        ],
+        [
+         1.95408467,
+         1.97287176
+        ],
+        [
+         1.97678217,
+         1.9848258
+        ],
+        [
+         1.99657938,
+         1.99688712
+        ],
+        [
+         2.01584578,
+         2.21637427
+        ],
+        [
+         2.21654618,
+         3.38234408
+        ],
+        [
+         3.38257101,
+         3.40460838
+        ],
+        [
+         3.40480978,
+         3.56126696
+        ],
+        [
+         3.68418572,
+         3.68419913
+        ],
+        [
+         3.69525647,
+         3.7276546
+        ],
+        [
+         3.78086524,
+         3.78481593
+        ],
+        [
+         3.79565083,
+         3.80704478
+        ]
+       ],
+       "j": []
+      }
+     }
+    }
+   ],
+   "edition_sha256": "3c97d80d7ee04c204a50f637a656e55c733d9a7c77cd2219a59fd0a2053fa546"
+  },
+  "P25-K08/r1/a1@c1": {
+   "figure": 35,
+   "panel": "a,b",
+   "page": 37,
+   "treatments": [
+    "FEL wall stress and eddy viscosity",
+    "WW-DSM"
+   ],
+   "reference": "WRLES",
+   "condition": "3-D wavy channel, alpha = 0.1, chi = 0.2",
+   "axis": "y/(2 delta)",
+   "observable": "mean streamwise velocity",
+   "stations": [
+    {
+     "panel": "a",
+     "x_over_two_delta": 0.0,
+     "z_over_two_delta": 0,
+     "path_indices": [
+      8,
+      12,
+      4
+     ],
+     "tick_y_0_and_half": [
+      162.376,
+      90.179
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      0.09998331,
+      0.49997918
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.09998331,
+         0.39542787
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         0.09998331,
+         0.39542787
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "panel": "a",
+     "x_over_two_delta": 0.2,
+     "z_over_two_delta": 0,
+     "path_indices": [
+      9,
+      13,
+      5
+     ],
+     "tick_y_0_and_half": [
+      162.376,
+      90.179
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      0.03088073,
+      0.49997918
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.03088073,
+         0.38845748
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         0.03088073,
+         0.38845748
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "panel": "a",
+     "x_over_two_delta": 0.4,
+     "z_over_two_delta": 0,
+     "path_indices": [
+      10,
+      14,
+      6
+     ],
+     "tick_y_0_and_half": [
+      162.376,
+      90.179
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -0.08082057,
+      0.49997918
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.0806069,
+         0.383515
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         -0.0806069,
+         0.383515
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "panel": "a",
+     "x_over_two_delta": 0.6000000000000001,
+     "z_over_two_delta": 0,
+     "path_indices": [
+      11,
+      15,
+      7
+     ],
+     "tick_y_0_and_half": [
+      162.376,
+      90.179
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -0.08082057,
+      0.49997918
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.08082057,
+         0.3857807
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         -0.08082057,
+         0.3857807
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "panel": "b",
+     "x_over_two_delta": 0.0,
+     "z_over_two_delta": 0.25,
+     "path_indices": [
+      70,
+      74,
+      66
+     ],
+     "tick_y_0_and_half": [
+      162.376,
+      90.179
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -1.379e-05,
+      0.49997236
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -1.379e-05,
+         0.01725083
+        ],
+        [
+         0.40481687,
+         0.49997236
+        ]
+       ],
+       "j": [
+        [
+         0.01924465,
+         0.0579363
+        ],
+        [
+         0.11847439,
+         0.29868216
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -1.379e-05,
+         0.01725083
+        ],
+        [
+         0.40481687,
+         0.49997236
+        ]
+       ],
+       "j": [
+        [
+         0.01924465,
+         0.0579363
+        ],
+        [
+         0.11847439,
+         0.29868216
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "panel": "b",
+     "x_over_two_delta": 0.2,
+     "z_over_two_delta": 0.25,
+     "path_indices": [
+      71,
+      75,
+      67
+     ],
+     "tick_y_0_and_half": [
+      162.376,
+      90.179
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -1.379e-05,
+      0.49997236
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -1.379e-05,
+         0.01293565
+        ],
+        [
+         0.4042421,
+         0.49997236
+        ]
+       ],
+       "j": [
+        [
+         0.01607174,
+         0.04606309
+        ],
+        [
+         0.14095866,
+         0.29223281
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -1.379e-05,
+         0.01293565
+        ],
+        [
+         0.4042421,
+         0.49997236
+        ]
+       ],
+       "j": [
+        [
+         0.01607174,
+         0.04606309
+        ],
+        [
+         0.14095866,
+         0.29223281
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "panel": "b",
+     "x_over_two_delta": 0.4,
+     "z_over_two_delta": 0.25,
+     "path_indices": [
+      72,
+      76,
+      68
+     ],
+     "tick_y_0_and_half": [
+      162.376,
+      90.179
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -1.379e-05,
+      0.49997236
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -1.379e-05,
+         0.01612359
+        ],
+        [
+         0.4045381,
+         0.49997236
+        ]
+       ],
+       "j": [
+        [
+         0.01892213,
+         0.04925668
+        ],
+        [
+         0.13770103,
+         0.28778925
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -1.379e-05,
+         0.01612359
+        ],
+        [
+         0.4045381,
+         0.49997236
+        ]
+       ],
+       "j": [
+        [
+         0.01892213,
+         0.04925668
+        ],
+        [
+         0.13770103,
+         0.28778925
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "panel": "b",
+     "x_over_two_delta": 0.6000000000000001,
+     "z_over_two_delta": 0.25,
+     "path_indices": [
+      73,
+      77,
+      69
+     ],
+     "tick_y_0_and_half": [
+      162.376,
+      90.179
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -1.379e-05,
+      0.49997236
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -1.379e-05,
+         0.02336701
+        ],
+        [
+         0.40501272,
+         0.49997236
+        ]
+       ],
+       "j": [
+        [
+         0.02793794,
+         0.05032617
+        ],
+        [
+         0.15224133,
+         0.28741586
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -1.379e-05,
+         0.02336701
+        ],
+        [
+         0.40501272,
+         0.49997236
+        ]
+       ],
+       "j": [
+        [
+         0.02793794,
+         0.05032617
+        ],
+        [
+         0.15224133,
+         0.28741586
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "edition_sha256": "695622438244d2140b1c093353ed3343f2d6fa37a705d2d92812346f0f84828f"
+  },
+  "P25-K08/r2/a1@c1": {
+   "figure": 35,
+   "panel": "c,d",
+   "page": 37,
+   "treatments": [
+    "FEL wall stress and eddy viscosity",
+    "WW-DSM"
+   ],
+   "reference": "WRLES",
+   "condition": "3-D wavy channel, alpha = 0.1, chi = 0.2",
+   "axis": "y/(2 delta)",
+   "observable": "mean vertical velocity",
+   "stations": [
+    {
+     "panel": "c",
+     "x_over_two_delta": 0.0,
+     "z_over_two_delta": 0,
+     "path_indices": [
+      132,
+      136,
+      128
+     ],
+     "tick_y_0_and_half": [
+      289.312,
+      217.118
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      0.09998753,
+      0.49999316
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.09998753,
+         0.49999316
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         0.09998753,
+         0.49999316
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "panel": "c",
+     "x_over_two_delta": 0.2,
+     "z_over_two_delta": 0,
+     "path_indices": [
+      133,
+      137,
+      129
+     ],
+     "tick_y_0_and_half": [
+      289.312,
+      217.118
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      0.03087511,
+      0.49999316
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.03087511,
+         0.49999316
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         0.03087511,
+         0.49999316
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "panel": "c",
+     "x_over_two_delta": 0.4,
+     "z_over_two_delta": 0,
+     "path_indices": [
+      134,
+      138,
+      130
+     ],
+     "tick_y_0_and_half": [
+      289.312,
+      217.118
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -0.08082385,
+      0.49999316
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.08076395,
+         0.08741603
+        ],
+        [
+         0.32616824,
+         0.49999316
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         -0.08076395,
+         0.08741603
+        ],
+        [
+         0.32616824,
+         0.49999316
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "panel": "c",
+     "x_over_two_delta": 0.6000000000000001,
+     "z_over_two_delta": 0,
+     "path_indices": [
+      135,
+      139,
+      131
+     ],
+     "tick_y_0_and_half": [
+      289.312,
+      217.118
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -0.08082385,
+      0.49999316
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.08082385,
+         -0.05769131
+        ],
+        [
+         0.02545707,
+         0.10435007
+        ]
+       ],
+       "j": [
+        [
+         -0.05431476,
+         0.01997311
+        ],
+        [
+         0.16525594,
+         0.34470236
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.08082385,
+         -0.05769131
+        ],
+        [
+         0.02545707,
+         0.10435007
+        ]
+       ],
+       "j": [
+        [
+         -0.05431476,
+         0.01997311
+        ],
+        [
+         0.16525594,
+         0.34470236
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "panel": "d",
+     "x_over_two_delta": 0.0,
+     "z_over_two_delta": 0.25,
+     "path_indices": [
+      196,
+      200,
+      192
+     ],
+     "tick_y_0_and_half": [
+      289.312,
+      217.118
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -2.058e-05,
+      0.49999326
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -2.058e-05,
+         0.00429427
+        ],
+        [
+         0.00782728,
+         0.08341532
+        ]
+       ],
+       "j": [
+        [
+         0.29869683,
+         0.49999326
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -2.058e-05,
+         0.00429427
+        ],
+        [
+         0.00782728,
+         0.08341532
+        ]
+       ],
+       "j": [
+        [
+         0.29869683,
+         0.49999326
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "panel": "d",
+     "x_over_two_delta": 0.2,
+     "z_over_two_delta": 0.25,
+     "path_indices": [
+      197,
+      201,
+      193
+     ],
+     "tick_y_0_and_half": [
+      289.312,
+      217.118
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -1.361e-05,
+      0.49999326
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -1.361e-05,
+         0.04496972
+        ]
+       ],
+       "j": [
+        [
+         0.14608242,
+         0.49999326
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -1.361e-05,
+         0.04496972
+        ]
+       ],
+       "j": [
+        [
+         0.14608242,
+         0.49999326
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "panel": "d",
+     "x_over_two_delta": 0.4,
+     "z_over_two_delta": 0.25,
+     "path_indices": [
+      198,
+      202,
+      194
+     ],
+     "tick_y_0_and_half": [
+      289.312,
+      217.118
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -1.361e-05,
+      0.49999337
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -1.361e-05,
+         0.07098207
+        ]
+       ],
+       "j": [
+        [
+         0.09401517,
+         0.12507164
+        ],
+        [
+         0.2930053,
+         0.49999337
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -1.361e-05,
+         0.07098207
+        ]
+       ],
+       "j": [
+        [
+         0.09401517,
+         0.12507164
+        ],
+        [
+         0.2930053,
+         0.49999337
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "panel": "d",
+     "x_over_two_delta": 0.6000000000000001,
+     "z_over_two_delta": 0.25,
+     "path_indices": [
+      199,
+      203,
+      195
+     ],
+     "tick_y_0_and_half": [
+      289.312,
+      217.118
+     ],
+     "stroke_pt": 0.932,
+     "reference_supported_interval": [
+      -1.361e-05,
+      0.49999337
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -1.361e-05,
+         0.00524815
+        ],
+        [
+         0.01101283,
+         0.11411571
+        ]
+       ],
+       "j": [
+        [
+         0.00732448,
+         0.00844194
+        ],
+        [
+         0.31662995,
+         0.49999337
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -1.361e-05,
+         0.00524815
+        ],
+        [
+         0.01101283,
+         0.11411571
+        ]
+       ],
+       "j": [
+        [
+         0.00732448,
+         0.00844194
+        ],
+        [
+         0.31662995,
+         0.49999337
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "edition_sha256": "695622438244d2140b1c093353ed3343f2d6fa37a705d2d92812346f0f84828f"
+  },
+  "N611-K01/r4/a1@c1": {
+   "figure": 10,
+   "panel": "right",
+   "page": 16,
+   "treatments": [
+    "PhF",
+    "PhFNWM"
+   ],
+   "reference": "Highly resolved LES of Fröhlich et al., black symbols on each wall",
+   "observable": "pressure coefficient on both walls",
+   "condition": "periodic hill, Re_H = 10595, fine mesh 96 x 48 x 48",
+   "axis": "x1/H",
+   "frame_x": [
+    327.7362060546875,
+    470.3358154296875
+   ],
+   "axis_limits": [
+    0,
+    9
+   ],
+   "length_observation": "N611-K01/r4/a1@c1",
+   "stations": [
+    {
+     "wall": "lower",
+     "source_row": "r4",
+     "treatment_paths": [
+      300,
+      296
+     ],
+     "reference_marker_paths": [
+      196,
+      294
+     ],
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.0,
+      8.98739188273
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.0,
+         0.5064693804700662
+        ],
+        [
+         0.7557743867362452,
+         7.873436023338948
+        ],
+        [
+         8.067494324485352,
+         8.98739188273
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         0.0,
+         0.5064693804700662
+        ],
+        [
+         0.7557743867362452,
+         7.873436023338948
+        ],
+        [
+         8.067494324485352,
+         8.98739188273
+        ]
+       ],
+       "j": []
+      }
+     },
+     "reference_stations": [
+      0.0,
+      0.12307263631507581,
+      0.2618967518593089,
+      0.3755027067839093,
+      0.6374360541562231,
+      0.8741127193162674,
+      1.0823874142252536,
+      1.2654073530016026,
+      1.4452800776595307,
+      1.6409466552985166,
+      1.877623320458561,
+      2.016485957595431,
+      2.126908102888606,
+      2.2531626227554753,
+      2.3635847680486504,
+      2.4740492870937256,
+      2.5434613448658423,
+      2.6570653737108105,
+      2.7517360397748285,
+      2.836938098368739,
+      2.9347906479845505,
+      3.0042027057566667,
+      3.102016733779841,
+      3.1714673131445945,
+      3.2534913403459753,
+      3.363952007231787,
+      3.4491540658256974,
+      3.546968093848872,
+      3.6700407301639477,
+      3.7678932797797593,
+      3.8530953383736697,
+      3.9635213358261083,
+      4.0739820027119205,
+      4.200198000986153,
+      4.339060638123023,
+      4.477923275259893,
+      4.632537391625919,
+      4.771400028762789,
+      4.938629966717344,
+      5.077492603854214,
+      5.244753359082878,
+      5.396227965649012,
+      5.535052081193244,
+      5.689708571311172,
+      5.856934657106463,
+      5.995797294243333,
+      6.134659931380203,
+      6.3018860171754945,
+      6.453360623741628,
+      6.608013261700291,
+      6.746837377244525,
+      6.898311983810658,
+      7.0529646217693225,
+      7.176037258084398,
+      7.318043257180425,
+      7.456867372724658,
+      7.649390588404487,
+      7.804004704770514,
+      7.942867341907384,
+      8.024891369108765,
+      8.110097279861938,
+      8.179544007067427,
+      8.236347947569545,
+      8.277358035090602,
+      8.30576000534166,
+      8.331018613633562,
+      8.35942058388462,
+      8.387822554135678,
+      8.400430671405678,
+      8.428832641656737,
+      8.428832641656737,
+      8.457234611907795,
+      8.473024612729589,
+      8.473024612729589,
+      8.498244699428852,
+      8.514034700250647,
+      8.526646669679911,
+      8.542436670501706,
+      8.55504863993097,
+      8.567695278793606,
+      8.567695278793606,
+      8.583450610182027,
+      8.596097249044664,
+      8.611848728273822,
+      8.611848728273822,
+      8.624499219295723,
+      8.637107336565723,
+      8.652897337387516,
+      8.665509306816782,
+      8.665509306816782,
+      8.693911277067839,
+      8.706519394337839,
+      8.734921364588898,
+      8.804371943953651,
+      8.83277391420471,
+      8.861175884455767,
+      8.902185971976825,
+      8.930587942227884,
+      8.98739188273
+     ],
+     "enriched_advantage_pt": [
+      10.049972534179688,
+      24.968446805452288,
+      31.40044250525534,
+      9.46170774102211,
+      0.47587920969183983,
+      0.7999429597208803,
+      1.831547910347581,
+      3.4256398827138526,
+      5.344360468288272,
+      8.112342202543005,
+      11.80193357062089,
+      13.738003854950279,
+      15.534683332468092,
+      16.837131823915428,
+      18.35925405162078,
+      19.19037415087223,
+      18.830456382417537,
+      18.842687118177594,
+      18.505625259752065,
+      18.18408394317609,
+      17.967907667160034,
+      17.550201416015625,
+      17.279323119670153,
+      16.900631718337536,
+      16.285835515931012,
+      15.155522966136516,
+      14.369805107514082,
+      13.897454682424012,
+      12.898636205121875,
+      12.576127736944926,
+      12.000579833984375,
+      11.579996032640338,
+      10.413368582725525,
+      9.648557657826217,
+      8.654872942094983,
+      7.778174594665558,
+      6.733291088293015,
+      5.910001220802457,
+      5.034764689703792,
+      4.466667716701835,
+      4.058595722853539,
+      3.808249295999616,
+      3.489840090274811,
+      3.2448025519649093,
+      3.0501022338867188,
+      2.9518489837646484,
+      2.926359683275223,
+      2.911560208847135,
+      3.0360413214172866,
+      3.199798583984375,
+      3.444955136626959,
+      3.879854116588831,
+      4.5070163624053805,
+      5.170182578265667,
+      5.0866559110581875,
+      4.817468354196279,
+      4.399918623268604,
+      2.433007791638346,
+      -0.061800735692230546,
+      0.04792744222316969,
+      1.6828939318656637,
+      2.73984828342995,
+      3.2802163350085607,
+      4.113751189877291,
+      4.827406912138969,
+      5.462079443112799,
+      6.580039262771692,
+      7.9001922607421875,
+      8.486230611801147,
+      9.806383609771729,
+      9.806383609771729,
+      10.788223116348206,
+      11.280185756584018,
+      11.280185756584018,
+      12.065957751125069,
+      12.557920391360938,
+      12.950866398712009,
+      14.44838154874759,
+      15.847187292451821,
+      17.249838256587594,
+      17.249838256587594,
+      18.99727731943136,
+      20.399928283567334,
+      22.14694009969648,
+      22.14694009969648,
+      23.550018310547102,
+      25.21060403089041,
+      27.290268212890737,
+      28.951361292146714,
+      28.951361292146714,
+      32.69211855340271,
+      34.352704273745985,
+      36.35974690814817,
+      39.147380352020264,
+      38.09159714231879,
+      33.89593745271344,
+      22.43843340873667,
+      17.961671962712643,
+      7.0111785959450685
+     ]
+    },
+    {
+     "wall": "upper",
+     "source_row": "r5",
+     "treatment_paths": [
+      299,
+      295
+     ],
+     "reference_marker_paths": [
+      158,
+      195
+     ],
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.0,
+      8.861175884455767
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.09624234704359617,
+         6.8636232896412865
+        ],
+        [
+         8.20005097690759,
+         8.395698293750257
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         0.09624234704359617,
+         6.8636232896412865
+        ],
+        [
+         8.20005097690759,
+         8.395698293750257
+        ]
+       ],
+       "j": []
+      }
+     },
+     "reference_stations": [
+      0.0,
+      0.19248469408719235,
+      0.47017337284792704,
+      0.7068500380079714,
+      1.0003287175905,
+      1.3348579323663559,
+      1.6125446850474585,
+      1.877623320458561,
+      2.1553100731396637,
+      2.4330353474134037,
+      2.6570653737108105,
+      2.893742038870855,
+      3.240879370916711,
+      3.4491540658256974,
+      3.6290306426428893,
+      3.824693368122612,
+      4.0739820027119205,
+      4.282256697620906,
+      4.449521305008834,
+      4.7019533015573,
+      4.99228669310104,
+      5.216355240991083,
+      5.43723805317007,
+      5.689708571311172,
+      5.938993353741217,
+      6.20407198915232,
+      6.494409232855324,
+      6.731085898015367,
+      6.996160681267206,
+      7.220190707564614,
+      7.456867372724658,
+      7.706190676747339,
+      7.91446922381559,
+      8.094341948473518,
+      8.30576000534166,
+      8.485636582158852,
+      8.693911277067839,
+      8.861175884455767
+     ],
+     "enriched_advantage_pt": [
+      0.0,
+      0.6698478174706395,
+      1.5049802660942078,
+      1.960537314414978,
+      2.546180990750031,
+      3.9070295666655,
+      4.775927530796054,
+      5.6902708817331416,
+      7.0998077392578125,
+      7.405371397733688,
+      8.049409122516721,
+      7.839946846245056,
+      8.055412167250495,
+      8.209648246566445,
+      8.18690310108164,
+      7.983107319078954,
+      7.4103511571884155,
+      7.0553388452778165,
+      6.580103278160095,
+      5.858268644660711,
+      5.19653396246332,
+      4.622043334755432,
+      3.949798583984375,
+      3.544805603722722,
+      2.8086227190991337,
+      2.410202636693924,
+      1.6600210523853605,
+      1.1901656103630671,
+      0.5416732287655179,
+      0.04205840826034546,
+      -0.3274642481948433,
+      -0.5364495266522908,
+      -0.36722564697265625,
+      -0.25568330908811276,
+      0.6843205268936856,
+      0.3968656659126282,
+      -0.3382295230263139,
+      -0.09346160168448137
+     ]
+    }
+   ],
+   "measurement": "At each station subtract the absolute PhF error from the absolute PhFNWM error in PDF points. The midpoint to the neighbouring station on the same wall bounds each interval. The first and last reference stations bound each wall. Both endpoint readings agree.",
+   "edition_sha256": "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d"
+  },
+  "N611-K01/r9/a1@c1": {
+   "figure": 11,
+   "panel": "fourth",
+   "page": 17,
+   "treatments": [
+    "PhF",
+    "PhFNWM"
+   ],
+   "reference": "Fröhlich et al. highly resolved LES, black symbols",
+   "observable": "turbulent kinetic energy",
+   "condition": "periodic hill, Re_H = 10595, fine mesh 96 x 48 x 48",
+   "axis": "x2/H",
+   "tick_y_0_and_3": [
+    666.756591796875,
+    578.5565185546875
+   ],
+   "stations": [
+    {
+     "x1_over_H": 0.05,
+     "treatment_paths": [
+      2080,
+      2060
+     ],
+     "reference_marker_paths": [
+      1630,
+      1672
+     ],
+     "common_symbols": 43,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      1.0017147958230397,
+      2.9693869501131434
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         1.0399696900496171,
+         2.017867300545994
+        ]
+       ],
+       "j": [
+        [
+         1.0068166248001826,
+         1.0399696900496171
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         1.0399696900496171,
+         2.017867300545994
+        ]
+       ],
+       "j": [
+        [
+         1.0068166248001826,
+         1.0399696900496171
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "x1_over_H": 0.5,
+     "treatment_paths": [
+      2081,
+      2061
+     ],
+     "reference_marker_paths": [
+      1673,
+      1715
+     ],
+     "common_symbols": 41,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.8843675392887542,
+      2.967692914530092
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.905612530880857,
+         1.0289190143038054
+        ],
+        [
+         1.0510307459154227,
+         2.0467759347298053
+        ]
+       ],
+       "j": [
+        [
+         0.8843675392887542,
+         0.8911634038489485
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.905612530880857,
+         1.0289190143038054
+        ],
+        [
+         1.0510307459154227,
+         2.0467759347298053
+        ]
+       ],
+       "j": [
+        [
+         0.8843675392887542,
+         0.8911634038489485
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "x1_over_H": 1,
+     "treatment_paths": [
+      2082,
+      2062
+     ],
+     "reference_marker_paths": [
+      1716,
+      1758
+     ],
+     "common_symbols": 43,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.44897963420457143,
+      2.957489256575806
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.44897963420457143,
+         1.0629388195727543
+        ],
+        [
+         1.1156532209512342,
+         2.114795823039714
+        ]
+       ],
+       "j": [
+        [
+         2.881805725674189,
+         2.957489256575806
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.44897963420457143,
+         1.0629388195727543
+        ],
+        [
+         1.1156532209512342,
+         2.114795823039714
+        ]
+       ],
+       "j": [
+        [
+         2.881805725674189,
+         2.957489256575806
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "x1_over_H": 2,
+     "treatment_paths": [
+      2083,
+      2063
+     ],
+     "reference_marker_paths": [
+      1759,
+      1801
+     ],
+     "common_symbols": 43,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.0017147958230397144,
+      2.9302850380950405
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.016164960866947624,
+         0.9200720380327596
+        ],
+        [
+         1.2763665427972346,
+         1.9940511532313314
+        ]
+       ],
+       "j": [
+        [
+         0.005960264900662252,
+         0.016164960866947624
+        ],
+        [
+         1.0008573979115198,
+         1.1794286781955199
+        ],
+        [
+         2.830794701986755,
+         2.9302850380950405
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.016164960866947624,
+         0.9200720380327596
+        ],
+        [
+         1.2763665427972346,
+         1.9940511532313314
+        ]
+       ],
+       "j": [
+        [
+         0.005960264900662252,
+         0.016164960866947624
+        ],
+        [
+         1.0008573979115198,
+         1.1794286781955199
+        ],
+        [
+         2.830794701986755,
+         2.9302850380950405
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "x1_over_H": 3,
+     "treatment_paths": [
+      2084,
+      2064
+     ],
+     "reference_marker_paths": [
+      1802,
+      1844
+     ],
+     "common_symbols": 43,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.0017147958230397144,
+      2.923469451306857
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.03997072806161639,
+         0.642867819551994
+        ]
+       ],
+       "j": [
+        [
+         0.005960264900662252,
+         0.028073034524279103
+        ],
+        [
+         0.704092881313708,
+         1.5110620938778054
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.03997072806161639,
+         0.642867819551994
+        ]
+       ],
+       "j": [
+        [
+         0.005960264900662252,
+         0.028073034524279103
+        ],
+        [
+         0.704092881313708,
+         1.5110620938778054
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "x1_over_H": 4,
+     "treatment_paths": [
+      2085,
+      2065
+     ],
+     "reference_marker_paths": [
+      1845,
+      1887
+     ],
+     "common_symbols": 43,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.0017147958230397144,
+      2.9200813801407546
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.03997072806161639,
+         0.11650127675475928
+        ],
+        [
+         0.1785837364279931,
+         0.20324690153418173
+        ]
+       ],
+       "j": [
+        [
+         0.005960264900662252,
+         0.03997072806161639
+        ],
+        [
+         0.39371483734351964,
+         1.7525618136145655
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.03997072806161639,
+         0.11650127675475928
+        ],
+        [
+         0.1785837364279931,
+         0.20324690153418173
+        ]
+       ],
+       "j": [
+        [
+         0.005960264900662252,
+         0.03997072806161639
+        ],
+        [
+         0.39371483734351964,
+         1.7525618136145655
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "x1_over_H": 5,
+     "treatment_paths": [
+      2086,
+      2066
+     ],
+     "reference_marker_paths": [
+      1888,
+      1930
+     ],
+     "common_symbols": 43,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.0017147958230397144,
+      2.9200813801407546
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.03997072806161639,
+         0.09864435632875916
+        ],
+        [
+         2.811234403869709,
+         2.9200813801407546
+        ]
+       ],
+       "j": [
+        [
+         0.005960264900662252,
+         0.03997072806161639
+        ],
+        [
+         0.11650127675475928,
+         0.4787560464198966
+        ],
+        [
+         1.2653169050634225,
+         1.8988166663206627
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.03997072806161639,
+         0.09864435632875916
+        ],
+        [
+         2.811234403869709,
+         2.9200813801407546
+        ]
+       ],
+       "j": [
+        [
+         0.005960264900662252,
+         0.03997072806161639
+        ],
+        [
+         0.11650127675475928,
+         0.4787560464198966
+        ],
+        [
+         1.2653169050634225,
+         1.8988166663206627
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "x1_over_H": 6,
+     "treatment_paths": [
+      2087,
+      2067
+     ],
+     "reference_marker_paths": [
+      1931,
+      1973
+     ],
+     "common_symbols": 43,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.0017147958230397144,
+      2.923469451306857
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.052725819510473546,
+         0.09864435632875916
+        ],
+        [
+         0.440480391953331,
+         1.2840208432809483
+        ],
+        [
+         2.8163258527268575,
+         2.923469451306857
+        ]
+       ],
+       "j": [
+        [
+         0.016164960866947624,
+         0.052725819510473546
+        ],
+        [
+         0.11650127675475928,
+         0.3231331354190454
+        ],
+        [
+         1.5110620938778054,
+         1.7721117316116173
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.052725819510473546,
+         0.09864435632875916
+        ],
+        [
+         0.440480391953331,
+         1.2840208432809483
+        ],
+        [
+         2.8163258527268575,
+         2.923469451306857
+        ]
+       ],
+       "j": [
+        [
+         0.016164960866947624,
+         0.052725819510473546
+        ],
+        [
+         0.11650127675475928,
+         0.3231331354190454
+        ],
+        [
+         1.5110620938778054,
+         1.7721117316116173
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "x1_over_H": 7,
+     "treatment_paths": [
+      2088,
+      2068
+     ],
+     "reference_marker_paths": [
+      1974,
+      2016
+     ],
+     "common_symbols": 43,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.0017147958230397144,
+      2.9302850380950405
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.3920114596524736,
+         1.4881023064626628
+        ],
+        [
+         2.830794701986755,
+         2.9302850380950405
+        ]
+       ],
+       "j": [
+        [
+         1.6037451472939028,
+         1.9940511532313314
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.3920114596524736,
+         1.4881023064626628
+        ],
+        [
+         2.830794701986755,
+         2.9302850380950405
+        ]
+       ],
+       "j": [
+        [
+         1.6037451472939028,
+         1.9940511532313314
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "x1_over_H": 8,
+     "treatment_paths": [
+      2089,
+      2069
+     ],
+     "reference_marker_paths": [
+      2017,
+      2059
+     ],
+     "common_symbols": 43,
+     "stroke_pt": 0.6,
+     "reference_supported_interval": [
+      0.44897963420457143,
+      2.957489256575806
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.44897963420457143,
+         0.49916440034046794
+        ],
+        [
+         0.515317943075422,
+         0.5731435155390396
+        ],
+        [
+         0.5952459050426623,
+         1.7312960617824742
+        ],
+        [
+         2.881805725674189,
+         2.957489256575806
+        ]
+       ],
+       "j": [
+        [
+         0.49916440034046794,
+         0.515317943075422
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.44897963420457143,
+         0.49916440034046794
+        ],
+        [
+         0.515317943075422,
+         0.5731435155390396
+        ],
+        [
+         0.5952459050426623,
+         1.7312960617824742
+        ],
+        [
+         2.881805725674189,
+         2.957489256575806
+        ]
+       ],
+       "j": [
+        [
+         0.49916440034046794,
+         0.515317943075422
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "supersedes_unmeasured": "N611-K01/r9/1",
+   "measurement": "At a reference height common to both predictions, compare horizontal absolute errors at one treatment stroke. Use midpoints between adjacent reference heights within each station, bounded by the first and last common symbols.",
+   "edition_sha256": "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d"
+  },
+  "N497-K01/r1/a1@c1": {
+   "figure": 6,
+   "panel": "a,b",
+   "page": 18,
+   "edition": "journal",
+   "treatments": [
+    "DD-A-512-p4",
+    "Rcht-A-512-p4"
+   ],
+   "reference": "Argo-DG wall-resolved LES on the same wall",
+   "observable": "normalised mean streamwise wall shear on both walls",
+   "condition": "periodic hill, Re_b = 10595, Mach 0.1, aligned stress, p = 4",
+   "axis": "x/h",
+   "length_observation": "N497-K01/r1/a1@c1",
+   "stations": [
+    {
+     "wall": "lower",
+     "source_row": "r1",
+     "panel": "a",
+     "path_indices": [
+      133,
+      129,
+      128
+     ],
+     "x_ticks_0_and_9": [
+      96.45670318603516,
+      386.0793151855469
+     ],
+     "y_ticks_min_and_max": [
+      277.1273193359375,
+      162.2313232421875
+     ],
+     "ordinate_limits": [
+      -0.005,
+      0.03
+     ],
+     "stroke_pt": 0.788,
+     "stroke_ordinate": 0.00024004317385937569,
+     "reference_supported_interval": [
+      0.0,
+      8.99286475
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.0,
+         0.06962383
+        ],
+        [
+         0.62060414,
+         0.75202052
+        ],
+        [
+         1.11424999,
+         3.8814664
+        ],
+        [
+         7.6525301,
+         8.79315871
+        ],
+        [
+         8.82194701,
+         8.99286475
+        ]
+       ],
+       "j": [
+        [
+         0.1025564,
+         0.56729283
+        ],
+        [
+         4.36511794,
+         5.37395605
+        ],
+        [
+         5.47955742,
+         7.60053437
+        ],
+        [
+         8.7956263,
+         8.81743857
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.0,
+         0.06962383
+        ],
+        [
+         0.62060414,
+         0.75202052
+        ],
+        [
+         1.11424999,
+         3.8814664
+        ],
+        [
+         7.6525301,
+         8.79315871
+        ],
+        [
+         8.82194701,
+         8.99286475
+        ]
+       ],
+       "j": [
+        [
+         0.1025564,
+         0.56729283
+        ],
+        [
+         4.36511794,
+         5.37395605
+        ],
+        [
+         5.47955742,
+         7.60053437
+        ],
+        [
+         8.7956263,
+         8.81743857
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "wall": "upper",
+     "source_row": "r2",
+     "panel": "b",
+     "path_indices": [
+      372,
+      368,
+      367
+     ],
+     "x_ticks_0_and_9": [
+      94.86380004882812,
+      386.0793151855469
+     ],
+     "y_ticks_min_and_max": [
+      440.1163330078125,
+      325.2203369140625
+     ],
+     "ordinate_limits": [
+      0.005,
+      0.0095
+     ],
+     "stroke_pt": 0.788,
+     "stroke_ordinate": 3.0862693781919735e-05,
+     "reference_supported_interval": [
+      0.00712451,
+      8.99998397
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.38416582,
+         4.00466486
+        ]
+       ],
+       "j": [
+        [
+         0.00712451,
+         0.3369018
+        ],
+        [
+         4.10041528,
+         7.84528496
+        ],
+        [
+         7.85702749,
+         7.95056862
+        ],
+        [
+         7.97701966,
+         8.99998397
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         0.38416582,
+         4.00466486
+        ]
+       ],
+       "j": [
+        [
+         0.00712451,
+         0.3369018
+        ],
+        [
+         4.10041528,
+         7.84528496
+        ],
+        [
+         7.85702749,
+         7.95056862
+        ],
+        [
+         7.97701966,
+         8.99998397
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "edition_sha256": "b1f71edd8daa04f8cffa4fb05f844116896654b9b5b7bfcaf00ab42760587221"
+  }
+ }
+}

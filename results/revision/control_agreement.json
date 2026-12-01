@@ -1,0 +1,17 @@
+{
+  "all_drawn_reports": {
+    "comparisons": 62,
+    "statistics": {
+      "group_per_comparison": {
+        "n": 62,
+        "works": 20,
+        "agree": 58,
+        "kappa": 0.8104,
+        "kappa_bootstrap_95": [
+          0.493,
+          1.0
+        ]
+      }
+    }
+  }
+}

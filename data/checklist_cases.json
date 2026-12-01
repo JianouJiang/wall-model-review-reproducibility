@@ -1,0 +1,175 @@
+{
+  "cases": [
+    {
+      "case": "K01",
+      "later": "N025",
+      "earlier": [
+        "N611"
+      ],
+      "group": "H",
+      "agreement": {
+        "same_cause": true,
+        "same_observable_class": false,
+        "same_factor": false
+      }
+    },
+    {
+      "case": "K02",
+      "later": "N239",
+      "earlier": [
+        "P25"
+      ],
+      "group": "H",
+      "agreement": {
+        "same_cause": false,
+        "same_observable_class": true,
+        "same_factor": true
+      }
+    },
+    {
+      "case": "K03",
+      "later": "N253",
+      "earlier": [
+        "N327"
+      ],
+      "group": "H",
+      "agreement": {
+        "same_cause": true,
+        "same_observable_class": false,
+        "same_factor": false
+      }
+    },
+    {
+      "case": "K04",
+      "later": "N339",
+      "earlier": [
+        "P06"
+      ],
+      "group": "H",
+      "agreement": {
+        "same_cause": true,
+        "same_observable_class": true,
+        "same_factor": true
+      }
+    },
+    {
+      "case": "K05",
+      "later": "N357",
+      "earlier": [
+        "N464"
+      ],
+      "group": "H",
+      "agreement": {
+        "same_cause": true,
+        "same_observable_class": true,
+        "same_factor": false
+      }
+    },
+    {
+      "case": "K06",
+      "later": "N437",
+      "earlier": [
+        "N464",
+        "N357"
+      ],
+      "group": "H",
+      "agreement": {
+        "same_cause": true,
+        "same_observable_class": true,
+        "same_factor": false
+      }
+    },
+    {
+      "case": "K07",
+      "later": "N445",
+      "earlier": [
+        "P13"
+      ],
+      "group": "H",
+      "agreement": {
+        "same_cause": true,
+        "same_observable_class": true,
+        "same_factor": true
+      }
+    },
+    {
+      "case": "K08",
+      "later": "N551",
+      "earlier": [
+        "N655"
+      ],
+      "group": "H",
+      "agreement": {
+        "same_cause": false,
+        "same_observable_class": true,
+        "same_factor": true
+      }
+    },
+    {
+      "case": "K09",
+      "later": "N657",
+      "earlier": [
+        "N459"
+      ],
+      "group": "H",
+      "agreement": {
+        "same_cause": false,
+        "same_observable_class": false,
+        "same_factor": true
+      }
+    },
+    {
+      "case": "K10",
+      "later": "N364",
+      "earlier": [
+        "N195"
+      ],
+      "group": "P",
+      "agreement": {
+        "same_cause": true,
+        "same_observable_class": true,
+        "same_factor": false
+      }
+    },
+    {
+      "case": "K11",
+      "later": "N457",
+      "earlier": [
+        "N611"
+      ],
+      "group": "P",
+      "agreement": {
+        "same_cause": true,
+        "same_observable_class": true,
+        "same_factor": true
+      }
+    },
+    {
+      "case": "K12",
+      "later": "N502",
+      "earlier": [
+        "N611",
+        "N457"
+      ],
+      "group": "P",
+      "agreement": {
+        "same_cause": false,
+        "same_observable_class": true,
+        "same_factor": false
+      }
+    },
+    {
+      "case": "K13",
+      "later": "N556",
+      "earlier": [
+        "N364"
+      ],
+      "group": "P",
+      "agreement": {
+        "same_cause": false,
+        "same_observable_class": true,
+        "same_factor": true
+      }
+    }
+  ]
+}

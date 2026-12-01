@@ -1,0 +1,57 @@
+{
+  "publication_only": {
+    "reported": {
+      "total": 198,
+      "by_drive": {
+        "constant_flow_rate": 136,
+        "constant_pressure_gradient": 27,
+        "not_stated": 27,
+        "other": 8
+      }
+    },
+    "including_friction_inferred_from_profile_coordinates": {
+      "total": 200,
+      "by_drive": {
+        "constant_flow_rate": 138,
+        "constant_pressure_gradient": 27,
+        "not_stated": 27,
+        "other": 8
+      }
+    },
+    "including_coordinate_baselines_and_simulated_sweeps": {
+      "total": 250,
+      "by_drive": {
+        "constant_flow_rate": 188,
+        "constant_pressure_gradient": 27,
+        "not_stated": 27,
+        "other": 8
+      }
+    }
+  },
+  "author_informed": {
+    "reported": {
+      "total": 198,
+      "by_drive": {
+        "constant_flow_rate": 163,
+        "constant_pressure_gradient": 27,
+        "other": 8
+      }
+    },
+    "including_friction_inferred_from_profile_coordinates": {
+      "total": 200,
+      "by_drive": {
+        "constant_flow_rate": 165,
+        "constant_pressure_gradient": 27,
+        "other": 8
+      }
+    },
+    "including_coordinate_baselines_and_simulated_sweeps": {
+      "total": 250,
+      "by_drive": {
+        "constant_flow_rate": 215,
+        "constant_pressure_gradient": 27,
+        "other": 8
+      }
+    }
+  }
+}

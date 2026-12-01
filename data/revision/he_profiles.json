@@ -1,0 +1,339 @@
+{
+  "doi": "10.1016/j.ijheatfluidflow.2026.110596",
+  "source_url": "https://eprints.whiterose.ac.uk/id/eprint/245405/",
+  "locations": "Printed p.6 Table 3 (PDF p.7); printed p.14 Fig. 12b (PDF p.15), printed p.15 Fig. 13 and Table 6 (PDF p.16); data statement p.19.",
+  "archive": {
+    "doi": "10.5286/edata/979",
+    "landing": "https://edata.stfc.ac.uk/items/c62b2aa3-a74f-46c2-9203-23742a4d2485",
+    "nc_zip": "https://edata.stfc.ac.uk/bitstreams/234b81f1-36ce-4c57-a320-dd691400a151/download",
+    "bytes": 1519158,
+    "sha256": "c51a51d6006412fb8d74b3bb533494e21fc59fa209bfc5630ebcb4663788b6fb",
+    "readme": "https://edata.stfc.ac.uk/bitstreams/6aad5aa5-28bd-4b05-8309-555043959b08/download",
+    "readme_sha256": "3e0487a5bab6da5ff1cc71853d015a9cd7326d54b99eed2c658d6894f3e27a0c",
+    "plotWall": "https://edata.stfc.ac.uk/bitstreams/e9ec7189-6435-4c0d-b5d6-d0c44d4f7a9c/download",
+    "plotWall_sha256": "d664aa70d57bdf74a465f89b97f4bbc7c06c19ae402e3818b1957b77e84fddc1",
+    "fields": "All 12 named DNS/RANS wall files contain the four columns y(m), T(K), q_w(W/m²), tau_w(Pa), with finite values and identical y coordinates between the two RANS files on each wall."
+  },
+  "walls": {
+    "hotWall": {
+      "common_y_m": [
+        0.0025,
+        1.8716
+      ],
+      "count_DNS_twoScale_scalable": [
+        1770,
+        200,
+        200
+      ],
+      "data_file_sha256": {
+        "NaturalConvection/DNS/hotWall.dat": "528a9667fae063d7f43f24cca9635b40f3a6ecba945c1454b2c782cfb691f2a8",
+        "NaturalConvection/RANS/STFC_StandardKeps_twoScaleWF/hotWall.dat": "20a2c5de2753ca29f9cbcef6eb843b5ec2d324d9f193745e53bf7e03a50f977f",
+        "NaturalConvection/RANS/STFC_StandardKeps_scalableWF/hotWall.dat": "bab4f6a4dc6504ab9e6860ec797b73afadd9df0aba33b474a70cc1090080a5cc"
+      },
+      "quantities": {
+        "tau_w_Pa": {
+          "full": {
+            "two_scale": {
+              "rmse": 0.0042946515328971145,
+              "mae": 0.0032685084858187522,
+              "relative_L2_percent": 54.12603108364013
+            },
+            "scalable": {
+              "rmse": 0.007506007575858657,
+              "mae": 0.006271421684011571,
+              "relative_L2_percent": 94.59915344770694
+            }
+          },
+          "trimmed_5pct_each_end": {
+            "two_scale": {
+              "rmse": 0.0039508062140722385,
+              "mae": 0.002982022783299066,
+              "relative_L2_percent": 50.42035294822181
+            },
+            "scalable": {
+              "rmse": 0.0074015698435336555,
+              "mae": 0.006114527383647628,
+              "relative_L2_percent": 94.45914166901689
+            }
+          },
+          "local_lower_abs_error_at_RANS_nodes": {
+            "two_scale": 200,
+            "scalable": 0,
+            "tie": 0
+          }
+        },
+        "q_w_W_per_m2": {
+          "full": {
+            "two_scale": {
+              "rmse": 284.6224262686537,
+              "mae": 175.80151188413342,
+              "relative_L2_percent": 21.642209480277863
+            },
+            "scalable": {
+              "rmse": 961.0039337810767,
+              "mae": 667.8452628924682,
+              "relative_L2_percent": 73.07311907540895
+            }
+          },
+          "trimmed_5pct_each_end": {
+            "two_scale": {
+              "rmse": 265.33773915420346,
+              "mae": 163.74332503371014,
+              "relative_L2_percent": 22.97858228194872
+            },
+            "scalable": {
+              "rmse": 722.4973815123143,
+              "mae": 555.174561623831,
+              "relative_L2_percent": 62.56918289307059
+            }
+          },
+          "local_lower_abs_error_at_RANS_nodes": {
+            "two_scale": 200,
+            "scalable": 0,
+            "tie": 0
+          }
+        }
+      }
+    },
+    "coldWall": {
+      "common_y_m": [
+        0.0025,
+        1.8716
+      ],
+      "count_DNS_twoScale_scalable": [
+        1770,
+        200,
+        200
+      ],
+      "data_file_sha256": {
+        "NaturalConvection/DNS/coldWall.dat": "fc2ba49a425d6d8ff56c311d42ba16cdad22b85da0a2bcb3e15d1f4e179ea246",
+        "NaturalConvection/RANS/STFC_StandardKeps_twoScaleWF/coldWall.dat": "a153c6c343081379f4611f4982c6ca55e356653c6559061f8c758192d618e709",
+        "NaturalConvection/RANS/STFC_StandardKeps_scalableWF/coldWall.dat": "b9be826a0beb2ebb5e8f9407e1dc5a1163de984b4b23a9d94a8f875d97562c7d"
+      },
+      "quantities": {
+        "tau_w_Pa": {
+          "full": {
+            "two_scale": {
+              "rmse": 0.0034335020699099656,
+              "mae": 0.003302538550165671,
+              "relative_L2_percent": 57.869478840655184
+            },
+            "scalable": {
+              "rmse": 0.004970589227829115,
+              "mae": 0.0048312216581336016,
+              "relative_L2_percent": 83.7760986563169
+            }
+          },
+          "trimmed_5pct_each_end": {
+            "two_scale": {
+              "rmse": 0.0034907053074476435,
+              "mae": 0.0033922958497027674,
+              "relative_L2_percent": 57.28730333828741
+            },
+            "scalable": {
+              "rmse": 0.005080812348267945,
+              "mae": 0.004981861088977677,
+              "relative_L2_percent": 83.38315972394867
+            }
+          },
+          "local_lower_abs_error_at_RANS_nodes": {
+            "two_scale": 199,
+            "scalable": 1,
+            "tie": 0
+          }
+        },
+        "q_w_W_per_m2": {
+          "full": {
+            "two_scale": {
+              "rmse": 151.7661264038819,
+              "mae": 142.6411070143417,
+              "relative_L2_percent": 20.974052487729956
+            },
+            "scalable": {
+              "rmse": 399.8567788493549,
+              "mae": 393.50196947735975,
+              "relative_L2_percent": 55.26013785739268
+            }
+          },
+          "trimmed_5pct_each_end": {
+            "two_scale": {
+              "rmse": 152.48575317451443,
+              "mae": 145.22091658297998,
+              "relative_L2_percent": 20.85659045850874
+            },
+            "scalable": {
+              "rmse": 396.0980062465876,
+              "mae": 394.0314708485288,
+              "relative_L2_percent": 54.17721803991884
+            }
+          },
+          "local_lower_abs_error_at_RANS_nodes": {
+            "two_scale": 200,
+            "scalable": 0,
+            "tie": 0
+          }
+        }
+      }
+    },
+    "baffleLeft": {
+      "common_y_m": [
+        0.45187,
+        1.8716
+      ],
+      "count_DNS_twoScale_scalable": [
+        1357,
+        147,
+        147
+      ],
+      "data_file_sha256": {
+        "NaturalConvection/DNS/baffleLeft.dat": "97502fffd0b4ab466e4aee506e743d017fc1dbbaec6e8db4359ac196a2b29739",
+        "NaturalConvection/RANS/STFC_StandardKeps_twoScaleWF/baffleLeft.dat": "f2a0dae227d81546ea51d1fdd9a39230e7c2276f68fe3e567895e75659c39deb",
+        "NaturalConvection/RANS/STFC_StandardKeps_scalableWF/baffleLeft.dat": "33723def8922c8c9442a581dbcf5d332f0f5c9cb8cbcd1cafceaf9560ddd5f13"
+      },
+      "quantities": {
+        "tau_w_Pa": {
+          "full": {
+            "two_scale": {
+              "rmse": 0.0011173772561147491,
+              "mae": 0.0005155330052647736,
+              "relative_L2_percent": 39.91288641224049
+            },
+            "scalable": {
+              "rmse": 0.0022220573798785778,
+              "mae": 0.001972498560468277,
+              "relative_L2_percent": 79.37222931577774
+            }
+          },
+          "trimmed_5pct_each_end": {
+            "two_scale": {
+              "rmse": 0.0005070916784328108,
+              "mae": 0.0003563233490249746,
+              "relative_L2_percent": 20.007904228988668
+            },
+            "scalable": {
+              "rmse": 0.001874663174546724,
+              "mae": 0.001824671845129191,
+              "relative_L2_percent": 73.96706128931775
+            }
+          },
+          "local_lower_abs_error_at_RANS_nodes": {
+            "two_scale": 147,
+            "scalable": 0,
+            "tie": 0
+          }
+        },
+        "q_w_W_per_m2": {
+          "full": {
+            "two_scale": {
+              "rmse": 110.45696216210034,
+              "mae": 102.62096651103974,
+              "relative_L2_percent": 30.431618575485984
+            },
+            "scalable": {
+              "rmse": 123.74521489426932,
+              "mae": 107.79013402438812,
+              "relative_L2_percent": 34.09261948266806
+            }
+          },
+          "trimmed_5pct_each_end": {
+            "two_scale": {
+              "rmse": 112.6740646303459,
+              "mae": 105.4762948739224,
+              "relative_L2_percent": 30.294194097760563
+            },
+            "scalable": {
+              "rmse": 121.00107808460872,
+              "mae": 104.44661594085844,
+              "relative_L2_percent": 32.53304260886826
+            }
+          },
+          "local_lower_abs_error_at_RANS_nodes": {
+            "two_scale": 77,
+            "scalable": 70,
+            "tie": 0
+          }
+        }
+      }
+    },
+    "baffleRight": {
+      "common_y_m": [
+        0.45187,
+        1.8716
+      ],
+      "count_DNS_twoScale_scalable": [
+        1357,
+        147,
+        147
+      ],
+      "data_file_sha256": {
+        "NaturalConvection/DNS/baffleRight.dat": "0f35ff9994c4f65cf3cc3dab29f5c2d393521d0a5bec4fbe01aae5f8dc9ac371",
+        "NaturalConvection/RANS/STFC_StandardKeps_twoScaleWF/baffleRight.dat": "24bfa5da292e912f3581b7c0a5d715e4c0f7384e6878580f83ab1598bfb124ad",
+        "NaturalConvection/RANS/STFC_StandardKeps_scalableWF/baffleRight.dat": "ce9d3743bdf78f95371563df857508583e82c93423730a6ac7b1f9ef56e6d918"
+      },
+      "quantities": {
+        "tau_w_Pa": {
+          "full": {
+            "two_scale": {
+              "rmse": 0.00085465273684203,
+              "mae": 0.0007319431751892419,
+              "relative_L2_percent": 24.2825575268237
+            },
+            "scalable": {
+              "rmse": 0.0024422526497386936,
+              "mae": 0.002299323310653579,
+              "relative_L2_percent": 69.38975083780602
+            }
+          },
+          "trimmed_5pct_each_end": {
+            "two_scale": {
+              "rmse": 0.0008091661714917103,
+              "mae": 0.0007103816523454083,
+              "relative_L2_percent": 22.017696048144693
+            },
+            "scalable": {
+              "rmse": 0.00253875164470841,
+              "mae": 0.0024414667604622476,
+              "relative_L2_percent": 69.08032493729857
+            }
+          },
+          "local_lower_abs_error_at_RANS_nodes": {
+            "two_scale": 132,
+            "scalable": 15,
+            "tie": 0
+          }
+        },
+        "q_w_W_per_m2": {
+          "full": {
+            "two_scale": {
+              "rmse": 155.2935514211199,
+              "mae": 137.36835649063076,
+              "relative_L2_percent": 44.80250859943085
+            },
+            "scalable": {
+              "rmse": 118.16059219204172,
+              "mae": 101.90934062650544,
+              "relative_L2_percent": 34.089573580824315
+            }
+          },
+          "trimmed_5pct_each_end": {
+            "two_scale": {
+              "rmse": 139.05954779273074,
+              "mae": 130.96839323380365,
+              "relative_L2_percent": 38.74792543439153
+            },
+            "scalable": {
+              "rmse": 112.14999176952993,
+              "mae": 97.78286719723806,
+              "relative_L2_percent": 31.249774557231323
+            }
+          },
+          "local_lower_abs_error_at_RANS_nodes": {
+            "two_scale": 43,
+            "scalable": 104,
+            "tie": 0
+          }
+        }
+      }
+    }
+  }
+}

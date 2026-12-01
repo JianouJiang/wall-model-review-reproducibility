@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\caption{\DisplayedStudies{} illustrated comparisons and what changed in each. Within each \emph{a posteriori} pair, a change of wall law can change the velocity subsequently supplied to it. An imposed mean traction, an \emph{a priori} evaluation and a change of grid answer different questions.}\label{tab:evidence}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.235\textwidth}>{\raggedright\arraybackslash}p{0.355\textwidth}>{\raggedright\arraybackslash}p{0.345\textwidth}@{}}
+\toprule
+Quantity, case and \emph{type of test} & Change and controls & Inference for a new calculation \\
+\midrule
+Sampling height against training range, channel~\cite{BaeKoumoutsakos2022}. \emph{A posteriori, grid changed} & Same policy and $Re_\tau$, constant pressure gradient. Refinement changes wall-normal spacing and physical sampling height. & Refinement moves the sample into the training interval. Vary $h$ on a fixed mesh with the same velocity reconstruction and derivative stencil. \\
+Mean stress, channel~\cite{Mukha2025}. \emph{A priori} & Same Spalding law, DNS and run at constant flow rate. Evaluate the law on the mean velocity of the same run. & The \emph{a priori} error is smaller on M1 and M2, larger on M3. Time-filtered solver runs test feedback separately. \\
+Chordwise friction, separation bubble~\cite{Hayat2024preprint,HayatPark2025}. \emph{A posteriori, wall model changed} & Three closures on the same fine grid within each sweep. Sweep also changes the thickness of the reversed layer. & Means locate reversal. Alignment needs reference traction paired with velocity at the same point, instant and filter. \\
+Wall stress, flat plate~\cite{LozanoDuranBae2023}. \emph{A posteriori, subgrid-scale model changed} & Same station, grid and wall law. Replace the subgrid-scale model constrained to the reference mean velocity profile with a practical model. & The total error includes the altered LES input. A separate test would give both wall laws identical velocities and compare their predicted stresses. \\
+First-cell velocity, bump~\cite{ZhouBae2024}. \emph{A posteriori, subgrid-scale model changed} & Same mesh and DNS mean traction. Vary only the Vreman coefficient. & The velocity-defined bubble depends on the subgrid-scale model. \\
+Wall friction, bump~\cite{Agrawal2024}. \emph{A posteriori, wall model changed} & Same medium grid and subgrid-scale model, with the equilibrium runs taken from the authors' earlier study. Switch to a sensor-based wall law. & Negative mean friction appears on this grid. Both models separate on the fine grid. \\
+Stress and reattachment, step~\cite{Dupuy2023graph}. \emph{A posteriori, wall model changed} & Same mesh, inlet and subgrid-scale model. Replace the log law with a trained graph model on the downstream wall. & Both integrated errors and the mean reattachment point improve. The reattachment point still falls upstream of the numerical benchmark. \\
+Recirculation, diffuser~\cite{Jones2015}. \emph{Complete systems, then a posteriori, wall condition changed} & Log law and interface method use 30 and 50 transverse cells. Within the interface method, vary the condition on turbulent kinetic energy at fixed mesh. & The first pair compares whole RANS systems. The second identifies a boundary-condition effect that depends on the viscosity profile. \\
+\botrule
+\end{tabular*}
+\end{table*}
