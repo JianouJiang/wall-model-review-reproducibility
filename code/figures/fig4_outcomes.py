@@ -130,7 +130,7 @@ def places(ax,data,audit,extent_audit):
     label(ax,1.4,LOWER+27.7,f"Throughout {extent_value('throughout')}    Over half {extent_value('more_than_half')}")
     label(ax,1.4,LOWER+31.7,f"Part {extent_value('part')}    Unranked elsewhere {extent_value('whole_on_ranked_cells_only')}")
     return dict(outcomes=data['outcomes'], extent=data['extent'], comparisons=data['comparisons'],
-                profile_reversals_only=data['changes_only_along_one_profile'], between_quantities_or_conditions=data['changes_beyond_one_profile'],
+                profile_reversals_only=data['changes_only_along_one_profile'], between_observations=data['changes_beyond_one_profile'],
                 displayed_extent={name:extent_value(name) for name in extent_audit})
 
 
@@ -194,7 +194,7 @@ def render(source, cases):
     ax.set(xlim=(0, W), ylim=(H, 0))
     ax.axis('off')
     panel_heading(fig, 'a', f"Which treatment is closer, by what differs ({pairs} pairs)")
-    panel_heading(fig, 'b', f"No other reported difference ({data['comparisons']} groups)", left=0, top=LOWER)
+    panel_heading(fig, 'b', f"Six simulation settings screened ({data['comparisons']} groups)", left=0, top=LOWER)
     panel_heading(fig, 'c', 'Same first choice in two applications', left=93.5, top=LOWER)
     ax.add_artist(Line2D([1.4, 159.0], [LOWER-.5, LOWER-.5], color=G2, lw=.55))
     a = themes(ax, data, source['pair_and_reversal_agreement']['figure_pair_segments'])

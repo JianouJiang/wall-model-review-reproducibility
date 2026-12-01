@@ -3,7 +3,7 @@
   "197250071dff48cd6a943d3c06076e106ae956d8dc56de3ae4f2b4d4614eb177": "Fowler et al., JFM 974, A51, doi:10.1017/jfm.2023.585",
   "3c97d80d7ee04c204a50f637a656e55c733d9a7c77cd2219a59fd0a2053fa546": "Krank et al., arXiv:1705.08813v2, Fig. 14",
   "695622438244d2140b1c093353ed3343f2d6fa37a705d2d92812346f0f84828f": "Zhou et al., JFM 1002, A3, doi:10.1017/jfm.2024.1127",
-  "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d": "Krank and Wall, arXiv:1505.05786v1, Figs. 10 and 11",
+  "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d": "Krank and Wall, arXiv:1505.05786v1, Figs. 10, 11, 14 and 15",
   "b1f71edd8daa04f8cffa4fb05f844116896654b9b5b7bfcaf00ab42760587221": "Boxho et al., doi:10.1007/s10494-025-00641-y, Fig. 6"
  },
  "method": "Linear interpolation of the native vector paths. A direction requires a difference in absolute errors exceeding one treatment stroke. For the same runs and quantity, sum the lengths on which both predictions and the corresponding reference are present. Each uninterrupted interval stays on one station or wall. For hill pressure, the two source rows identify separate walls of the same pressure field. Phase and periodic-hill endpoints are not joined. The two readings use the first or last plotted ordinate where a PDF abscissa repeats.",
@@ -5669,6 +5669,1054 @@
    ],
    "supersedes_unmeasured": "N611-K01/r9/1",
    "measurement": "At a reference height common to both predictions, compare horizontal absolute errors at one treatment stroke. Use midpoints between adjacent reference heights within each station, bounded by the first and last common symbols.",
+   "edition_sha256": "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d"
+  },
+  "N611-K03/r2/a1@c1": {
+   "treatments": [
+    "BFS WM3",
+    "BFS NWM"
+   ],
+   "condition": "backward-facing step, Re_h = 5000, four elements per step height",
+   "figure": 14,
+   "panel": "left",
+   "page": 20,
+   "axis": "x1/h",
+   "observable": "skin friction",
+   "reference": "Jovic and Driver experiment and Le et al. DNS, assessed on separate supports",
+   "reference_stations": {
+    "Jovic and Driver experiment": [
+     {
+      "treatment_paths": [
+       297,
+       96
+      ],
+      "reference_marker_paths": [
+       39,
+       56
+      ],
+      "stroke_pt": 0.6,
+      "common_symbols": 18,
+      "reference_supported_interval": [
+       2.9972399973623403,
+       19.993161584227046
+      ],
+      "endpoint_readings": {
+       "first": {
+        "0": [
+         [
+          2.9972399973623403,
+          6.119004185974297
+         ],
+         [
+          7.536043865873957,
+          19.993161584227046
+         ]
+        ],
+        "j": [
+         [
+          6.119004185974297,
+          7.536043865873957
+         ]
+        ]
+       },
+       "last": {
+        "0": [
+         [
+          2.9972399973623403,
+          6.119004185974297
+         ],
+         [
+          7.536043865873957,
+          19.993161584227046
+         ]
+        ],
+        "j": [
+         [
+          6.119004185974297,
+          7.536043865873957
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "Le et al. DNS": [
+     {
+      "treatment_paths": [
+       297,
+       96
+      ],
+      "reference_marker_paths": [
+       57,
+       95
+      ],
+      "stroke_pt": 0.6,
+      "common_symbols": 36,
+      "reference_supported_interval": [
+       0.3950395958216367,
+       19.87289436707647
+      ],
+      "endpoint_readings": {
+       "first": {
+        "0": [
+         [
+          0.5152616026885677,
+          1.451378528380893
+         ],
+         [
+          2.232862524359825,
+          6.621409032348967
+         ],
+         [
+          7.50172598448079,
+          19.87289436707647
+         ]
+        ],
+        "j": [
+         [
+          1.451378528380893,
+          2.232862524359825
+         ],
+         [
+          6.621409032348967,
+          7.080890318122095
+         ]
+        ]
+       },
+       "last": {
+        "0": [
+         [
+          0.5152616026885677,
+          1.451378528380893
+         ],
+         [
+          2.232862524359825,
+          6.621409032348967
+         ],
+         [
+          7.50172598448079,
+          19.87289436707647
+         ]
+        ],
+        "j": [
+         [
+          1.451378528380893,
+          2.232862524359825
+         ],
+         [
+          6.621409032348967,
+          7.080890318122095
+         ]
+        ]
+       }
+      }
+     }
+    ]
+   },
+   "supersedes_unmeasured": "N611-K03/r2/1",
+   "edition_sha256": "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d"
+  },
+  "N611-K03/r5/a1@c1": {
+   "treatments": [
+    "BFS WM3",
+    "BFS NWM"
+   ],
+   "condition": "backward-facing step, Re_h = 5000, four elements per step height",
+   "figure": 15,
+   "panel": "second",
+   "page": 21,
+   "axis": "x2/h",
+   "observable": "rms streamwise velocity",
+   "reference": "Jovic and Driver experiment",
+   "stations": [
+    {
+     "treatment_paths": [
+      925,
+      699
+     ],
+     "reference_marker_paths": [
+      599,
+      614
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 16,
+     "reference_supported_interval": [
+      0.026549373624909528,
+      2.9734497261521953
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.026549373624909528,
+         1.2876275165731035
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         0.026549373624909528,
+         1.2876275165731035
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      956,
+      730
+     ],
+     "reference_marker_paths": [
+      615,
+      630
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 16,
+     "reference_supported_interval": [
+      -0.9734497261521953,
+      2.9616622075625925
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.9734497261521953,
+         -0.10766305737300556
+        ],
+        [
+         0.6829027867299944,
+         1.3274506767875727
+        ]
+       ],
+       "j": [
+        [
+         -0.10766305737300556,
+         0.4852570496454922
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.9734497261521953,
+         -0.10766305737300556
+        ],
+        [
+         0.6829027867299944,
+         1.3274506767875727
+        ]
+       ],
+       "j": [
+        [
+         -0.10766305737300556,
+         0.4852570496454922
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      995,
+      769
+     ],
+     "reference_marker_paths": [
+      631,
+      647
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9734497261521953,
+      2.9616622075625925
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.9734497261521953,
+         -0.10766305737300556
+        ]
+       ],
+       "j": [
+        [
+         -0.10766305737300556,
+         2.4660872532038933
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.9734497261521953,
+         -0.10766305737300556
+        ]
+       ],
+       "j": [
+        [
+         -0.10766305737300556,
+         2.4660872532038933
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      1034,
+      808
+     ],
+     "reference_marker_paths": [
+      648,
+      664
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9734497261521953,
+      2.9616622075625925
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.8510077095088744,
+         0.2876284167959987
+        ]
+       ],
+       "j": [
+        [
+         -0.9247598205315636,
+         -0.8510077095088744
+        ],
+        [
+         0.2876284167959987,
+         2.4660872532038933
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.8510077095088744,
+         0.2876284167959987
+        ]
+       ],
+       "j": [
+        [
+         -0.9247598205315636,
+         -0.8510077095088744
+        ],
+        [
+         0.2876284167959987,
+         2.4660872532038933
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      1073,
+      847
+     ],
+     "reference_marker_paths": [
+      665,
+      681
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9793263812119881,
+      2.9557513440327825
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.8554498593851838,
+         0.48083200400419146
+        ]
+       ],
+       "j": [
+        [
+         -0.9675388626223853,
+         -0.8554498593851838
+        ],
+        [
+         1.3230256311462718,
+         1.7197862690802244
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.8554498593851838,
+         0.48083200400419146
+        ]
+       ],
+       "j": [
+        [
+         -0.9675388626223853,
+         -0.8554498593851838
+        ],
+        [
+         1.3230256311462718,
+         1.7197862690802244
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      1112,
+      886
+     ],
+     "reference_marker_paths": [
+      682,
+      698
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9793263812119881,
+      2.9557513440327825
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.8554498593851838,
+         0.8775926419381439
+        ]
+       ],
+       "j": [
+        [
+         -0.9306715842842688,
+         -0.8554498593851838
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.8554498593851838,
+         0.8775926419381439
+        ]
+       ],
+       "j": [
+        [
+         -0.9306715842842688,
+         -0.8554498593851838
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "supersedes_unmeasured": "N611-K03/r5/1",
+   "edition_sha256": "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d"
+  },
+  "N611-K03/r6/a1@c1": {
+   "treatments": [
+    "BFS WM3",
+    "BFS NWM"
+   ],
+   "condition": "backward-facing step, Re_h = 5000, four elements per step height",
+   "figure": 15,
+   "panel": "third",
+   "page": 21,
+   "axis": "x2/h",
+   "observable": "rms wall-normal velocity",
+   "reference": "Jovic and Driver experiment",
+   "stations": [
+    {
+     "treatment_paths": [
+      1512,
+      1286
+     ],
+     "reference_marker_paths": [
+      1186,
+      1201
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 16,
+     "reference_supported_interval": [
+      0.026549373624909528,
+      2.9734497261521953
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.026549373624909528,
+         2.081131238094552
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         0.026549373624909528,
+         2.081131238094552
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      1543,
+      1317
+     ],
+     "reference_marker_paths": [
+      1202,
+      1217
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 16,
+     "reference_supported_interval": [
+      -0.9734506263750905,
+      2.961661307339697
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.9734506263750905,
+         2.961661307339697
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         -0.9734506263750905,
+         2.961661307339697
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      1582,
+      1356
+     ],
+     "reference_marker_paths": [
+      1218,
+      1234
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9734506263750905,
+      2.961661307339697
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.9734506263750905,
+         -0.3052921403339467
+        ],
+        [
+         2.4660868030924457,
+         2.961661307339697
+        ]
+       ],
+       "j": [
+        [
+         -0.10766350748445315,
+         2.4660868030924457
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.9734506263750905,
+         -0.3052921403339467
+        ],
+        [
+         2.4660868030924457,
+         2.961661307339697
+        ]
+       ],
+       "j": [
+        [
+         -0.10766350748445315,
+         2.4660868030924457
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      1621,
+      1395
+     ],
+     "reference_marker_paths": [
+      1235,
+      1251
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9734506263750905,
+      2.961661307339697
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.9734506263750905,
+         0.6829023366185467
+        ]
+       ],
+       "j": [
+        [
+         0.8820172374679971,
+         2.4660868030924457
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.9734506263750905,
+         0.6829023366185467
+        ]
+       ],
+       "j": [
+        [
+         0.8820172374679971,
+         2.4660868030924457
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      1660,
+      1434
+     ],
+     "reference_marker_paths": [
+      1252,
+      1268
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9793272814348832,
+      2.955750443809887
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.9675393127338329,
+         0.8775926419381439
+        ]
+       ],
+       "j": [
+        [
+         1.075238379022646,
+         2.955750443809887
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.9675393127338329,
+         0.8775926419381439
+        ]
+       ],
+       "j": [
+        [
+         1.075238379022646,
+         2.955750443809887
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      1699,
+      1473
+     ],
+     "reference_marker_paths": [
+      1269,
+      1285
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9793272814348832,
+      2.955750443809887
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.9793272814348832,
+         -0.7064773737977523
+        ],
+        [
+         -0.5088316367132502,
+         1.075238379022646
+        ]
+       ],
+       "j": [
+        [
+         -0.7064773737977523,
+         -0.5088316367132502
+        ],
+        [
+         1.3230256311462718,
+         2.955750443809887
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.9793272814348832,
+         -0.7064773737977523
+        ],
+        [
+         -0.5088316367132502,
+         1.075238379022646
+        ]
+       ],
+       "j": [
+        [
+         -0.7064773737977523,
+         -0.5088316367132502
+        ],
+        [
+         1.3230256311462718,
+         2.955750443809887
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "supersedes_unmeasured": "N611-K03/r6/1",
+   "edition_sha256": "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d"
+  },
+  "N611-K03/r7/a1@c1": {
+   "treatments": [
+    "BFS WM3",
+    "BFS NWM"
+   ],
+   "condition": "backward-facing step, Re_h = 5000, four elements per step height",
+   "figure": 15,
+   "panel": "fourth",
+   "page": 21,
+   "axis": "x2/h",
+   "observable": "Reynolds shear stress",
+   "reference": "Jovic and Driver experiment",
+   "stations": [
+    {
+     "treatment_paths": [
+      2099,
+      1873
+     ],
+     "reference_marker_paths": [
+      1773,
+      1788
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 16,
+     "reference_supported_interval": [
+      0.02654757317911915,
+      2.970512298845194
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         0.0383539964495209,
+         0.8908659784162559
+        ]
+       ],
+       "j": []
+      },
+      "last": {
+       "0": [
+        [
+         0.0383539964495209,
+         0.8908659784162559
+        ]
+       ],
+       "j": []
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      2130,
+      1904
+     ],
+     "reference_marker_paths": [
+      1789,
+      1804
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 16,
+     "reference_supported_interval": [
+      -0.9734506263750905,
+      2.958722979809801
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.8510086097317696,
+         0.08998177948860138
+        ]
+       ],
+       "j": [
+        [
+         -0.9734506263750905,
+         -0.8510086097317696
+        ],
+        [
+         0.08998177948860138,
+         0.48525614942259704
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.8510086097317696,
+         0.08998177948860138
+        ]
+       ],
+       "j": [
+        [
+         -0.9734506263750905,
+         -0.8510086097317696
+        ],
+        [
+         0.08998177948860138,
+         0.48525614942259704
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      2169,
+      1943
+     ],
+     "reference_marker_paths": [
+      1805,
+      1821
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9734506263750905,
+      2.958722979809801
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.9734506263750905,
+         -0.10913312136084895
+        ]
+       ],
+       "j": [
+        [
+         -0.10913312136084895,
+         1.0781762564410948
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.9734506263750905,
+         -0.10913312136084895
+        ]
+       ],
+       "j": [
+        [
+         -0.10913312136084895,
+         1.0781762564410948
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      2208,
+      1982
+     ],
+     "reference_marker_paths": [
+      1822,
+      1838
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9734506263750905,
+      2.958722979809801
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.9247602706430113,
+         0.48525614942259704
+        ]
+       ],
+       "j": [
+        [
+         0.48525614942259704,
+         1.3259635085647206
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.9247602706430113,
+         0.48525614942259704
+        ]
+       ],
+       "j": [
+        [
+         0.48525614942259704,
+         1.3259635085647206
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      2247,
+      2021
+     ],
+     "reference_marker_paths": [
+      1839,
+      1855
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9793272814348832,
+      2.9528121162799907
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.7094332556741049,
+         0.677009027435193
+        ]
+       ],
+       "j": [
+        [
+         0.8746367600617913,
+         1.7168123827459678
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.7094332556741049,
+         0.677009027435193
+        ]
+       ],
+       "j": [
+        [
+         0.8746367600617913,
+         1.7168123827459678
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "treatment_paths": [
+      2286,
+      2060
+     ],
+     "reference_marker_paths": [
+      1856,
+      1872
+     ],
+     "stroke_pt": 0.6,
+     "common_symbols": 17,
+     "reference_supported_interval": [
+      -0.9793272814348832,
+      2.9528121162799907
+     ],
+     "endpoint_readings": {
+      "first": {
+       "0": [
+        [
+         -0.7094332556741049,
+         -0.5103183548246546
+        ],
+        [
+         -0.31120345397520427,
+         0.8746367600617913
+        ]
+       ],
+       "j": [
+        [
+         1.3200697492699192,
+         1.7168123827459678
+        ]
+       ]
+      },
+      "last": {
+       "0": [
+        [
+         -0.7094332556741049,
+         -0.5103183548246546
+        ],
+        [
+         -0.31120345397520427,
+         0.8746367600617913
+        ]
+       ],
+       "j": [
+        [
+         1.3200697492699192,
+         1.7168123827459678
+        ]
+       ]
+      }
+     }
+    }
+   ],
+   "supersedes_unmeasured": "N611-K03/r7/1",
    "edition_sha256": "d55a4a4b62dd318de776974f67a1dbe5add5339b81ea7cebcb735d1f228ab03d"
   },
   "N497-K01/r1/a1@c1": {

@@ -602,8 +602,8 @@
     "comparisons": 148,
     "outcomes": {
       "indistinguishable": 8,
-      "one_closer": 61,
-      "depends": 61,
+      "one_closer": 62,
+      "depends": 60,
       "not_ranked": 8,
       "reference_dependent": 1,
       "no_outcome": 9
@@ -615,10 +615,10 @@
       ],
       "one_closer": [
         30,
-        70
+        71
       ],
       "depends": [
-        61,
+        60,
         95
       ],
       "not_ranked": [
@@ -650,8 +650,8 @@
     "comparisons": 148,
     "outcomes": {
       "indistinguishable": 8,
-      "one_closer": 61,
-      "depends": 61,
+      "one_closer": 62,
+      "depends": 60,
       "not_ranked": 8,
       "reference_dependent": 1,
       "no_outcome": 9
@@ -663,10 +663,10 @@
       ],
       "one_closer": [
         30,
-        70
+        71
       ],
       "depends": [
-        61,
+        60,
         95
       ],
       "not_ranked": [

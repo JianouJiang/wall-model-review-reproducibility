@@ -1,4 +1,4 @@
-"""Read uninterrupted advantages from Fowler (JFM 974, A51), Krank (arXiv:1705.08813v2) and Zhou (JFM 1002, A3), with optional Krank and Wall and Boxho periodic-hill figures.
+"""Read uninterrupted advantages from Fowler (JFM 974, A51), Krank (arXiv:1705.08813v2) and Zhou (JFM 1002, A3), with optional Krank and Wall step and periodic-hill figures and Boxho periodic-hill figures.
 
 Supply the three source PDFs in that order. Only reduced interval measurements are
 written. The optional source-extraction environment requires PyMuPDF and NumPy.
@@ -263,6 +263,74 @@ def read_hill_energy(pdf):
                     'station, bounded by the first and last common symbols.')}
 
 
+def step_station(drawings, marker_range, paths, axis, tick_zero, units_per_point):
+    """Measure one reference at one station in the printed coordinate system."""
+    start, stop = marker_range
+    symbols = drawings[start:stop]
+    assert all(p['fill'] == (0., 0., 0.) or p['color'] == (0., 0., 0.) for p in symbols)
+    markers = np.array([[(p['rect'].x0+p['rect'].x1)/2, (p['rect'].y0+p['rect'].y1)/2] for p in symbols])
+    assert drawings[paths[0]]['color'] == (0., 0., 1.) and drawings[paths[1]]['color'][1] > .89
+    stroke = drawings[paths[0]]['width']
+    assert abs(stroke-.60) < 1e-5 and stroke == drawings[paths[1]]['width']
+    curves = []
+    for idx in paths:
+        items = drawings[idx]['items']
+        vertices = [items[0][1], *[item[-1] for item in items]]
+        points = np.array([[v.x, v.y] for v in vertices])
+        curves.append(points[np.argsort(points[:,axis], kind='stable')])
+    markers = markers[np.argsort(markers[:,axis], kind='stable')]
+    inside = (markers[:,axis] >= max(t[0,axis] for t in curves)) & (markers[:,axis] <= min(t[-1,axis] for t in curves))
+    x, ref = markers[inside,axis], markers[inside,1-axis]
+    assert len(x) >= 2 and np.all(np.diff(x) >= 0)
+    errors = [np.abs(np.interp(x, path[:,axis], path[:,1-axis]) - ref) for path in curves]
+    advantage = errors[1] - errors[0]
+    # Replicate symbols at one abscissa must agree on the resolved direction.
+    direction = np.where(advantage>stroke,1,np.where(advantage< -stroke,-1,0))
+    assert np.all(np.diff(direction)[np.diff(x)==0] == 0)
+    edges = (np.r_[x[0], (x[:-1]+x[1:])/2, x[-1]] - tick_zero) * units_per_point
+    intervals = {}
+    for arm, win in (('0', advantage > stroke), ('j', advantage < -stroke)):
+        transitions = np.diff(np.r_[False, win, False].astype(int))
+        intervals[arm] = sorted(sorted((edges[a],edges[b])) for a,b in
+                                zip(np.flatnonzero(transitions==1),np.flatnonzero(transitions==-1)))
+    return dict(treatment_paths=paths, reference_marker_paths=[int(start),int(stop)-1],
+                stroke_pt=round(stroke,6), common_symbols=len(x),
+                reference_supported_interval=sorted((edges[0],edges[-1])),
+                endpoint_readings=dict(first=intervals,last=intervals))
+
+
+def read_step(pdf):
+    """Krank & Wall, Figs. 14 and 15. Each reference has its own denominator."""
+    with fitz.open(pdf) as document:
+        assert '1505.05786v1' in document[0].get_text()
+        assert 'BFS LMK DNS' in document[19].get_text() and 'BFS J&D EXP' in document[20].get_text()
+        friction, stresses = (document[i].get_drawings() for i in (19,20))
+    condition = 'backward-facing step, Re_h = 5000, four elements per step height'
+    base = dict(treatments=['BFS WM3','BFS NWM'], condition=condition)
+    x0,x25 = (friction[i]['rect'].x0 for i in (9,19))
+    references = {}
+    for name, markers in [('Jovic and Driver experiment',(39,57)),('Le et al. DNS',(57,96))]:
+        references[name] = [step_station(friction, markers, [297,96], 0, x0, 25/(x25-x0))]
+    result = {'N611-K03/r2/a1@c1': dict(base,figure=14,panel='left',page=20,axis='x1/h',observable='skin friction',
+              reference='Jovic and Driver experiment and Le et al. DNS, assessed on separate supports',
+              reference_stations=references,supersedes_unmeasured='N611-K03/r2/1')}
+    panels = [
+        ('r5','second','rms streamwise velocity',599,584,[925,956,995,1034,1073,1112],[699,730,769,808,847,886]),
+        ('r6','third','rms wall-normal velocity',1186,1171,[1512,1543,1582,1621,1660,1699],[1286,1317,1356,1395,1434,1473]),
+        ('r7','fourth','Reynolds shear stress',1773,1758,[2099,2130,2169,2208,2247,2286],[1873,1904,1943,1982,2021,2060])]
+    for row,panel,quantity,start,tick,blue,green in panels:
+        zero,one = (stresses[i]['rect'].y0 for i in (tick,tick+2))
+        ys = np.array([r['rect'].y0 for r in stresses[start:start+100]])
+        splits = np.r_[start, start+np.flatnonzero(np.diff(ys)>1)+1, start+100]
+        assert list(np.diff(splits)) == [16,16,17,17,17,17]
+        stations = [step_station(stresses,(a,b),[blue[i],green[i]],1,zero,1/(one-zero))
+                    for i,(a,b) in enumerate(zip(splits,splits[1:]))]
+        result[f'N611-K03/{row}/a1@c1'] = dict(base,figure=15,panel=panel,page=21,axis='x2/h',observable=quantity,
+            reference='Jovic and Driver experiment',stations=stations,supersedes_unmeasured=f'N611-K03/{row}/1')
+    return result
+
+
+
 def read_boxho(pdf, edition='journal'):
     """Fig. 6a,b: a single streamwise shear comparison on two distinct walls."""
     # For each wall: x/h = 0 and 9 grid lines, learned, Reichardt and reference paths.
@@ -346,8 +414,8 @@ def extract(fowler, krank, zhou, krank_wall=None, boxho=None):
                ('Krank et al., arXiv:1705.08813v2, Fig. 14', krank, read_krank),
                ('Zhou et al., JFM 1002, A3, doi:10.1017/jfm.2024.1127', zhou, read_wavy)]
     if krank_wall is not None:
-        name = 'Krank and Wall, arXiv:1505.05786v1, Figs. 10 and 11'
-        readers.extend([(name, krank_wall, read_krank_wall), (name, krank_wall, read_hill_energy)])
+        name = 'Krank and Wall, arXiv:1505.05786v1, Figs. 10, 11, 14 and 15'
+        readers.extend([(name, krank_wall, read_krank_wall), (name, krank_wall, read_hill_energy), (name, krank_wall, read_step)])
     if boxho is not None:
         readers.append(('Boxho et al., doi:10.1007/s10494-025-00641-y, Fig. 6', boxho, read_boxho))
     sources, observations = {}, {}
@@ -362,7 +430,7 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     for name in ('fowler','krank','zhou','output'):
         p.add_argument(name,type=Path)
-    p.add_argument('--krank-wall', type=Path, help='arXiv:1505.05786v1, Figs. 10 and 11 reference symbols')
+    p.add_argument('--krank-wall', type=Path, help='arXiv:1505.05786v1, Figs. 10, 11, 14 and 15 reference symbols')
     p.add_argument('--boxho', type=Path, help='journal edition, Fig. 6 on page 1174')
     args = p.parse_args()
     args.output.write_text(json.dumps(extract(args.fowler,args.krank,args.zhou,args.krank_wall,args.boxho), indent=1,ensure_ascii=False)+'\n')

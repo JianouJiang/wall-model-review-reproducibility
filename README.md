@@ -4,7 +4,7 @@ Jianou Jiang, Department of Engineering Science, University of Oxford. Research 
 
 [Read the paper (PDF)](manuscript/main.pdf) · [Find a study by DOI](docs/contributing-reports.md) · [Read the data guide](DATA.md)
 
-Across 59 studies, the review finds that the closer treatment changes with position, quantity or conditions in 97 of 148 hydrodynamic comparison groups. Using the control settings reported in the publications alone gives 96 reversals in 147 groups. These counts describe the comparisons collected for the review.
+Across 59 studies, the review finds that the closer treatment changes along a curve or between observations at different stations, quantities or conditions in 97 of 148 hydrodynamic comparison groups. Using the control settings reported in the publications alone gives 96 reversals in 147 groups. These counts describe the comparisons collected for the review.
 
 ## Reproduce the results
 

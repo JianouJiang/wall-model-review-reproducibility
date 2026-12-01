@@ -14,6 +14,8 @@ The [evidence patterns](data/evidence_patterns.json) group comparison groups wit
 
 The `length_` scenarios apply minimum lengths of 5%, 10% and 20% to the longest continuous advantage on one station or wall. `certain` and `possible` use lower and upper interval estimates. The primary calculation retains the original preference where the interval length is undecided. The `length_unranked_` scenarios assign those observations an unranked label. See the table caption in the [paper](manuscript/main.pdf) for the denominator and scalar exceptions. The [reduced vector readings](data/revision/vector_profile_intervals.json) give figure, panel, edition hash and interval measurements for the corresponding published profiles.
 
+The 20% sensitivity gives 60 reversing groups when undecided lengths retain the original ranking and 50 when they are omitted. An earlier version gave 61 in the first calculation. For backward-facing-step friction, the experimental and DNS references in Fig. 14 have different supports. Fig. 15 gives six separate stations for each stress component. A single station spans less than 18% of their combined support. The main result remains 97 of 148. [Krank and Wall, Figs. 14–15](https://arxiv.org/pdf/1505.05786v1#page=20)
+
 The [channel readings](data/published_channel_observations.csv) distinguish mean friction or stress from bulk-normalized coefficients and fluctuations. The [forcing results](results/channel_forcing.json) give totals at each evidence level in the paper. Only the published-source table identifies individual observations. The reported counts, point estimates and uncertainty ranges can be checked against the [TeX tables](manuscript/counts_table.tex).
 
 ## Agreement and retrospective choices
